@@ -3,7 +3,7 @@ import { getState, getWords, answer, finishSession } from '../lib/store';
 import { practicePool } from '../lib/quest';
 import { splitExample, shuffle, related } from '../lib/words';
 import { go } from '../lib/router';
-import { GameHeader, Summary, SpeakButton } from '../components/ui';
+import { GameHeader, Summary, SpeakButton, SpellDiff } from '../components/ui';
 
 const N = 10;
 
@@ -15,15 +15,6 @@ function buildQuestions() {
       .slice(0, 3).map((x) => x.word);
     return { w, ...gap, options: shuffle([gap.answer, ...distractors]) };
   });
-}
-
-/** Letter-by-letter comparison so spelling slips are visible. */
-function SpellDiff({ typed, target }) {
-  return (
-    <span className="spell">
-      {target.split('').map((ch, i) => <span key={i} className={typed[i]?.toLowerCase() === ch.toLowerCase() ? 'ok' : 'miss'}>{ch}</span>)}
-    </span>
-  );
 }
 
 export default function GapFill({ mode }) {
@@ -55,7 +46,7 @@ export default function GapFill({ mode }) {
 
   function next() {
     if (i + 1 >= qs.length) {
-      const r = finishSession('gap');
+      const r = finishSession('drill');
       setEnd(r);
     } else {
       setI(i + 1); setPicked(null); setTyped('');

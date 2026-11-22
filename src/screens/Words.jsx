@@ -37,14 +37,17 @@ export default function Words() {
     <div className="screen">
       <div className="row between">
         <h1>Words <span className="muted small">{words.length}</span></h1>
-        <button className="btn primary sm" onClick={() => go('/words/add')}>+ Add word</button>
+        <div className="row gap">
+          <button className="btn ghost sm" onClick={() => go('/words/import')}>Import CSV</button>
+          <button className="btn primary sm" onClick={() => go('/words/add')}>+ Add</button>
+        </div>
       </div>
       <input className="search" type="search" placeholder="Search word, meaning or nghĩa…" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search words" />
       <div className="scroller" role="tablist" aria-label="Status">
         {Object.entries(FILTERS).map(([k, v]) => <button key={k} className={`chip-btn ${filter === k ? 'on' : ''}`} onClick={() => setFilter(k)}>{v}</button>)}
       </div>
       <div className="scroller" aria-label="Topic">
-        {['All', ...TOPICS].map((t) => <button key={t} className={`chip-btn ${topic === t ? 'on' : ''}`} onClick={() => setTopic(t)}>{t}</button>)}
+        {['All', ...TOPICS, ...[...new Set(words.map((w) => w.topic))].filter((t) => t && !TOPICS.includes(t))].map((t) => <button key={t} className={`chip-btn ${topic === t ? 'on' : ''}`} onClick={() => setTopic(t)}>{t}</button>)}
       </div>
 
       <ul className="word-list">

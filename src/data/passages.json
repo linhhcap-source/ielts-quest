@@ -1,0 +1,126 @@
+[
+  {
+    "id": "cooling-cities",
+    "title": "Cooling the City",
+    "topic": "Environment",
+    "paragraphs": [
+      "In summer, temperatures in large cities can be several degrees higher than in the surrounding countryside. This 'urban heat island' effect is becoming increasingly prevalent as cities expand, because concrete and asphalt absorb heat during the day and release it slowly at night. The consequences are not merely uncomfortable: heatwaves exacerbate breathing problems and are particularly detrimental to elderly residents.",
+      "Planners have identified several ways to mitigate the problem. Planting trees along streets provides shade and cools the air through evaporation, while 'green roofs' covered in plants can lower the surface temperature of a building by more than 30°C. Melbourne, for example, has set a target of increasing its tree canopy cover from 22 per cent to 40 per cent by 2040.",
+      "However, these solutions are not always viable. Green roofs require substantial investment and regular maintenance, and older buildings may not be strong enough to support them. Critics also point out that newly planted trees take decades to mature. Even so, most experts agree that doing nothing would be far more costly in the long term."
+    ],
+    "questions": [
+      { "type": "tfng", "instruction": "Do the following statements agree with the information in the passage?", "items": [
+        { "q": "The urban heat island effect is strongest at night.", "a": "Not Given", "why": "The passage says heat is released slowly at night, but never compares day and night." },
+        { "q": "Heatwaves are especially harmful to older people.", "a": "True", "why": "'particularly detrimental to elderly residents'" },
+        { "q": "Green roofs can reduce a building's surface temperature by over 30°C.", "a": "True", "why": "'can lower the surface temperature of a building by more than 30°C'" },
+        { "q": "Melbourne's tree canopy currently covers 40 per cent of the city.", "a": "False", "why": "It is 22 per cent now; 40 per cent is the target for 2040." },
+        { "q": "Most experts think cities should wait for better technology before acting.", "a": "False", "why": "'doing nothing would be far more costly in the long term'" }
+      ]},
+      { "type": "headings", "instruction": "Choose the correct heading for each paragraph.", "headings": [
+        "Practical limitations of cooling measures",
+        "Why cities are hotter than the countryside",
+        "The history of urban planning",
+        "Natural solutions to rising urban temperatures",
+        "How heat affects the economy"
+      ], "items": [ { "para": 0, "a": 1 }, { "para": 1, "a": 3 }, { "para": 2, "a": 0 } ] },
+      { "type": "completion", "instruction": "Complete the sentences. Use ONE WORD ONLY from the passage.", "items": [
+        { "q": "Heatwaves can ___ breathing problems.", "a": ["exacerbate"], "word": "exacerbate" },
+        { "q": "Trees cool the air through ___.", "a": ["evaporation"] },
+        { "q": "Green roofs need substantial investment and regular ___.", "a": ["maintenance"] }
+      ]}
+    ]
+  },
+  {
+    "id": "ai-learning",
+    "title": "Learning in the Age of AI",
+    "topic": "Education",
+    "paragraphs": [
+      "Generative AI tools have proliferated in universities in recent years. Many students now use them to summarise readings, check grammar and generate ideas for essays. Supporters argue that, used responsibly, these tools can facilitate learning, particularly for international students who are writing in a second language.",
+      "Yet educators have raised serious concerns. If students rely on AI to produce whole assignments, they may never acquire the skills of critical thinking and academic writing that a degree is meant to develop. Some universities initially responded with stringent bans, but these proved almost impossible to enforce.",
+      "A growing number of institutions are now taking a different approach. Rather than prohibiting AI, they are redesigning assessments so that students must demonstrate their reasoning, for example through oral presentations or in-class writing. Advocates of this approach believe it is more sustainable than an outright ban, although it requires considerable effort from teaching staff."
+    ],
+    "questions": [
+      { "type": "tfng", "instruction": "Do the following statements agree with the information in the passage?", "items": [
+        { "q": "Supporters believe AI may be especially helpful for students writing in a second language.", "a": "True", "why": "'particularly for international students who are writing in a second language'" },
+        { "q": "All universities have now banned AI tools.", "a": "False", "why": "Many institutions are redesigning assessments 'rather than prohibiting AI'." },
+        { "q": "Early bans on AI were difficult to enforce.", "a": "True", "why": "'these proved almost impossible to enforce'" },
+        { "q": "Students prefer oral presentations to written essays.", "a": "Not Given", "why": "Oral presentations are mentioned, but not students' preferences." },
+        { "q": "The new approach to assessment creates extra work for teachers.", "a": "True", "why": "'requires considerable effort from teaching staff'" }
+      ]},
+      { "type": "headings", "instruction": "Choose the correct heading for each paragraph.", "headings": [
+        "Changing how students are assessed",
+        "The cost of AI software",
+        "The rapid spread of a new technology",
+        "Students' views on oral exams",
+        "Risks to skill development"
+      ], "items": [ { "para": 0, "a": 2 }, { "para": 1, "a": 4 }, { "para": 2, "a": 0 } ] },
+      { "type": "completion", "instruction": "Complete the sentences. Use ONE WORD ONLY from the passage.", "items": [
+        { "q": "Students who depend on AI may never ___ critical thinking skills.", "a": ["acquire"], "word": "acquire" },
+        { "q": "Some universities first introduced ___ bans.", "a": ["stringent"], "word": "stringent" },
+        { "q": "Advocates think redesigning assessment is more ___ than a ban.", "a": ["sustainable"], "word": "sustainable" }
+      ]}
+    ]
+  },
+  {
+    "id": "cost-of-sitting",
+    "title": "The Hidden Cost of Sitting",
+    "topic": "Health",
+    "paragraphs": [
+      "Many office workers spend most of their waking hours sitting down. Research increasingly suggests that this sedentary lifestyle is detrimental to health, even for people who exercise regularly. Long periods of sitting have been linked to heart disease, type 2 diabetes and poor mental health.",
+      "The good news is that small changes can make a substantial difference. Studies demonstrate that standing up and moving for just two or three minutes every half hour can improve blood sugar levels. Some companies have introduced standing desks and 'walking meetings' to encourage staff to move more.",
+      "Nevertheless, changing behaviour is difficult. Many employees perceive frequent breaks as a sign of laziness, and workplace culture may deter people from leaving their desks. Health experts therefore advocate a combined approach: better office design, clear guidelines from employers, and education campaigns to alleviate concerns about productivity."
+    ],
+    "questions": [
+      { "type": "tfng", "instruction": "Do the following statements agree with the information in the passage?", "items": [
+        { "q": "Regular exercise completely cancels out the effects of sitting for long periods.", "a": "False", "why": "Sitting is harmful 'even for people who exercise regularly'." },
+        { "q": "Sitting for long periods has been linked to mental health problems.", "a": "True", "why": "'linked to … poor mental health'" },
+        { "q": "Standing desks are more expensive than ordinary desks.", "a": "Not Given", "why": "Standing desks are mentioned, but not their cost." },
+        { "q": "Short breaks every 30 minutes can improve blood sugar levels.", "a": "True", "why": "'two or three minutes every half hour can improve blood sugar levels'" },
+        { "q": "Experts believe better office design alone will solve the problem.", "a": "False", "why": "They advocate 'a combined approach', not design alone." }
+      ]},
+      { "type": "headings", "instruction": "Choose the correct heading for each paragraph.", "headings": [
+        "Why exercise is overrated",
+        "Barriers to changing workplace habits",
+        "The history of the office desk",
+        "Simple steps with real benefits",
+        "The effects of a modern habit"
+      ], "items": [ { "para": 0, "a": 4 }, { "para": 1, "a": 3 }, { "para": 2, "a": 1 } ] },
+      { "type": "completion", "instruction": "Complete the sentences. Use ONE WORD ONLY from the passage.", "items": [
+        { "q": "A ___ lifestyle can harm health even for people who exercise.", "a": ["sedentary"] },
+        { "q": "Workplace culture may ___ people from leaving their desks.", "a": ["deter"], "word": "deter" },
+        { "q": "Education campaigns aim to ___ concerns about productivity.", "a": ["alleviate"], "word": "alleviate" }
+      ]}
+    ]
+  },
+  {
+    "id": "news-in-hand",
+    "title": "News in the Palm of Your Hand",
+    "topic": "Media",
+    "paragraphs": [
+      "Twenty years ago, most people received their news from television, radio and printed newspapers. Today, a large proportion of young adults access news primarily through social media. This shift has made it easier than ever to disseminate information: a single post can reach millions of people within hours.",
+      "However, the speed of social media has a darker side. False or misleading stories often spread faster than accurate ones, partly because they are designed to provoke strong emotions. Such misinformation can undermine public trust in institutions and make it harder for citizens to make informed decisions.",
+      "Governments and technology companies have responded in different ways. Some platforms now label disputed content or reduce its visibility, while several countries have introduced legislation requiring companies to remove harmful material quickly. Critics argue that such rules are sometimes ambiguous and could restrict freedom of speech, so finding the right balance remains a considerable challenge."
+    ],
+    "questions": [
+      { "type": "tfng", "instruction": "Do the following statements agree with the information in the passage?", "items": [
+        { "q": "Many young adults now get their news mainly from social media.", "a": "True", "why": "'a large proportion of young adults access news primarily through social media'" },
+        { "q": "Accurate stories usually spread faster than false ones online.", "a": "False", "why": "'False or misleading stories often spread faster than accurate ones'" },
+        { "q": "Most misinformation is created by foreign governments.", "a": "Not Given", "why": "The passage does not say who creates misinformation." },
+        { "q": "All social media platforms now delete disputed content immediately.", "a": "False", "why": "'Some platforms … label disputed content or reduce its visibility'" },
+        { "q": "Some critics believe new laws could limit free speech.", "a": "True", "why": "'could restrict freedom of speech'" }
+      ]},
+      { "type": "headings", "instruction": "Choose the correct heading for each paragraph.", "headings": [
+        "Attempts to tackle the problem",
+        "How journalists are trained",
+        "A change in how news is consumed",
+        "The decline of television advertising",
+        "The dangers of false information"
+      ], "items": [ { "para": 0, "a": 2 }, { "para": 1, "a": 4 }, { "para": 2, "a": 0 } ] },
+      { "type": "completion", "instruction": "Complete the sentences. Use ONE WORD ONLY from the passage.", "items": [
+        { "q": "Social media makes it easy to ___ information.", "a": ["disseminate"], "word": "disseminate" },
+        { "q": "Misinformation can ___ public trust in institutions.", "a": ["undermine"], "word": "undermine" },
+        { "q": "Critics say some of the new rules are ___.", "a": ["ambiguous"], "word": "ambiguous" }
+      ]}
+    ]
+  }
+]

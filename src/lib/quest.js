@@ -16,7 +16,22 @@ export function newWordsToday(words, s) {
   const t = today();
   const introduced = Object.values(s.progress).filter((p) => p.intro === t).length;
   const quota = Math.max(0, s.settings.newPerDay - introduced);
-  return words.filter((w) => !s.progress[w.id]).slice(0, quota);
+  const fresh = words.filter((w) => !s.progress[w.id]);
+  const first = (s.learnNext || []).map((id) => fresh.find((w) => w.id === id)).filter(Boolean);
+  return [...first, ...fresh.filter((w) => !first.includes(w))].slice(0, quota);
+}
+
+// The quest's third task rotates through test-format drills, one per day.
+export const DRILLS = {
+  reading: { icon: '📖', title: 'Reading mini-passage', sub: 'T/F/NG, headings, completion · ~6 min', to: '/reading?quest=1' },
+  gap: { icon: '📝', title: 'Academic gap-fill', sub: '10 test-style sentences', to: '/play/gap' },
+  dictation: { icon: '🎧', title: 'Listening dictation', sub: 'Hear it, type it, spelling counts', to: '/play/dictation?mode=word' },
+  notes: { icon: '🗒', title: 'Listening note completion', sub: 'Fill in a form while you listen', to: '/listening?quest=1' },
+};
+export function todaysDrill(day = today()) {
+  const [y, m, d] = day.split('-').map(Number);
+  const n = Math.round(Date.UTC(y, m - 1, d) / 86400000);
+  return ['reading', 'gap', 'dictation', 'notes'][n % 4];
 }
 
 /** Today's flashcard queue: due words (capped) then new words. */

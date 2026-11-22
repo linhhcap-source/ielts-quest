@@ -38,3 +38,20 @@ const lc = (s) => s.toLowerCase();
 export function related(a, b) {
   return a.id === b.id || (a.synonyms || []).map(lc).includes(lc(b.word)) || (b.synonyms || []).map(lc).includes(lc(a.word));
 }
+
+/** Find the deck word for a token in a passage, allowing simple inflections (hindered, mitigates, identified). */
+export function findInDeck(token, words) {
+  const t = token.toLowerCase();
+  if (t.length < 3) return null;
+  for (const w of words) {
+    const base = w.word.toLowerCase();
+    if (t === base) return w;
+    const stems = [base, base.replace(/e$/, ''), base.replace(/y$/, 'i')];
+    if (base.length >= 4 && stems.some((s) => t.startsWith(s) && t.length - s.length <= 3 && /^(s|es|d|ed|ing|ies|ied|er|ers|ly)?$/.test(t.slice(s.length)))) return w;
+  }
+  for (const w of words) {
+    const forms = (w.family || '').toLowerCase().split(/[;,]/).map((f) => f.replace(/\(.*?\)/g, '').trim());
+    if (forms.includes(t)) return w;
+  }
+  return null;
+}

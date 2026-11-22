@@ -1,0 +1,95 @@
+[
+  {
+    "id": "housing-enquiry",
+    "title": "Student housing enquiry",
+    "section": "Section 1 style · form completion",
+    "instruction": "Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
+    "script": [
+      ["A", "Good morning, Student Housing Office. How can I help?"],
+      ["B", "Hi. I'm looking for a room for next semester."],
+      ["A", "Sure. Can I take your family name?"],
+      ["B", "It's Tran. T, R, A, N."],
+      ["A", "Thank you. And your student number?"],
+      ["B", "It's 4, 7, 2, 9, 1, 8, 6."],
+      ["A", "Which suburb would you prefer?"],
+      ["B", "Somewhere near the university. Ideally Carlton."],
+      ["A", "And what is your weekly budget?"],
+      ["B", "No more than 280 dollars a week."],
+      ["A", "Is there a reason you're leaving your current place?"],
+      ["B", "Yes. The rules about visitors are very stringent, so I'd like somewhere more flexible."],
+      ["A", "Understood. Anything else that's important to you?"],
+      ["B", "I need a quiet room. Noise can really hinder my concentration when I'm studying."],
+      ["A", "No problem. We'll contact you by email within five working days."]
+    ],
+    "form": {
+      "title": "Housing Application",
+      "fields": [
+        { "label": "Family name", "a": ["Tran"] },
+        { "label": "Student number", "a": ["4729186"] },
+        { "label": "Preferred suburb", "a": ["Carlton"] },
+        { "label": "Maximum weekly budget", "before": "$", "a": ["280"] },
+        { "label": "Problem with current place", "after": "rules about visitors", "a": ["stringent"], "word": "stringent" },
+        { "label": "Needs a quiet room because noise can", "after": "concentration", "a": ["hinder"], "word": "hinder" },
+        { "label": "Will be contacted within", "after": "working days", "a": ["5", "five"] }
+      ]
+    }
+  },
+  {
+    "id": "remote-work-tutorial",
+    "title": "Tutorial: a project on remote work",
+    "section": "Section 3 style · note completion",
+    "instruction": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+    "script": [
+      ["A", "So, Mia, how is your group's project on remote work going?"],
+      ["B", "Pretty well, thanks. We've decided to focus on how working from home affects productivity."],
+      ["A", "Good. What data are you using?"],
+      ["B", "We conducted a survey of 120 office workers here in Melbourne."],
+      ["A", "And what did you find?"],
+      ["B", "The results indicate that most people feel more productive at home, although many of them miss social contact."],
+      ["A", "Interesting. Did anything surprise you?"],
+      ["B", "Yes. A substantial number said they actually work longer hours, not shorter ones."],
+      ["A", "That's a valid point to include. What is your main recommendation?"],
+      ["B", "We think companies should facilitate a hybrid model, with two or three days a week in the office."],
+      ["A", "Sounds sensible. And when is the report due?"],
+      ["B", "On the fourteenth of October."]
+    ],
+    "form": {
+      "title": "Project notes",
+      "fields": [
+        { "label": "Focus: effect of working from home on", "a": ["productivity"] },
+        { "label": "Data: survey of", "after": "office workers", "a": ["120"] },
+        { "label": "Finding: most people feel more", "after": "at home", "a": ["productive"] },
+        { "label": "Surprise: a", "after": "number work longer hours", "a": ["substantial"], "word": "substantial" },
+        { "label": "Recommendation: companies should", "after": "a hybrid model", "a": ["facilitate"], "word": "facilitate" },
+        { "label": "Deadline:", "after": "October", "a": ["14", "14th", "fourteenth"] }
+      ]
+    }
+  },
+  {
+    "id": "microplastics-lecture",
+    "title": "Lecture: microplastics in the ocean",
+    "section": "Section 4 style · lecture notes",
+    "instruction": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+    "script": [
+      ["A", "Today I'd like to talk about microplastics, which are pieces of plastic smaller than five millimetres."],
+      ["A", "They have become prevalent in almost every ocean on the planet."],
+      ["A", "One major source is synthetic clothing. Every time we wash a polyester jacket, thousands of tiny fibres are released into the water."],
+      ["A", "Another source is the breakdown of larger plastic items, such as bottles and bags, which gradually deteriorate in sunlight."],
+      ["A", "The effects on marine life are a growing concern. Fish often mistake microplastics for food, and research suggests this can be detrimental to their growth."],
+      ["A", "So what can be done? Some countries have banned microbeads in cosmetics, and these bans have helped to curb one source of pollution."],
+      ["A", "Washing machine filters are another promising solution, although they are not yet widely used."]
+    ],
+    "form": {
+      "title": "Microplastics: lecture notes",
+      "fields": [
+        { "label": "Size: smaller than", "after": "millimetres", "a": ["5", "five"] },
+        { "label": "Now", "after": "in almost every ocean", "a": ["prevalent"], "word": "prevalent" },
+        { "label": "Source 1:", "after": "clothing, e.g. polyester", "a": ["synthetic"] },
+        { "label": "Source 2: larger items", "after": "in sunlight", "a": ["deteriorate"], "word": "deteriorate" },
+        { "label": "Effect: can be", "after": "to fish growth", "a": ["detrimental"], "word": "detrimental" },
+        { "label": "Microbead bans have helped to", "after": "pollution", "a": ["curb"], "word": "curb" },
+        { "label": "Solution: washing machine", "a": ["filters", "filter"] }
+      ]
+    }
+  }
+]

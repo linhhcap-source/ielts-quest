@@ -102,3 +102,20 @@ export function Empty({ icon = '✓', title, children }) {
     </div>
   );
 }
+
+/** Letter-by-letter comparison so spelling slips are visible. */
+export function SpellDiff({ typed, target }) {
+  return (
+    <span className="spell">
+      {target.split('').map((ch, i) => <span key={i} className={typed[i]?.toLowerCase() === ch.toLowerCase() ? 'ok' : 'miss'}>{ch}</span>)}
+    </span>
+  );
+}
+
+export function Sheet({ label, onClose, children }) {
+  return (
+    <div className="sheet-backdrop" onClick={onClose}>
+      <div className="sheet" role="dialog" aria-modal="true" aria-label={label} onClick={(e) => e.stopPropagation()}>{children}</div>
+    </div>
+  );
+}

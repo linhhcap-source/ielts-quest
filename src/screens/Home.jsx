@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { useStore, getWords, levelInfo, liveStreak, questDone } from '../lib/store';
-import { reviewQueue, dueWords, newWordsToday, stats } from '../lib/quest';
+import { reviewQueue, dueWords, newWordsToday, stats, DRILLS, todaysDrill } from '../lib/quest';
 import { today } from '../lib/srs';
 import { go } from '../lib/router';
 import { WordDetail } from '../components/ui';
@@ -21,6 +21,7 @@ export default function Home() {
   const fresh = newWordsToday(words, s).length;
   const queueLen = reviewQueue(words, s).length;
   const playedToday = s.streak.last === today();
+  const drill = todaysDrill();
 
   const tasks = [
     {
@@ -29,7 +30,7 @@ export default function Home() {
       to: '/play/flash?mode=quest', done: done.review || queueLen === 0,
     },
     { id: 'match', icon: '⚡', title: 'Synonym sprint', sub: 'Match 12 pairs against the clock', to: '/play/match?mode=syn', done: done.match },
-    { id: 'gap', icon: '📝', title: 'Academic gap-fill', sub: `10 test-style sentences · ${s.settings.gapTyped ? 'typed' : 'multiple choice'}`, to: '/play/gap', done: done.gap },
+    { id: 'drill', ...DRILLS[drill], title: `Format drill: ${DRILLS[drill].title}`, done: done.drill },
   ];
   const doneCount = tasks.filter((t) => t.done).length;
   const next = tasks.find((t) => !t.done);

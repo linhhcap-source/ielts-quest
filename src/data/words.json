@@ -1252,5 +1252,1164 @@
   "example": "Many rural hospitals do not receive *sufficient* funding.",
   "topic": "Health",
   "set": "AWL3"
+ },
+ {
+  "id": "approach",
+  "word": "approach",
+  "type": "noun",
+  "meaning": "a way of dealing with something",
+  "vi": "cách tiếp cận, phương pháp",
+  "family": "approach (v); approachable (adj)",
+  "collocation": "adopt an approach / a holistic approach",
+  "synonyms": [
+   "method",
+   "strategy",
+   "technique"
+  ],
+  "antonyms": [],
+  "example": "Many schools have adopted a more practical *approach* to science teaching.",
+  "topic": "Education",
+  "set": "AWL1"
+ },
+ {
+  "id": "assume",
+  "word": "assume",
+  "type": "verb",
+  "meaning": "to accept something as true without proof",
+  "vi": "giả định, cho rằng",
+  "family": "assumption (n)",
+  "collocation": "it is widely assumed that / assume responsibility",
+  "synonyms": [
+   "presume",
+   "suppose",
+   "take for granted"
+  ],
+  "antonyms": [
+   "prove",
+   "verify"
+  ],
+  "example": "We cannot simply *assume* that more technology means better learning.",
+  "topic": "Education",
+  "set": "AWL1"
+ },
+ {
+  "id": "authority",
+  "word": "authority",
+  "type": "noun",
+  "meaning": "an official organisation or the power to control something",
+  "vi": "chính quyền, thẩm quyền",
+  "family": "authorise (v); authoritative (adj)",
+  "collocation": "local authorities / have the authority to",
+  "synonyms": [
+   "power",
+   "jurisdiction",
+   "control"
+  ],
+  "antonyms": [],
+  "example": "Each local *authority* is responsible for waste collection in its area.",
+  "topic": "Government",
+  "set": "AWL1"
+ },
+ {
+  "id": "consistent",
+  "word": "consistent",
+  "type": "adj",
+  "meaning": "always behaving or happening in the same way",
+  "vi": "nhất quán, đều đặn",
+  "family": "consistency (n); consistently (adv)",
+  "collocation": "a consistent pattern / consistent with",
+  "synonyms": [
+   "steady",
+   "constant",
+   "uniform"
+  ],
+  "antonyms": [
+   "inconsistent",
+   "erratic"
+  ],
+  "example": "The data show a *consistent* rise in university enrolments over the decade.",
+  "topic": "Data/trends",
+  "set": "AWL1"
+ },
+ {
+  "id": "context",
+  "word": "context",
+  "type": "noun",
+  "meaning": "the situation in which something happens",
+  "vi": "bối cảnh, ngữ cảnh",
+  "family": "contextual (adj); contextualise (v)",
+  "collocation": "in this context / historical context",
+  "synonyms": [
+   "setting",
+   "background",
+   "circumstances"
+  ],
+  "antonyms": [],
+  "example": "Statistics must be understood in their social *context*.",
+  "topic": "Society",
+  "set": "AWL1"
+ },
+ {
+  "id": "distribute",
+  "word": "distribute",
+  "type": "verb",
+  "meaning": "to share things out among people or places",
+  "vi": "phân phối, phân bổ",
+  "family": "distribution (n); distributor (n)",
+  "collocation": "distribute resources / evenly distributed",
+  "synonyms": [
+   "allocate",
+   "share out",
+   "hand out"
+  ],
+  "antonyms": [
+   "collect",
+   "gather"
+  ],
+  "example": "Governments should *distribute* healthcare funding more fairly between regions.",
+  "topic": "Government",
+  "set": "AWL1"
+ },
+ {
+  "id": "economic",
+  "word": "economic",
+  "type": "adj",
+  "meaning": "relating to trade, industry and money",
+  "vi": "(thuộc) kinh tế",
+  "family": "economy (n); economics (n); economical (adj)",
+  "collocation": "economic growth / an economic downturn",
+  "synonyms": [
+   "financial",
+   "fiscal",
+   "commercial"
+  ],
+  "antonyms": [],
+  "example": "Tourism makes a major contribution to *economic* growth in coastal towns.",
+  "topic": "Government",
+  "set": "AWL1"
+ },
+ {
+  "id": "factor",
+  "word": "factor",
+  "type": "noun",
+  "meaning": "one of the things that influences a result",
+  "vi": "yếu tố, nhân tố",
+  "family": "factor in (v)",
+  "collocation": "a key factor / a contributing factor",
+  "synonyms": [
+   "element",
+   "cause",
+   "determinant"
+  ],
+  "antonyms": [],
+  "example": "Cost is the most important *factor* when students choose a university.",
+  "topic": "Education",
+  "set": "AWL1"
+ },
+ {
+  "id": "identify",
+  "word": "identify",
+  "type": "verb",
+  "meaning": "to recognise or discover something",
+  "vi": "xác định, nhận diện",
+  "family": "identification (n); identity (n); identifiable (adj)",
+  "collocation": "identify the causes / clearly identify",
+  "synonyms": [
+   "recognise",
+   "pinpoint",
+   "determine"
+  ],
+  "antonyms": [
+   "overlook"
+  ],
+  "example": "Researchers are trying to *identify* the main causes of youth unemployment.",
+  "topic": "Society",
+  "set": "AWL1"
+ },
+ {
+  "id": "indicate",
+  "word": "indicate",
+  "type": "verb",
+  "meaning": "to show or suggest that something is true",
+  "vi": "cho thấy, chỉ ra",
+  "family": "indication (n); indicator (n); indicative (adj)",
+  "collocation": "figures indicate that / clearly indicate",
+  "synonyms": [
+   "show",
+   "suggest",
+   "signal"
+  ],
+  "antonyms": [
+   "conceal"
+  ],
+  "example": "Recent surveys *indicate* that fewer teenagers are reading for pleasure.",
+  "topic": "Data/trends",
+  "set": "AWL1"
+ },
+ {
+  "id": "individual",
+  "word": "individual",
+  "type": "noun",
+  "meaning": "a single person, considered separately from a group",
+  "vi": "cá nhân",
+  "family": "individual (adj); individualism (n); individually (adv)",
+  "collocation": "each individual / the rights of the individual",
+  "synonyms": [
+   "person",
+   "citizen"
+  ],
+  "antonyms": [
+   "group",
+   "collective"
+  ],
+  "example": "Every *individual* has a responsibility to reduce household waste.",
+  "topic": "Society",
+  "set": "AWL1"
+ },
+ {
+  "id": "issue",
+  "word": "issue",
+  "type": "noun",
+  "meaning": "an important topic or problem that people discuss",
+  "vi": "vấn đề",
+  "family": "issue (v)",
+  "collocation": "a pressing issue / address the issue",
+  "synonyms": [
+   "problem",
+   "concern",
+   "matter"
+  ],
+  "antonyms": [
+   "solution"
+  ],
+  "example": "Housing affordability is a pressing *issue* in most Australian cities.",
+  "topic": "Society",
+  "set": "AWL1"
+ },
+ {
+  "id": "method",
+  "word": "method",
+  "type": "noun",
+  "meaning": "a particular way of doing something",
+  "vi": "phương pháp",
+  "family": "methodology (n); methodical (adj)",
+  "collocation": "an effective method / teaching methods",
+  "synonyms": [
+   "technique",
+   "procedure",
+   "system"
+  ],
+  "antonyms": [],
+  "example": "Flashcards are an effective *method* of learning new vocabulary.",
+  "topic": "Education",
+  "set": "AWL1"
+ },
+ {
+  "id": "occur",
+  "word": "occur",
+  "type": "verb",
+  "meaning": "to happen",
+  "vi": "xảy ra",
+  "family": "occurrence (n)",
+  "collocation": "occur frequently / naturally occurring",
+  "synonyms": [
+   "happen",
+   "take place",
+   "arise"
+  ],
+  "antonyms": [],
+  "example": "Most road accidents *occur* within a few kilometres of the driver's home.",
+  "topic": "Health",
+  "set": "AWL1"
+ },
+ {
+  "id": "policy",
+  "word": "policy",
+  "type": "noun",
+  "meaning": "a plan of action agreed by a government or organisation",
+  "vi": "chính sách",
+  "family": "policymaker (n)",
+  "collocation": "government policy / implement a policy",
+  "synonyms": [
+   "plan",
+   "guideline",
+   "programme"
+  ],
+  "antonyms": [],
+  "example": "The new *policy* aims to cut plastic waste by half.",
+  "topic": "Government",
+  "set": "AWL1"
+ },
+ {
+  "id": "principle",
+  "word": "principle",
+  "type": "noun",
+  "meaning": "a basic rule or belief that guides behaviour",
+  "vi": "nguyên tắc",
+  "family": "principled (adj)",
+  "collocation": "in principle / a fundamental principle",
+  "synonyms": [
+   "rule",
+   "standard",
+   "value"
+  ],
+  "antonyms": [],
+  "example": "Equal pay for equal work is a fundamental *principle* of a fair society.",
+  "topic": "Society",
+  "set": "AWL1"
+ },
+ {
+  "id": "require",
+  "word": "require",
+  "type": "verb",
+  "meaning": "to need or make something necessary",
+  "vi": "yêu cầu, đòi hỏi",
+  "family": "requirement (n)",
+  "collocation": "require attention / be required to",
+  "synonyms": [
+   "need",
+   "demand",
+   "necessitate"
+  ],
+  "antonyms": [],
+  "example": "Many jobs now *require* strong digital skills.",
+  "topic": "Technology",
+  "set": "AWL1"
+ },
+ {
+  "id": "respond",
+  "word": "respond",
+  "type": "verb",
+  "meaning": "to react or reply to something",
+  "vi": "phản ứng, đáp lại",
+  "family": "response (n); responsive (adj)",
+  "collocation": "respond to criticism / respond quickly",
+  "synonyms": [
+   "react",
+   "reply",
+   "answer"
+  ],
+  "antonyms": [
+   "ignore"
+  ],
+  "example": "Governments must *respond* quickly to public health emergencies.",
+  "topic": "Health",
+  "set": "AWL1"
+ },
+ {
+  "id": "source",
+  "word": "source",
+  "type": "noun",
+  "meaning": "the place or thing that something comes from",
+  "vi": "nguồn",
+  "family": "source (v)",
+  "collocation": "a reliable source / a source of income",
+  "synonyms": [
+   "origin",
+   "supply",
+   "root"
+  ],
+  "antonyms": [],
+  "example": "Wikipedia should not be the only *source* for an academic essay.",
+  "topic": "Media",
+  "set": "AWL1"
+ },
+ {
+  "id": "specific",
+  "word": "specific",
+  "type": "adj",
+  "meaning": "clearly defined or particular",
+  "vi": "cụ thể",
+  "family": "specify (v); specifically (adv); specification (n)",
+  "collocation": "specific examples / specific to",
+  "synonyms": [
+   "particular",
+   "precise",
+   "explicit"
+  ],
+  "antonyms": [
+   "general",
+   "vague"
+  ],
+  "example": "Support your argument with *specific* examples.",
+  "topic": "Argument",
+  "set": "AWL1"
+ },
+ {
+  "id": "achieve",
+  "word": "achieve",
+  "type": "verb",
+  "meaning": "to succeed in reaching a goal",
+  "vi": "đạt được",
+  "family": "achievement (n); achievable (adj)",
+  "collocation": "achieve a goal / achieve success",
+  "synonyms": [
+   "attain",
+   "accomplish",
+   "reach"
+  ],
+  "antonyms": [
+   "fail"
+  ],
+  "example": "Most students *achieve* better results when they study in short daily sessions.",
+  "topic": "Education",
+  "set": "AWL2"
+ },
+ {
+  "id": "affect",
+  "word": "affect",
+  "type": "verb",
+  "meaning": "to have an influence on someone or something",
+  "vi": "ảnh hưởng, tác động",
+  "family": "affected (adj) — note: effect is the noun",
+  "collocation": "adversely affect / directly affect",
+  "synonyms": [
+   "influence",
+   "alter",
+   "shape"
+  ],
+  "antonyms": [],
+  "example": "Air pollution can seriously *affect* children's lung development.",
+  "topic": "Health",
+  "set": "AWL2"
+ },
+ {
+  "id": "aspect",
+  "word": "aspect",
+  "type": "noun",
+  "meaning": "one part or feature of a situation",
+  "vi": "khía cạnh",
+  "family": "—",
+  "collocation": "every aspect of / a key aspect",
+  "synonyms": [
+   "facet",
+   "dimension",
+   "side"
+  ],
+  "antonyms": [],
+  "example": "Technology now affects almost every *aspect* of daily life.",
+  "topic": "Technology",
+  "set": "AWL2"
+ },
+ {
+  "id": "complex",
+  "word": "complex",
+  "type": "adj",
+  "meaning": "having many connected parts; difficult to understand",
+  "vi": "phức tạp",
+  "family": "complexity (n)",
+  "collocation": "a complex issue / highly complex",
+  "synonyms": [
+   "complicated",
+   "intricate",
+   "involved"
+  ],
+  "antonyms": [
+   "simple",
+   "straightforward"
+  ],
+  "example": "Climate change is a *complex* problem with no single solution.",
+  "topic": "Environment",
+  "set": "AWL2"
+ },
+ {
+  "id": "conduct",
+  "word": "conduct",
+  "type": "verb",
+  "meaning": "to organise and carry out an activity",
+  "vi": "tiến hành, thực hiện",
+  "family": "conduct (n)",
+  "collocation": "conduct research / conduct a survey",
+  "synonyms": [
+   "carry out",
+   "perform",
+   "undertake"
+  ],
+  "antonyms": [],
+  "example": "Universities *conduct* research that benefits the wider community.",
+  "topic": "Education",
+  "set": "AWL2"
+ },
+ {
+  "id": "consumer",
+  "word": "consumer",
+  "type": "noun",
+  "meaning": "a person who buys goods or services",
+  "vi": "người tiêu dùng",
+  "family": "consume (v); consumption (n)",
+  "collocation": "consumer demand / consumer protection",
+  "synonyms": [
+   "customer",
+   "buyer",
+   "purchaser"
+  ],
+  "antonyms": [
+   "producer",
+   "supplier"
+  ],
+  "example": "Every *consumer* has the right to accurate product labelling.",
+  "topic": "Society",
+  "set": "AWL2"
+ },
+ {
+  "id": "element",
+  "word": "element",
+  "type": "noun",
+  "meaning": "one part of something",
+  "vi": "yếu tố, thành phần",
+  "family": "elementary (adj)",
+  "collocation": "a key element / an element of risk",
+  "synonyms": [
+   "component",
+   "part",
+   "ingredient"
+  ],
+  "antonyms": [
+   "whole"
+  ],
+  "example": "Teamwork is an essential *element* of most modern workplaces.",
+  "topic": "Society",
+  "set": "AWL2"
+ },
+ {
+  "id": "feature",
+  "word": "feature",
+  "type": "noun",
+  "meaning": "an important or typical part of something",
+  "vi": "đặc điểm",
+  "family": "feature (v)",
+  "collocation": "a key feature / a striking feature",
+  "synonyms": [
+   "characteristic",
+   "attribute",
+   "trait"
+  ],
+  "antonyms": [],
+  "example": "The most striking *feature* of the graph is the sharp rise after 2010.",
+  "topic": "Data/trends",
+  "set": "AWL2"
+ },
+ {
+  "id": "impact",
+  "word": "impact",
+  "type": "noun",
+  "meaning": "a strong effect on something",
+  "vi": "tác động, ảnh hưởng",
+  "family": "impact (v)",
+  "collocation": "have an impact on / a significant impact",
+  "synonyms": [
+   "effect",
+   "influence",
+   "consequence"
+  ],
+  "antonyms": [],
+  "example": "Social media has had a huge *impact* on how young people communicate.",
+  "topic": "Media",
+  "set": "AWL2"
+ },
+ {
+  "id": "invest",
+  "word": "invest",
+  "type": "verb",
+  "meaning": "to put money, time or effort into something for future benefit",
+  "vi": "đầu tư",
+  "family": "investment (n); investor (n)",
+  "collocation": "invest in / invest heavily",
+  "synonyms": [
+   "fund",
+   "finance",
+   "spend on"
+  ],
+  "antonyms": [
+   "withdraw",
+   "divest"
+  ],
+  "example": "Governments should *invest* more in early childhood education.",
+  "topic": "Government",
+  "set": "AWL2"
+ },
+ {
+  "id": "obtain",
+  "word": "obtain",
+  "type": "verb",
+  "meaning": "to get something, especially with effort",
+  "vi": "thu được, có được",
+  "family": "obtainable (adj)",
+  "collocation": "obtain permission / obtain information",
+  "synonyms": [
+   "acquire",
+   "gain",
+   "secure"
+  ],
+  "antonyms": [
+   "lose"
+  ],
+  "example": "Researchers must *obtain* consent from all participants.",
+  "topic": "Education",
+  "set": "AWL2"
+ },
+ {
+  "id": "participate",
+  "word": "participate",
+  "type": "verb",
+  "meaning": "to take part in an activity",
+  "vi": "tham gia",
+  "family": "participation (n); participant (n)",
+  "collocation": "participate in / actively participate",
+  "synonyms": [
+   "take part",
+   "engage",
+   "join in"
+  ],
+  "antonyms": [
+   "abstain",
+   "withdraw"
+  ],
+  "example": "Students who *participate* in sport tend to have better mental health.",
+  "topic": "Health",
+  "set": "AWL2"
+ },
+ {
+  "id": "primary",
+  "word": "primary",
+  "type": "adj",
+  "meaning": "main or most important",
+  "vi": "chính, chủ yếu",
+  "family": "primarily (adv)",
+  "collocation": "the primary cause / a primary concern",
+  "synonyms": [
+   "main",
+   "chief",
+   "principal"
+  ],
+  "antonyms": [
+   "secondary",
+   "minor"
+  ],
+  "example": "Cars are the *primary* source of noise pollution in cities.",
+  "topic": "Environment",
+  "set": "AWL2"
+ },
+ {
+  "id": "region",
+  "word": "region",
+  "type": "noun",
+  "meaning": "a large area of a country or the world",
+  "vi": "vùng, khu vực",
+  "family": "regional (adj)",
+  "collocation": "rural regions / regional differences",
+  "synonyms": [
+   "area",
+   "zone",
+   "district"
+  ],
+  "antonyms": [],
+  "example": "Unemployment is highest in the northern *region* of the country.",
+  "topic": "Data/trends",
+  "set": "AWL2"
+ },
+ {
+  "id": "relevant",
+  "word": "relevant",
+  "type": "adj",
+  "meaning": "connected with what is being discussed",
+  "vi": "liên quan, thích đáng",
+  "family": "relevance (n); irrelevant (adj)",
+  "collocation": "relevant to / highly relevant",
+  "synonyms": [
+   "pertinent",
+   "applicable",
+   "related"
+  ],
+  "antonyms": [
+   "irrelevant",
+   "unrelated"
+  ],
+  "example": "Only include ideas that are *relevant* to the question.",
+  "topic": "Argument",
+  "set": "AWL2"
+ },
+ {
+  "id": "resource",
+  "word": "resource",
+  "type": "noun",
+  "meaning": "a useful supply of money, materials, skills, etc.",
+  "vi": "tài nguyên, nguồn lực",
+  "family": "resourceful (adj)",
+  "collocation": "natural resources / allocate resources",
+  "synonyms": [
+   "supply",
+   "asset",
+   "reserve"
+  ],
+  "antonyms": [],
+  "example": "Water is the most precious natural *resource* in dry regions.",
+  "topic": "Environment",
+  "set": "AWL2"
+ },
+ {
+  "id": "seek",
+  "word": "seek",
+  "type": "verb",
+  "meaning": "to try to find or get something",
+  "vi": "tìm kiếm",
+  "family": "seeker (n)",
+  "collocation": "seek advice / seek help",
+  "synonyms": [
+   "look for",
+   "pursue",
+   "search for"
+  ],
+  "antonyms": [
+   "avoid"
+  ],
+  "example": "More young people now *seek* help for mental health problems.",
+  "topic": "Health",
+  "set": "AWL2"
+ },
+ {
+  "id": "strategy",
+  "word": "strategy",
+  "type": "noun",
+  "meaning": "a plan designed to achieve a long-term aim",
+  "vi": "chiến lược",
+  "family": "strategic (adj); strategically (adv)",
+  "collocation": "develop a strategy / an effective strategy",
+  "synonyms": [
+   "plan",
+   "tactic",
+   "scheme"
+  ],
+  "antonyms": [],
+  "example": "The city needs a long-term *strategy* to reduce traffic congestion.",
+  "topic": "Government",
+  "set": "AWL2"
+ },
+ {
+  "id": "survey",
+  "word": "survey",
+  "type": "noun",
+  "meaning": "a set of questions asked to many people to find out their views",
+  "vi": "cuộc khảo sát",
+  "family": "survey (v)",
+  "collocation": "conduct a survey / a recent survey",
+  "synonyms": [
+   "poll",
+   "questionnaire",
+   "study"
+  ],
+  "antonyms": [],
+  "example": "A recent *survey* found that most commuters would cycle if roads were safer.",
+  "topic": "Data/trends",
+  "set": "AWL2"
+ },
+ {
+  "id": "traditional",
+  "word": "traditional",
+  "type": "adj",
+  "meaning": "following customs that have existed for a long time",
+  "vi": "truyền thống",
+  "family": "tradition (n); traditionally (adv)",
+  "collocation": "traditional values / traditional methods",
+  "synonyms": [
+   "conventional",
+   "customary",
+   "established"
+  ],
+  "antonyms": [
+   "modern",
+   "innovative"
+  ],
+  "example": "Online courses are replacing *traditional* lectures at some universities.",
+  "topic": "Education",
+  "set": "AWL2"
+ },
+ {
+  "id": "circumstance",
+  "word": "circumstance",
+  "type": "noun",
+  "meaning": "a fact or condition that affects a situation (often plural)",
+  "vi": "hoàn cảnh, tình huống",
+  "family": "circumstantial (adj)",
+  "collocation": "under no circumstances / personal circumstances",
+  "synonyms": [
+   "situation",
+   "condition",
+   "context"
+  ],
+  "antonyms": [],
+  "example": "Financial aid should depend on each student's personal *circumstances*.",
+  "topic": "Society",
+  "set": "AWL3"
+ },
+ {
+  "id": "compensate",
+  "word": "compensate",
+  "type": "verb",
+  "meaning": "to pay or give something to make up for loss or harm",
+  "vi": "bồi thường, bù đắp",
+  "family": "compensation (n)",
+  "collocation": "compensate for / fully compensate",
+  "synonyms": [
+   "make up for",
+   "offset",
+   "reimburse"
+  ],
+  "antonyms": [],
+  "example": "Airlines must *compensate* passengers for long delays.",
+  "topic": "Society",
+  "set": "AWL3"
+ },
+ {
+  "id": "component",
+  "word": "component",
+  "type": "noun",
+  "meaning": "one of the parts of a system",
+  "vi": "thành phần, bộ phận",
+  "family": "—",
+  "collocation": "a key component / an essential component",
+  "synonyms": [
+   "part",
+   "constituent",
+   "ingredient"
+  ],
+  "antonyms": [
+   "whole"
+  ],
+  "example": "Exercise is a key *component* of a healthy lifestyle.",
+  "topic": "Health",
+  "set": "AWL3"
+ },
+ {
+  "id": "consent",
+  "word": "consent",
+  "type": "noun",
+  "meaning": "permission or agreement",
+  "vi": "sự đồng ý, sự cho phép",
+  "family": "consent (v)",
+  "collocation": "give consent / without consent",
+  "synonyms": [
+   "permission",
+   "approval",
+   "agreement"
+  ],
+  "antonyms": [
+   "refusal",
+   "objection"
+  ],
+  "example": "Apps should not collect personal data without the user's *consent*.",
+  "topic": "Technology",
+  "set": "AWL3"
+ },
+ {
+  "id": "constant",
+  "word": "constant",
+  "type": "adj",
+  "meaning": "staying the same, or happening all the time",
+  "vi": "không đổi, liên tục",
+  "family": "constantly (adv)",
+  "collocation": "remain constant / constant pressure",
+  "synonyms": [
+   "steady",
+   "stable",
+   "unchanging"
+  ],
+  "antonyms": [
+   "fluctuating",
+   "variable"
+  ],
+  "example": "Sales remained *constant* at around two million units between 2015 and 2018.",
+  "topic": "Data/trends",
+  "set": "AWL3"
+ },
+ {
+  "id": "criteria",
+  "word": "criteria",
+  "type": "noun",
+  "meaning": "standards used to judge something (plural of criterion)",
+  "vi": "tiêu chí",
+  "family": "criterion (n, singular)",
+  "collocation": "meet the criteria / selection criteria",
+  "synonyms": [
+   "standards",
+   "benchmarks",
+   "measures"
+  ],
+  "antonyms": [],
+  "example": "Applicants must meet strict *criteria* to receive a scholarship.",
+  "topic": "Education",
+  "set": "AWL3"
+ },
+ {
+  "id": "emphasis",
+  "word": "emphasis",
+  "type": "noun",
+  "meaning": "special importance given to something",
+  "vi": "sự nhấn mạnh",
+  "family": "emphasise (v); emphatic (adj)",
+  "collocation": "place emphasis on / a strong emphasis",
+  "synonyms": [
+   "stress",
+   "focus",
+   "priority"
+  ],
+  "antonyms": [],
+  "example": "Schools place too much *emphasis* on exam results.",
+  "topic": "Education",
+  "set": "AWL3"
+ },
+ {
+  "id": "exclude",
+  "word": "exclude",
+  "type": "verb",
+  "meaning": "to deliberately not include someone or something",
+  "vi": "loại trừ, gạt ra",
+  "family": "exclusion (n); exclusive (adj)",
+  "collocation": "exclude from / socially excluded",
+  "synonyms": [
+   "leave out",
+   "bar",
+   "omit"
+  ],
+  "antonyms": [
+   "include",
+   "admit"
+  ],
+  "example": "High fees may *exclude* poorer families from good childcare.",
+  "topic": "Society",
+  "set": "AWL3"
+ },
+ {
+  "id": "framework",
+  "word": "framework",
+  "type": "noun",
+  "meaning": "a system of rules or ideas used to plan or decide something",
+  "vi": "khuôn khổ, cơ cấu",
+  "family": "—",
+  "collocation": "a legal framework / provide a framework",
+  "synonyms": [
+   "structure",
+   "system",
+   "basis"
+  ],
+  "antonyms": [],
+  "example": "A clear legal *framework* is needed to regulate artificial intelligence.",
+  "topic": "Technology",
+  "set": "AWL3"
+ },
+ {
+  "id": "fund",
+  "word": "fund",
+  "type": "verb",
+  "meaning": "to provide money for something",
+  "vi": "tài trợ, cấp vốn",
+  "family": "fund (n); funding (n)",
+  "collocation": "publicly funded / fund research",
+  "synonyms": [
+   "finance",
+   "sponsor",
+   "subsidise"
+  ],
+  "antonyms": [
+   "defund"
+  ],
+  "example": "Should taxpayers *fund* university education for everyone?",
+  "topic": "Government",
+  "set": "AWL3"
+ },
+ {
+  "id": "illustrate",
+  "word": "illustrate",
+  "type": "verb",
+  "meaning": "to show or explain something clearly, often with examples or pictures",
+  "vi": "minh hoạ",
+  "family": "illustration (n); illustrative (adj)",
+  "collocation": "illustrate the point / clearly illustrate",
+  "synonyms": [
+   "show",
+   "depict",
+   "demonstrate"
+  ],
+  "antonyms": [
+   "obscure"
+  ],
+  "example": "The pie charts *illustrate* how household spending changed between 1990 and 2020.",
+  "topic": "Data/trends",
+  "set": "AWL3"
+ },
+ {
+  "id": "initial",
+  "word": "initial",
+  "type": "adj",
+  "meaning": "happening at the beginning",
+  "vi": "ban đầu",
+  "family": "initially (adv); initiate (v)",
+  "collocation": "the initial stage / an initial reaction",
+  "synonyms": [
+   "first",
+   "early",
+   "opening"
+  ],
+  "antonyms": [
+   "final",
+   "later"
+  ],
+  "example": "Despite *initial* opposition, the smoking ban became widely accepted.",
+  "topic": "Health",
+  "set": "AWL3"
+ },
+ {
+  "id": "justify",
+  "word": "justify",
+  "type": "verb",
+  "meaning": "to show that a decision or action is reasonable",
+  "vi": "biện minh, chứng minh là đúng",
+  "family": "justification (n); justifiable (adj)",
+  "collocation": "justify the cost / difficult to justify",
+  "synonyms": [
+   "defend",
+   "warrant",
+   "vindicate"
+  ],
+  "antonyms": [
+   "condemn"
+  ],
+  "example": "It is difficult to *justify* spending billions on space exploration while poverty persists.",
+  "topic": "Argument",
+  "set": "AWL3"
+ },
+ {
+  "id": "minority",
+  "word": "minority",
+  "type": "noun",
+  "meaning": "a smaller group within a larger group",
+  "vi": "thiểu số",
+  "family": "minor (adj)",
+  "collocation": "a small minority / ethnic minorities",
+  "synonyms": [
+   "fraction",
+   "small group"
+  ],
+  "antonyms": [
+   "majority"
+  ],
+  "example": "Only a small *minority* of residents opposed the new bike lanes.",
+  "topic": "Society",
+  "set": "AWL3"
+ },
+ {
+  "id": "outcome",
+  "word": "outcome",
+  "type": "noun",
+  "meaning": "the final result of an action or process",
+  "vi": "kết quả",
+  "family": "—",
+  "collocation": "a positive outcome / learning outcomes",
+  "synonyms": [
+   "result",
+   "upshot",
+   "end result"
+  ],
+  "antonyms": [
+   "cause"
+  ],
+  "example": "The *outcome* of the election surprised many analysts.",
+  "topic": "Government",
+  "set": "AWL3"
+ },
+ {
+  "id": "rely",
+  "word": "rely",
+  "type": "verb",
+  "meaning": "to depend on someone or something",
+  "vi": "dựa vào, phụ thuộc",
+  "family": "reliance (n); reliable (adj); reliant (adj)",
+  "collocation": "rely on / rely heavily on",
+  "synonyms": [
+   "depend",
+   "count on",
+   "lean on"
+  ],
+  "antonyms": [],
+  "example": "Many rural communities *rely* on tourism for income.",
+  "topic": "Society",
+  "set": "AWL3"
+ },
+ {
+  "id": "scheme",
+  "word": "scheme",
+  "type": "noun",
+  "meaning": "an official plan or system (British/Australian English)",
+  "vi": "kế hoạch, chương trình",
+  "family": "—",
+  "collocation": "a recycling scheme / a government scheme",
+  "synonyms": [
+   "programme",
+   "plan",
+   "initiative"
+  ],
+  "antonyms": [],
+  "example": "The council launched a bike-sharing *scheme* to reduce car use.",
+  "topic": "Environment",
+  "set": "AWL3"
+ },
+ {
+  "id": "shift",
+  "word": "shift",
+  "type": "noun",
+  "meaning": "a change in position, direction or attitude",
+  "vi": "sự chuyển dịch, thay đổi",
+  "family": "shift (v)",
+  "collocation": "a shift towards / a major shift",
+  "synonyms": [
+   "change",
+   "move",
+   "transition"
+  ],
+  "antonyms": [
+   "continuity"
+  ],
+  "example": "There has been a clear *shift* towards renewable energy.",
+  "topic": "Environment",
+  "set": "AWL3"
+ },
+ {
+  "id": "valid",
+  "word": "valid",
+  "type": "adj",
+  "meaning": "based on sound reasoning; officially acceptable",
+  "vi": "hợp lý, có căn cứ; hợp lệ",
+  "family": "validity (n); validate (v)",
+  "collocation": "a valid point / a valid argument",
+  "synonyms": [
+   "sound",
+   "legitimate",
+   "well-founded"
+  ],
+  "antonyms": [
+   "invalid",
+   "flawed"
+  ],
+  "example": "Both sides of the debate make *valid* points.",
+  "topic": "Argument",
+  "set": "AWL3"
+ },
+ {
+  "id": "volume",
+  "word": "volume",
+  "type": "noun",
+  "meaning": "the amount or quantity of something",
+  "vi": "khối lượng, lượng",
+  "family": "—",
+  "collocation": "traffic volume / a large volume of",
+  "synonyms": [
+   "amount",
+   "quantity",
+   "level"
+  ],
+  "antonyms": [],
+  "example": "The *volume* of online shopping tripled during the pandemic.",
+  "topic": "Data/trends",
+  "set": "AWL3"
  }
 ]

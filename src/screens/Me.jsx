@@ -2,14 +2,9 @@ import { useRef, useState } from 'react';
 import { useStore, getWords, levelInfo, liveStreak, updateSettings, exportJSON, importJSON, resetAll } from '../lib/store';
 import { stats } from '../lib/quest';
 import { today } from '../lib/srs';
-
-function download(name, text) {
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
-  a.download = name;
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-}
+import { download } from '../lib/download';
+import { wordsToCSV } from '../lib/csv';
+import { go } from '../lib/router';
 
 export default function Me() {
   const s = useStore();
@@ -69,6 +64,11 @@ export default function Me() {
           <button className="btn primary" onClick={() => download(`ielts-quest-backup-${today()}.json`, exportJSON())}>Export JSON</button>
           <button className="btn ghost" onClick={() => fileRef.current.click()}>Import JSON</button>
           <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={onImport} />
+        </div>
+        <p className="muted small">CSV is for your spreadsheet: all words with their box and review dates. JSON is the full backup (XP, streak, settings).</p>
+        <div className="row gap wrap">
+          <button className="btn ghost" onClick={() => download(`ielts-quest-words-${today()}.csv`, '\uFEFF' + wordsToCSV(getWords(s), s.progress), 'text/csv')}>Export CSV</button>
+          <button className="btn ghost" onClick={() => go('/words/import')}>Import CSV</button>
         </div>
         {msg && <p className="note">{msg}</p>}
       </section>

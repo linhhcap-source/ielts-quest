@@ -14,10 +14,15 @@ export default function Practise() {
     { icon: '⌨', title: 'Gap-fill · typed', sub: 'Spelling counts', to: '/play/gap?mode=typed' },
     { icon: '🔁', title: 'Extra flashcards', sub: 'Words you have started', to: '/play/flash?mode=extra' },
   ];
+  const formats = [
+    { icon: '📖', title: 'Reading', sub: 'Mini passages · T/F/NG, headings', to: '/reading' },
+    { icon: '🎧', title: 'Listening', sub: 'Dictation · form & note completion', to: '/listening' },
+    { icon: '🔄', title: 'Paraphrase Bank', sub: 'Question words → your words', to: '/paraphrase' },
+    { icon: '❓', title: 'Paraphrase quiz', sub: '10 quick questions', to: '/play/para' },
+  ];
   const soon = [
-    ['Collocation builder', 'v0.3'], ['Word family switch', 'v0.3'], ['Upgrade challenge', 'v0.3'], ['60-second speed round', 'v0.3'],
-    ['Reading passages', 'v0.2'], ['Listening dictation', 'v0.2'], ['Paraphrase Bank', 'v0.2'],
-    ['Writing Task 1', 'v0.3'], ['Writing Task 2', 'v0.3'], ['Speaking cue cards', 'v0.3'], ['Weekly boss battle', 'v0.3'],
+    'Collocation builder', 'Word family switch', 'Upgrade challenge', '60-second speed round',
+    'Writing Task 1', 'Writing Task 2', 'Speaking cue cards', 'Weekly boss battle', 'Full dashboard',
   ];
   return (
     <div className="screen">
@@ -32,9 +37,19 @@ export default function Practise() {
           </button>
         ))}
       </div>
-      <h2 className="section-title">Coming next</h2>
+      <h2 className="section-title">Test formats</h2>
+      <div className="mode-grid">
+        {formats.map((m) => (
+          <button key={m.title} className="mode" onClick={() => go(m.to)}>
+            <span className="mode-icon" aria-hidden>{m.icon}</span>
+            <b>{m.title}</b>
+            <span className="muted small">{m.sub}</span>
+          </button>
+        ))}
+      </div>
+      <h2 className="section-title">Coming in step 3</h2>
       <div className="soon">
-        {soon.map(([t, v]) => <span key={t} className="chip">{t} <i>{v}</i></span>)}
+        {soon.map((t) => <span key={t} className="chip">{t}</span>)}
       </div>
     </div>
   );

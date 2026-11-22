@@ -14,6 +14,8 @@ const defaults = () => ({
   customWords: [],      // words added by the user (same shape as words.json)
   history: {},          // 'YYYY-MM-DD' -> { xp, answers, right, sessions }
   quest: { day: null, done: {} },
+  results: {},          // 'reading:<id>' / 'notes:<id>' -> { best, total, last }
+  learnNext: [],        // word ids to introduce before the normal order
   settings: { newPerDay: 8, reviewCap: 20, speechRate: 0.95, gapTyped: false },
 });
 
@@ -95,8 +97,12 @@ export function addXp(n) {
   set((s) => ({ ...s, xp: s.xp + n, history: bumpHistory(s, { xp: n }) }));
 }
 
-export const QUEST_TASKS = ['review', 'match', 'gap'];
-export const questDone = (s = state) => (s.quest.day === today() ? s.quest.done : {});
+export const QUEST_TASKS = ['review', 'match', 'drill'];
+export function questDone(s = state) {
+  if (s.quest.day !== today()) return {};
+  const d = s.quest.done;
+  return d.gap && !d.drill ? { ...d, drill: true } : d; // older saves used 'gap'
+}
 
 /** Call at the end of every session. Updates streak, ticks quest task, pays bonuses. */
 export function finishSession(questTask) {
@@ -130,6 +136,44 @@ export function liveStreak(s = state) {
   return 0;
 }
 
+export function saveResult(key, score, total) {
+  set((s) => {
+    const prev = s.results[key];
+    return { ...s, results: { ...s.results, [key]: { best: Math.max(prev?.best || 0, score), total, last: today() } } };
+  });
+}
+
+/** Put a word at the front of the new-word queue (e.g. tapped in a reading passage). */
+export function queueLearnNext(id) {
+  set((s) => ({ ...s, learnNext: [id, ...s.learnNext.filter((x) => x !== id)] }));
+}
+
+/**
+ * Bulk import (CSV). rows: [{ word: {...}, progress: {...}|null }].
+ * overwrite: replace fields of words already in the deck; otherwise only new words are added.
+ */
+export function importWords(rows, { overwrite = false, withProgress = true } = {}) {
+  let added = 0, updated = 0, progressSet = 0;
+  set((s) => {
+    const all = new Map(getWords(s).map((w) => [w.id, w]));
+    const custom = new Map(s.customWords.map((w) => [w.id, w]));
+    const progress = { ...s.progress };
+    for (const { word, progress: p } of rows) {
+      const existing = all.get(word.id);
+      if (!existing) { custom.set(word.id, word); all.set(word.id, word); added++; }
+      else if (overwrite) {
+        const merged = { ...existing };
+        for (const [k, v] of Object.entries(word)) if (k !== 'set' && v && (!Array.isArray(v) || v.length)) merged[k] = v;
+        delete merged.custom;
+        custom.set(word.id, merged); updated++;
+      }
+      if (withProgress && p) { progress[word.id] = { ...progress[word.id], ...p }; progressSet++; }
+    }
+    return { ...s, customWords: [...custom.values()], progress };
+  });
+  return { added, updated, progressSet };
+}
+
 export function updateSettings(patch) {
   set((s) => ({ ...s, settings: { ...s.settings, ...patch } }));
 }
@@ -149,7 +193,7 @@ export function exportJSON() {
 export function importJSON(text) {
   const data = JSON.parse(text);
   if (!data || typeof data !== 'object' || !data.progress) throw new Error('This file does not look like an IELTS Quest backup.');
-  const { app, exported, ...rest } = data;
+  const { app: _app, exported: _exported, ...rest } = data;
   set(() => hydrate(rest));
 }
 export function resetAll() {

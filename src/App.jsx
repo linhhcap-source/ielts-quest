@@ -7,6 +7,14 @@ import Me from './screens/Me';
 import Flashcards from './screens/Flashcards';
 import Match from './screens/Match';
 import GapFill from './screens/GapFill';
+import ReadingList from './screens/ReadingList';
+import Reading from './screens/Reading';
+import ListeningHub from './screens/ListeningHub';
+import Dictation from './screens/Dictation';
+import Notes from './screens/Notes';
+import Paraphrase from './screens/Paraphrase';
+import ParaQuiz from './screens/ParaQuiz';
+import ImportCSV from './screens/ImportCSV';
 
 const ic = (d) => <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">{d}</svg>;
 const TABS = [
@@ -25,6 +33,14 @@ export default function App() {
     case '/practise': screen = <Practise />; break;
     case '/words': screen = <Words />; break;
     case '/words/add': screen = <AddWord id={query.id} />; break;
+    case '/words/import': screen = <ImportCSV />; break;
+    case '/reading': screen = <ReadingList />; break;
+    case '/listening': screen = <ListeningHub />; break;
+    case '/paraphrase': screen = <Paraphrase />; break;
+    case '/play/reading': screen = <Reading key={query.id} id={query.id} />; break;
+    case '/play/dictation': screen = <Dictation key={JSON.stringify(query)} mode={query.mode || 'word'} />; break;
+    case '/play/notes': screen = <Notes key={query.id} id={query.id} />; break;
+    case '/play/para': screen = <ParaQuiz key={JSON.stringify(query)} />; break;
     case '/me': screen = <Me />; break;
     case '/play/flash': screen = <Flashcards key={JSON.stringify(query)} mode={query.mode || 'quest'} />; break;
     case '/play/match': screen = <Match key={JSON.stringify(query)} mode={query.mode || 'syn'} />; break;
@@ -38,7 +54,7 @@ export default function App() {
       {!inGame && (
         <nav className="tabbar" aria-label="Main">
           {TABS.map((t) => {
-            const active = t.path === '/' ? path === '/' : path.startsWith(t.path);
+            const active = t.path === '/' ? path === '/' : t.path === '/practise' ? ['/practise', '/reading', '/listening', '/paraphrase'].includes(path) : path.startsWith(t.path);
             return (
               <button key={t.path} className={`tab ${active ? 'active' : ''}`} onClick={() => go(t.path)} aria-current={active ? 'page' : undefined}>
                 <span className="tab-icon" aria-hidden>{t.icon}</span>
