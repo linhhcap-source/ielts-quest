@@ -1,0 +1,1256 @@
+[
+ {
+  "id": "hinder",
+  "word": "hinder",
+  "type": "verb",
+  "meaning": "to make it difficult for something to happen or progress",
+  "vi": "cản trở, gây khó khăn",
+  "family": "hindrance (n); unhindered (adj)",
+  "collocation": "hinder progress / hinder development",
+  "synonyms": [
+   "impede",
+   "hamper",
+   "obstruct"
+  ],
+  "antonyms": [
+   "facilitate",
+   "assist"
+  ],
+  "example": "A lack of reliable internet can *hinder* students' progress in online courses.",
+  "topic": "Education",
+  "set": "core"
+ },
+ {
+  "id": "stringent",
+  "word": "stringent",
+  "type": "adj",
+  "meaning": "(of rules or conditions) very strict and precise",
+  "vi": "nghiêm ngặt, khắt khe",
+  "family": "stringency (n); stringently (adv)",
+  "collocation": "stringent regulations / stringent controls",
+  "synonyms": [
+   "strict",
+   "rigorous",
+   "tough"
+  ],
+  "antonyms": [
+   "lenient",
+   "lax"
+  ],
+  "example": "Governments should introduce more *stringent* regulations on industrial emissions.",
+  "topic": "Government",
+  "set": "core"
+ },
+ {
+  "id": "disseminate",
+  "word": "disseminate",
+  "type": "verb",
+  "meaning": "to spread information or knowledge widely",
+  "vi": "phổ biến, lan truyền (thông tin)",
+  "family": "dissemination (n)",
+  "collocation": "disseminate information / disseminate findings",
+  "synonyms": [
+   "spread",
+   "circulate",
+   "distribute"
+  ],
+  "antonyms": [
+   "suppress",
+   "withhold"
+  ],
+  "example": "Social media allows health authorities to *disseminate* information quickly.",
+  "topic": "Media",
+  "set": "core"
+ },
+ {
+  "id": "institutionalise",
+  "word": "institutionalise",
+  "type": "verb",
+  "meaning": "to make something an established, official part of a system or organisation",
+  "vi": "thể chế hoá",
+  "family": "institution (n); institutional (adj); institutionalisation (n)",
+  "collocation": "institutionalise a practice / become institutionalised",
+  "synonyms": [
+   "establish",
+   "formalise",
+   "embed"
+  ],
+  "antonyms": [
+   "abolish",
+   "informalise"
+  ],
+  "example": "Some argue that schools should *institutionalise* mental health support for all pupils.",
+  "topic": "Society",
+  "set": "core"
+ },
+ {
+  "id": "mitigate",
+  "word": "mitigate",
+  "type": "verb",
+  "meaning": "to make something bad less severe or harmful",
+  "vi": "giảm nhẹ, làm dịu bớt",
+  "family": "mitigation (n); mitigating (adj)",
+  "collocation": "mitigate the effects / mitigate the impact",
+  "synonyms": [
+   "reduce",
+   "lessen",
+   "alleviate"
+  ],
+  "antonyms": [
+   "aggravate",
+   "exacerbate"
+  ],
+  "example": "Planting trees in cities can *mitigate* the effects of rising temperatures.",
+  "topic": "Environment",
+  "set": "core"
+ },
+ {
+  "id": "exacerbate",
+  "word": "exacerbate",
+  "type": "verb",
+  "meaning": "to make a problem or bad situation worse",
+  "vi": "làm trầm trọng thêm",
+  "family": "exacerbation (n)",
+  "collocation": "exacerbate the problem / exacerbate inequality",
+  "synonyms": [
+   "worsen",
+   "aggravate",
+   "intensify"
+  ],
+  "antonyms": [
+   "alleviate",
+   "mitigate"
+  ],
+  "example": "Rising rents may *exacerbate* inequality in major cities.",
+  "topic": "Society",
+  "set": "core"
+ },
+ {
+  "id": "alleviate",
+  "word": "alleviate",
+  "type": "verb",
+  "meaning": "to make pain, suffering or a problem less severe",
+  "vi": "làm giảm bớt, xoa dịu",
+  "family": "alleviation (n)",
+  "collocation": "alleviate poverty / alleviate pressure",
+  "synonyms": [
+   "ease",
+   "relieve",
+   "lessen"
+  ],
+  "antonyms": [
+   "aggravate",
+   "intensify"
+  ],
+  "example": "Expanding public transport could *alleviate* pressure on congested roads.",
+  "topic": "Government",
+  "set": "core"
+ },
+ {
+  "id": "detrimental",
+  "word": "detrimental",
+  "type": "adj",
+  "meaning": "causing harm or damage",
+  "vi": "có hại, gây tổn hại",
+  "family": "detriment (n); detrimentally (adv)",
+  "collocation": "detrimental effect / detrimental to health",
+  "synonyms": [
+   "harmful",
+   "damaging",
+   "adverse"
+  ],
+  "antonyms": [
+   "beneficial",
+   "advantageous"
+  ],
+  "example": "Excessive screen time can be *detrimental* to children's sleep.",
+  "topic": "Health",
+  "set": "core"
+ },
+ {
+  "id": "substantial",
+  "word": "substantial",
+  "type": "adj",
+  "meaning": "large in amount, value or importance",
+  "vi": "đáng kể, lớn",
+  "family": "substance (n); substantially (adv)",
+  "collocation": "a substantial increase / substantial investment",
+  "synonyms": [
+   "considerable",
+   "significant",
+   "sizeable"
+  ],
+  "antonyms": [
+   "negligible",
+   "minor"
+  ],
+  "example": "There was a *substantial* increase in online sales between 2015 and 2020.",
+  "topic": "Data/trends",
+  "set": "core"
+ },
+ {
+  "id": "negligible",
+  "word": "negligible",
+  "type": "adj",
+  "meaning": "so small that it is not important",
+  "vi": "không đáng kể",
+  "family": "negligibly (adv)",
+  "collocation": "a negligible amount / negligible impact",
+  "synonyms": [
+   "insignificant",
+   "minimal",
+   "trivial"
+  ],
+  "antonyms": [
+   "substantial",
+   "considerable"
+  ],
+  "example": "The change in coal consumption over the decade was *negligible*.",
+  "topic": "Data/trends",
+  "set": "core"
+ },
+ {
+  "id": "prevalent",
+  "word": "prevalent",
+  "type": "adj",
+  "meaning": "common or widespread at a particular time or place",
+  "vi": "phổ biến, thịnh hành",
+  "family": "prevalence (n); prevail (v)",
+  "collocation": "increasingly prevalent / prevalent among young people",
+  "synonyms": [
+   "widespread",
+   "common",
+   "pervasive"
+  ],
+  "antonyms": [
+   "rare",
+   "uncommon"
+  ],
+  "example": "Obesity is becoming increasingly *prevalent* among young people.",
+  "topic": "Health",
+  "set": "core"
+ },
+ {
+  "id": "deteriorate",
+  "word": "deteriorate",
+  "type": "verb",
+  "meaning": "to become worse in quality or condition",
+  "vi": "xấu đi, suy giảm",
+  "family": "deterioration (n)",
+  "collocation": "health deteriorates / conditions deteriorate",
+  "synonyms": [
+   "worsen",
+   "decline",
+   "degenerate"
+  ],
+  "antonyms": [
+   "improve",
+   "recover"
+  ],
+  "example": "Air quality tends to *deteriorate* in cities with heavy traffic.",
+  "topic": "Environment",
+  "set": "core"
+ },
+ {
+  "id": "enhance",
+  "word": "enhance",
+  "type": "verb",
+  "meaning": "to improve the quality, value or extent of something",
+  "vi": "nâng cao, tăng cường",
+  "family": "enhancement (n); enhanced (adj)",
+  "collocation": "enhance the quality / enhance skills",
+  "synonyms": [
+   "improve",
+   "boost",
+   "strengthen"
+  ],
+  "antonyms": [
+   "diminish",
+   "impair"
+  ],
+  "example": "Group projects can *enhance* students' communication skills.",
+  "topic": "Education",
+  "set": "core"
+ },
+ {
+  "id": "diminish",
+  "word": "diminish",
+  "type": "verb",
+  "meaning": "to become or make smaller, weaker or less important",
+  "vi": "giảm bớt, thu nhỏ",
+  "family": "diminution (n); diminishing (adj)",
+  "collocation": "diminish the importance / diminishing returns",
+  "synonyms": [
+   "decrease",
+   "reduce",
+   "decline"
+  ],
+  "antonyms": [
+   "increase",
+   "enhance"
+  ],
+  "example": "The role of print newspapers continues to *diminish* in the digital age.",
+  "topic": "Media",
+  "set": "core"
+ },
+ {
+  "id": "facilitate",
+  "word": "facilitate",
+  "type": "verb",
+  "meaning": "to make an action or process easier",
+  "vi": "tạo điều kiện, làm cho dễ dàng",
+  "family": "facilitation (n); facilitator (n)",
+  "collocation": "facilitate learning / facilitate communication",
+  "synonyms": [
+   "enable",
+   "assist",
+   "promote"
+  ],
+  "antonyms": [
+   "hinder",
+   "impede"
+  ],
+  "example": "Technology can *facilitate* communication between teachers and parents.",
+  "topic": "Technology",
+  "set": "core"
+ },
+ {
+  "id": "impede",
+  "word": "impede",
+  "type": "verb",
+  "meaning": "to slow down or block the movement or progress of something",
+  "vi": "cản trở, ngăn cản",
+  "family": "impediment (n)",
+  "collocation": "impede growth / impede access",
+  "synonyms": [
+   "hinder",
+   "obstruct",
+   "hamper"
+  ],
+  "antonyms": [
+   "facilitate",
+   "expedite"
+  ],
+  "example": "High tuition fees may *impede* access to higher education.",
+  "topic": "Education",
+  "set": "core"
+ },
+ {
+  "id": "advocate",
+  "word": "advocate",
+  "type": "verb",
+  "meaning": "to publicly support or recommend a policy or idea",
+  "vi": "ủng hộ, chủ trương",
+  "family": "advocate (n); advocacy (n)",
+  "collocation": "advocate a ban / strongly advocate",
+  "synonyms": [
+   "support",
+   "champion",
+   "endorse"
+  ],
+  "antonyms": [
+   "oppose",
+   "criticise"
+  ],
+  "example": "Many experts *advocate* a ban on junk food advertising aimed at children.",
+  "topic": "Argument",
+  "set": "core"
+ },
+ {
+  "id": "inevitable",
+  "word": "inevitable",
+  "type": "adj",
+  "meaning": "certain to happen and impossible to avoid",
+  "vi": "không thể tránh khỏi",
+  "family": "inevitability (n); inevitably (adv)",
+  "collocation": "an inevitable consequence / seemingly inevitable",
+  "synonyms": [
+   "unavoidable",
+   "inescapable",
+   "certain"
+  ],
+  "antonyms": [
+   "avoidable",
+   "preventable"
+  ],
+  "example": "Job losses are an *inevitable* consequence of automation in some industries.",
+  "topic": "Technology",
+  "set": "core"
+ },
+ {
+  "id": "sustainable",
+  "word": "sustainable",
+  "type": "adj",
+  "meaning": "able to continue over time without damaging the environment",
+  "vi": "bền vững",
+  "family": "sustainability (n); sustain (v); sustainably (adv)",
+  "collocation": "sustainable development / sustainable energy",
+  "synonyms": [
+   "renewable",
+   "eco-friendly",
+   "viable"
+  ],
+  "antonyms": [
+   "unsustainable",
+   "wasteful"
+  ],
+  "example": "Cities must invest in *sustainable* forms of transport.",
+  "topic": "Environment",
+  "set": "core"
+ },
+ {
+  "id": "scrutinise",
+  "word": "scrutinise",
+  "type": "verb",
+  "meaning": "to examine something very carefully",
+  "vi": "xem xét kỹ lưỡng",
+  "family": "scrutiny (n)",
+  "collocation": "scrutinise the evidence / closely scrutinise",
+  "synonyms": [
+   "examine",
+   "inspect",
+   "analyse"
+  ],
+  "antonyms": [
+   "overlook",
+   "ignore"
+  ],
+  "example": "Journalists should *scrutinise* the claims made by politicians.",
+  "topic": "Media",
+  "set": "core"
+ },
+ {
+  "id": "comprehensive",
+  "word": "comprehensive",
+  "type": "adj",
+  "meaning": "including all or nearly all aspects of something",
+  "vi": "toàn diện, bao quát",
+  "family": "comprehensively (adv); comprehensiveness (n)",
+  "collocation": "a comprehensive review / comprehensive coverage",
+  "synonyms": [
+   "thorough",
+   "complete",
+   "extensive"
+  ],
+  "antonyms": [
+   "partial",
+   "limited"
+  ],
+  "example": "The report provides a *comprehensive* review of the healthcare system.",
+  "topic": "Health",
+  "set": "core"
+ },
+ {
+  "id": "ambiguous",
+  "word": "ambiguous",
+  "type": "adj",
+  "meaning": "having more than one possible meaning; unclear",
+  "vi": "mơ hồ, không rõ ràng",
+  "family": "ambiguity (n); ambiguously (adv)",
+  "collocation": "ambiguous wording / deliberately ambiguous",
+  "synonyms": [
+   "unclear",
+   "vague",
+   "equivocal"
+  ],
+  "antonyms": [
+   "clear",
+   "explicit"
+  ],
+  "example": "The wording of the new law is *ambiguous* and open to interpretation.",
+  "topic": "Government",
+  "set": "core"
+ },
+ {
+  "id": "undermine",
+  "word": "undermine",
+  "type": "verb",
+  "meaning": "to gradually weaken or damage something",
+  "vi": "làm suy yếu, phá hoại dần",
+  "family": "undermining (n)",
+  "collocation": "undermine trust / undermine confidence",
+  "synonyms": [
+   "weaken",
+   "erode",
+   "sabotage"
+  ],
+  "antonyms": [
+   "strengthen",
+   "reinforce"
+  ],
+  "example": "Fake news can *undermine* public trust in the media.",
+  "topic": "Media",
+  "set": "core"
+ },
+ {
+  "id": "proliferate",
+  "word": "proliferate",
+  "type": "verb",
+  "meaning": "to increase rapidly in number",
+  "vi": "sinh sôi, gia tăng nhanh chóng",
+  "family": "proliferation (n)",
+  "collocation": "apps proliferate / begin to proliferate",
+  "synonyms": [
+   "multiply",
+   "mushroom",
+   "spread"
+  ],
+  "antonyms": [
+   "decline",
+   "dwindle"
+  ],
+  "example": "Food delivery apps have continued to *proliferate* over the past decade.",
+  "topic": "Technology",
+  "set": "core"
+ },
+ {
+  "id": "curb",
+  "word": "curb",
+  "type": "verb",
+  "meaning": "to control or limit something, especially something bad",
+  "vi": "kiềm chế, hạn chế",
+  "family": "curb (n)",
+  "collocation": "curb emissions / curb spending",
+  "synonyms": [
+   "restrain",
+   "limit",
+   "restrict"
+  ],
+  "antonyms": [
+   "encourage",
+   "boost"
+  ],
+  "example": "A sugar tax could help *curb* the consumption of soft drinks.",
+  "topic": "Health",
+  "set": "core"
+ },
+ {
+  "id": "incentive",
+  "word": "incentive",
+  "type": "noun",
+  "meaning": "something that encourages a person to do something",
+  "vi": "động lực, sự khuyến khích",
+  "family": "incentivise (v)",
+  "collocation": "a financial incentive / provide an incentive",
+  "synonyms": [
+   "motivation",
+   "stimulus",
+   "encouragement"
+  ],
+  "antonyms": [
+   "deterrent",
+   "disincentive"
+  ],
+  "example": "Tax breaks provide an *incentive* for companies to go green.",
+  "topic": "Government",
+  "set": "core"
+ },
+ {
+  "id": "deter",
+  "word": "deter",
+  "type": "verb",
+  "meaning": "to discourage someone from doing something",
+  "vi": "ngăn chặn, làm nản lòng",
+  "family": "deterrent (n); deterrence (n)",
+  "collocation": "deter crime / deter people from",
+  "synonyms": [
+   "discourage",
+   "prevent",
+   "dissuade"
+  ],
+  "antonyms": [
+   "encourage",
+   "motivate"
+  ],
+  "example": "Harsher penalties may *deter* people from drink-driving.",
+  "topic": "Government",
+  "set": "core"
+ },
+ {
+  "id": "obsolete",
+  "word": "obsolete",
+  "type": "adj",
+  "meaning": "no longer used because something newer exists",
+  "vi": "lỗi thời, lạc hậu",
+  "family": "obsolescence (n)",
+  "collocation": "become obsolete / obsolete technology",
+  "synonyms": [
+   "outdated",
+   "outmoded",
+   "defunct"
+  ],
+  "antonyms": [
+   "modern",
+   "current"
+  ],
+  "example": "Many traditional jobs could become *obsolete* because of artificial intelligence.",
+  "topic": "Technology",
+  "set": "core"
+ },
+ {
+  "id": "viable",
+  "word": "viable",
+  "type": "adj",
+  "meaning": "able to work successfully; practical",
+  "vi": "khả thi",
+  "family": "viability (n)",
+  "collocation": "a viable alternative / economically viable",
+  "synonyms": [
+   "feasible",
+   "practicable",
+   "workable"
+  ],
+  "antonyms": [
+   "impractical",
+   "unworkable"
+  ],
+  "example": "Solar power is now a *viable* alternative to fossil fuels.",
+  "topic": "Environment",
+  "set": "core"
+ },
+ {
+  "id": "compelling",
+  "word": "compelling",
+  "type": "adj",
+  "meaning": "very convincing or persuasive",
+  "vi": "thuyết phục, hấp dẫn",
+  "family": "compel (v); compellingly (adv)",
+  "collocation": "compelling evidence / a compelling argument",
+  "synonyms": [
+   "convincing",
+   "persuasive",
+   "powerful"
+  ],
+  "antonyms": [
+   "weak",
+   "unconvincing"
+  ],
+  "example": "There is *compelling* evidence that exercise improves mental health.",
+  "topic": "Argument",
+  "set": "core"
+ },
+ {
+  "id": "analyse",
+  "word": "analyse",
+  "type": "verb",
+  "meaning": "to examine something in detail to understand it",
+  "vi": "phân tích",
+  "family": "analysis (n); analytical (adj); analyst (n)",
+  "collocation": "analyse data / analyse the results",
+  "synonyms": [
+   "examine",
+   "evaluate",
+   "investigate"
+  ],
+  "antonyms": [
+   "overlook",
+   "neglect"
+  ],
+  "example": "Researchers *analyse* data from thousands of households each year.",
+  "topic": "Data/trends",
+  "set": "AWL1"
+ },
+ {
+  "id": "assess",
+  "word": "assess",
+  "type": "verb",
+  "meaning": "to judge the quality, value or importance of something",
+  "vi": "đánh giá",
+  "family": "assessment (n); assessor (n)",
+  "collocation": "assess the impact / assess students",
+  "synonyms": [
+   "evaluate",
+   "gauge",
+   "appraise"
+  ],
+  "antonyms": [
+   "ignore",
+   "disregard"
+  ],
+  "example": "It is difficult to *assess* the long-term impact of social media on teenagers.",
+  "topic": "Education",
+  "set": "AWL1"
+ },
+ {
+  "id": "constitute",
+  "word": "constitute",
+  "type": "verb",
+  "meaning": "to form or make up something",
+  "vi": "cấu thành, chiếm",
+  "family": "constitution (n); constituent (n)",
+  "collocation": "constitute a threat / constitute the majority",
+  "synonyms": [
+   "form",
+   "comprise",
+   "represent"
+  ],
+  "antonyms": [
+   "exclude"
+  ],
+  "example": "Women *constitute* nearly half of the workforce in this sector.",
+  "topic": "Data/trends",
+  "set": "AWL1"
+ },
+ {
+  "id": "derive",
+  "word": "derive",
+  "type": "verb",
+  "meaning": "to get something from a particular source",
+  "vi": "bắt nguồn từ, thu được",
+  "family": "derivation (n); derivative (adj/n)",
+  "collocation": "derive benefit from / derive pleasure from",
+  "synonyms": [
+   "obtain",
+   "gain",
+   "draw"
+  ],
+  "antonyms": [
+   "lose",
+   "forfeit"
+  ],
+  "example": "Many older people *derive* great satisfaction from volunteering.",
+  "topic": "Society",
+  "set": "AWL1"
+ },
+ {
+  "id": "establish",
+  "word": "establish",
+  "type": "verb",
+  "meaning": "to start or create an organisation, system or rule",
+  "vi": "thiết lập, thành lập",
+  "family": "establishment (n); established (adj)",
+  "collocation": "establish a link / establish guidelines",
+  "synonyms": [
+   "set up",
+   "found",
+   "institute"
+  ],
+  "antonyms": [
+   "abolish",
+   "dismantle"
+  ],
+  "example": "The government plans to *establish* new guidelines for online privacy.",
+  "topic": "Government",
+  "set": "AWL1"
+ },
+ {
+  "id": "estimate",
+  "word": "estimate",
+  "type": "verb",
+  "meaning": "to guess or calculate an approximate value",
+  "vi": "ước tính",
+  "family": "estimate (n); estimation (n); estimated (adj)",
+  "collocation": "it is estimated that / roughly estimate",
+  "synonyms": [
+   "calculate",
+   "approximate",
+   "gauge"
+  ],
+  "antonyms": [
+   "measure exactly"
+  ],
+  "example": "Experts *estimate* that sea levels could rise by one metre this century.",
+  "topic": "Environment",
+  "set": "AWL1"
+ },
+ {
+  "id": "evident",
+  "word": "evident",
+  "type": "adj",
+  "meaning": "clearly seen or understood; obvious",
+  "vi": "rõ ràng, hiển nhiên",
+  "family": "evidence (n); evidently (adv)",
+  "collocation": "it is evident that / clearly evident",
+  "synonyms": [
+   "clear",
+   "obvious",
+   "apparent"
+  ],
+  "antonyms": [
+   "unclear",
+   "hidden"
+  ],
+  "example": "It is *evident* from the chart that car ownership rose steadily.",
+  "topic": "Data/trends",
+  "set": "AWL1"
+ },
+ {
+  "id": "interpret",
+  "word": "interpret",
+  "type": "verb",
+  "meaning": "to explain or decide the meaning of something",
+  "vi": "giải thích, diễn giải",
+  "family": "interpretation (n); interpreter (n)",
+  "collocation": "interpret data / interpret the results",
+  "synonyms": [
+   "explain",
+   "construe",
+   "decode"
+  ],
+  "antonyms": [
+   "misinterpret",
+   "misread"
+  ],
+  "example": "Students need to learn how to *interpret* statistics critically.",
+  "topic": "Education",
+  "set": "AWL1"
+ },
+ {
+  "id": "legislation",
+  "word": "legislation",
+  "type": "noun",
+  "meaning": "a law or set of laws made by a government",
+  "vi": "luật pháp, sự lập pháp",
+  "family": "legislate (v); legislative (adj); legislator (n)",
+  "collocation": "introduce legislation / environmental legislation",
+  "synonyms": [
+   "law",
+   "regulation",
+   "statute"
+  ],
+  "antonyms": [
+   "deregulation"
+  ],
+  "example": "New *legislation* requires companies to report their carbon emissions.",
+  "topic": "Government",
+  "set": "AWL1"
+ },
+ {
+  "id": "significant",
+  "word": "significant",
+  "type": "adj",
+  "meaning": "large or important enough to have an effect",
+  "vi": "quan trọng, đáng kể",
+  "family": "significance (n); significantly (adv); signify (v)",
+  "collocation": "a significant rise / play a significant role",
+  "synonyms": [
+   "considerable",
+   "substantial",
+   "notable"
+  ],
+  "antonyms": [
+   "insignificant",
+   "negligible"
+  ],
+  "example": "Parents play a *significant* role in shaping children's eating habits.",
+  "topic": "Society",
+  "set": "AWL1"
+ },
+ {
+  "id": "acquire",
+  "word": "acquire",
+  "type": "verb",
+  "meaning": "to gain or obtain something, such as a skill or knowledge",
+  "vi": "đạt được, tiếp thu",
+  "family": "acquisition (n)",
+  "collocation": "acquire skills / acquire knowledge",
+  "synonyms": [
+   "obtain",
+   "gain",
+   "develop"
+  ],
+  "antonyms": [
+   "lose",
+   "forfeit"
+  ],
+  "example": "Children *acquire* a second language more easily than adults.",
+  "topic": "Education",
+  "set": "AWL2"
+ },
+ {
+  "id": "consequence",
+  "word": "consequence",
+  "type": "noun",
+  "meaning": "a result or effect, often a bad one",
+  "vi": "hậu quả",
+  "family": "consequent (adj); consequently (adv)",
+  "collocation": "serious consequences / as a consequence",
+  "synonyms": [
+   "result",
+   "outcome",
+   "repercussion"
+  ],
+  "antonyms": [
+   "cause",
+   "origin"
+  ],
+  "example": "One *consequence* of deforestation is the loss of habitat for local wildlife.",
+  "topic": "Environment",
+  "set": "AWL2"
+ },
+ {
+  "id": "distinct",
+  "word": "distinct",
+  "type": "adj",
+  "meaning": "clearly different or separate",
+  "vi": "riêng biệt, khác biệt rõ rệt",
+  "family": "distinction (n); distinctive (adj); distinctly (adv)",
+  "collocation": "a distinct advantage / distinct from",
+  "synonyms": [
+   "different",
+   "separate",
+   "discrete"
+  ],
+  "antonyms": [
+   "similar",
+   "identical"
+  ],
+  "example": "Online learning offers a *distinct* advantage for students in remote areas.",
+  "topic": "Education",
+  "set": "AWL2"
+ },
+ {
+  "id": "evaluate",
+  "word": "evaluate",
+  "type": "verb",
+  "meaning": "to judge the value or quality of something after careful thought",
+  "vi": "đánh giá, thẩm định",
+  "family": "evaluation (n); evaluative (adj)",
+  "collocation": "evaluate the effectiveness / critically evaluate",
+  "synonyms": [
+   "assess",
+   "appraise",
+   "judge"
+  ],
+  "antonyms": [
+   "ignore"
+  ],
+  "example": "It is important to *evaluate* the effectiveness of anti-smoking campaigns.",
+  "topic": "Health",
+  "set": "AWL2"
+ },
+ {
+  "id": "maintain",
+  "word": "maintain",
+  "type": "verb",
+  "meaning": "to keep something at the same level or in good condition",
+  "vi": "duy trì",
+  "family": "maintenance (n)",
+  "collocation": "maintain standards / maintain a healthy lifestyle",
+  "synonyms": [
+   "preserve",
+   "sustain",
+   "keep up"
+  ],
+  "antonyms": [
+   "neglect",
+   "abandon"
+  ],
+  "example": "Regular exercise helps older people *maintain* their independence.",
+  "topic": "Health",
+  "set": "AWL2"
+ },
+ {
+  "id": "perceive",
+  "word": "perceive",
+  "type": "verb",
+  "meaning": "to understand or think of something in a particular way",
+  "vi": "nhận thức, coi là",
+  "family": "perception (n); perceptive (adj)",
+  "collocation": "widely perceived as / perceive a threat",
+  "synonyms": [
+   "regard",
+   "view",
+   "see"
+  ],
+  "antonyms": [
+   "overlook",
+   "misjudge"
+  ],
+  "example": "Many young people *perceive* social media as their main source of news.",
+  "topic": "Media",
+  "set": "AWL2"
+ },
+ {
+  "id": "potential",
+  "word": "potential",
+  "type": "adj",
+  "meaning": "possible in the future, but not yet real",
+  "vi": "tiềm năng, tiềm tàng",
+  "family": "potential (n); potentially (adv)",
+  "collocation": "potential risks / potential benefits",
+  "synonyms": [
+   "possible",
+   "prospective",
+   "latent"
+  ],
+  "antonyms": [
+   "actual",
+   "definite"
+  ],
+  "example": "Parents are often unaware of the *potential* risks of online gaming.",
+  "topic": "Technology",
+  "set": "AWL2"
+ },
+ {
+  "id": "regulate",
+  "word": "regulate",
+  "type": "verb",
+  "meaning": "to control an activity using rules",
+  "vi": "điều chỉnh, quản lý bằng quy định",
+  "family": "regulation (n); regulatory (adj); regulator (n)",
+  "collocation": "regulate the industry / strictly regulate",
+  "synonyms": [
+   "control",
+   "govern",
+   "oversee"
+  ],
+  "antonyms": [
+   "deregulate",
+   "liberalise"
+  ],
+  "example": "Governments should *regulate* the use of personal data by tech companies.",
+  "topic": "Government",
+  "set": "AWL2"
+ },
+ {
+  "id": "restrict",
+  "word": "restrict",
+  "type": "verb",
+  "meaning": "to limit the size, amount or range of something",
+  "vi": "hạn chế, giới hạn",
+  "family": "restriction (n); restrictive (adj)",
+  "collocation": "restrict access / restrict the number of",
+  "synonyms": [
+   "limit",
+   "curb",
+   "constrain"
+  ],
+  "antonyms": [
+   "expand",
+   "permit"
+  ],
+  "example": "Some cities *restrict* the number of cars entering the centre.",
+  "topic": "Environment",
+  "set": "AWL2"
+ },
+ {
+  "id": "appropriate",
+  "word": "appropriate",
+  "type": "adj",
+  "meaning": "suitable or right for a particular situation",
+  "vi": "thích hợp, phù hợp",
+  "family": "appropriately (adv); appropriateness (n)",
+  "collocation": "appropriate measures / take appropriate action",
+  "synonyms": [
+   "suitable",
+   "fitting",
+   "proper"
+  ],
+  "antonyms": [
+   "inappropriate",
+   "unsuitable"
+  ],
+  "example": "Authorities must take *appropriate* measures to protect endangered species.",
+  "topic": "Environment",
+  "set": "AWL2"
+ },
+ {
+  "id": "alternative",
+  "word": "alternative",
+  "type": "noun",
+  "meaning": "something you can choose instead of something else",
+  "vi": "sự lựa chọn thay thế",
+  "family": "alternative (adj); alternatively (adv)",
+  "collocation": "a viable alternative / an alternative to",
+  "synonyms": [
+   "option",
+   "substitute",
+   "replacement"
+  ],
+  "antonyms": [
+   "original"
+  ],
+  "example": "Cycling is a cheap and healthy *alternative* to driving.",
+  "topic": "Health",
+  "set": "AWL3"
+ },
+ {
+  "id": "considerable",
+  "word": "considerable",
+  "type": "adj",
+  "meaning": "large in size, amount or degree",
+  "vi": "đáng kể, to lớn",
+  "family": "considerably (adv)",
+  "collocation": "considerable debate / a considerable amount",
+  "synonyms": [
+   "substantial",
+   "significant",
+   "sizeable"
+  ],
+  "antonyms": [
+   "negligible",
+   "slight"
+  ],
+  "example": "There has been *considerable* debate about the value of homework.",
+  "topic": "Argument",
+  "set": "AWL3"
+ },
+ {
+  "id": "constraint",
+  "word": "constraint",
+  "type": "noun",
+  "meaning": "something that limits what you can do",
+  "vi": "sự ràng buộc, hạn chế",
+  "family": "constrain (v); constrained (adj)",
+  "collocation": "financial constraints / time constraints",
+  "synonyms": [
+   "limitation",
+   "restriction",
+   "restraint"
+  ],
+  "antonyms": [
+   "freedom",
+   "flexibility"
+  ],
+  "example": "Lack of time is a major *constraint* for students who also work part-time.",
+  "topic": "Education",
+  "set": "AWL3"
+ },
+ {
+  "id": "contribute",
+  "word": "contribute",
+  "type": "verb",
+  "meaning": "to help cause something or to give something to a shared effort",
+  "vi": "góp phần, đóng góp",
+  "family": "contribution (n); contributor (n)",
+  "collocation": "contribute to / contribute significantly",
+  "synonyms": [
+   "add to",
+   "lead to",
+   "play a part in"
+  ],
+  "antonyms": [
+   "detract",
+   "withhold"
+  ],
+  "example": "Fast fashion continues to *contribute* to environmental pollution.",
+  "topic": "Environment",
+  "set": "AWL3"
+ },
+ {
+  "id": "demonstrate",
+  "word": "demonstrate",
+  "type": "verb",
+  "meaning": "to show clearly that something is true",
+  "vi": "chứng minh, thể hiện",
+  "family": "demonstration (n); demonstrable (adj)",
+  "collocation": "clearly demonstrate / demonstrate that",
+  "synonyms": [
+   "show",
+   "prove",
+   "illustrate"
+  ],
+  "antonyms": [
+   "disprove",
+   "conceal"
+  ],
+  "example": "Recent studies *demonstrate* that bilingual children have stronger problem-solving skills.",
+  "topic": "Education",
+  "set": "AWL3"
+ },
+ {
+  "id": "dominant",
+  "word": "dominant",
+  "type": "adj",
+  "meaning": "more important, powerful or noticeable than others",
+  "vi": "chiếm ưu thế, chi phối",
+  "family": "dominate (v); dominance (n)",
+  "collocation": "the dominant source / a dominant role",
+  "synonyms": [
+   "main",
+   "leading",
+   "prevailing"
+  ],
+  "antonyms": [
+   "minor",
+   "subordinate"
+  ],
+  "example": "Coal remained the *dominant* source of electricity throughout the period.",
+  "topic": "Data/trends",
+  "set": "AWL3"
+ },
+ {
+  "id": "ensure",
+  "word": "ensure",
+  "type": "verb",
+  "meaning": "to make certain that something happens",
+  "vi": "đảm bảo",
+  "family": "—",
+  "collocation": "ensure that / ensure equal access",
+  "synonyms": [
+   "guarantee",
+   "secure",
+   "make sure"
+  ],
+  "antonyms": [
+   "jeopardise",
+   "endanger"
+  ],
+  "example": "Governments must *ensure* equal access to healthcare for all citizens.",
+  "topic": "Health",
+  "set": "AWL3"
+ },
+ {
+  "id": "implication",
+  "word": "implication",
+  "type": "noun",
+  "meaning": "a possible future effect or result of an action or decision",
+  "vi": "hệ quả, hàm ý",
+  "family": "imply (v); implicit (adj)",
+  "collocation": "serious implications / implications for",
+  "synonyms": [
+   "consequence",
+   "ramification",
+   "effect"
+  ],
+  "antonyms": [
+   "cause"
+  ],
+  "example": "The study has one important *implication* for teachers: feedback must be immediate.",
+  "topic": "Society",
+  "set": "AWL3"
+ },
+ {
+  "id": "proportion",
+  "word": "proportion",
+  "type": "noun",
+  "meaning": "a part or share of a whole, often as a number or percentage",
+  "vi": "tỷ lệ, phần",
+  "family": "proportional (adj); proportionate (adj)",
+  "collocation": "a large proportion of / the proportion of",
+  "synonyms": [
+   "percentage",
+   "share",
+   "fraction"
+  ],
+  "antonyms": [
+   "whole",
+   "total"
+  ],
+  "example": "The *proportion* of people working from home doubled between 2019 and 2021.",
+  "topic": "Data/trends",
+  "set": "AWL3"
+ },
+ {
+  "id": "sufficient",
+  "word": "sufficient",
+  "type": "adj",
+  "meaning": "enough for a particular purpose",
+  "vi": "đủ, đầy đủ",
+  "family": "sufficiency (n); sufficiently (adv)",
+  "collocation": "sufficient evidence / sufficient funding",
+  "synonyms": [
+   "adequate",
+   "enough",
+   "ample"
+  ],
+  "antonyms": [
+   "insufficient",
+   "inadequate"
+  ],
+  "example": "Many rural hospitals do not receive *sufficient* funding.",
+  "topic": "Health",
+  "set": "AWL3"
+ }
+]

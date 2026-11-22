@@ -1,0 +1,53 @@
+import { useRoute, go } from './lib/router';
+import Home from './screens/Home';
+import Practise from './screens/Practise';
+import Words from './screens/Words';
+import AddWord from './screens/AddWord';
+import Me from './screens/Me';
+import Flashcards from './screens/Flashcards';
+import Match from './screens/Match';
+import GapFill from './screens/GapFill';
+
+const ic = (d) => <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">{d}</svg>;
+const TABS = [
+  { path: '/', label: 'Today', icon: ic(<><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="4" /></>) },
+  { path: '/practise', label: 'Practise', icon: ic(<path d="M7 4l12 8-12 8z" />) },
+  { path: '/words', label: 'Words', icon: ic(<><rect x="4" y="3" width="13" height="16" rx="2" /><path d="M8 21h11V7" /></>) },
+  { path: '/me', label: 'Me', icon: ic(<><circle cx="12" cy="8" r="4" /><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" /></>) },
+];
+
+export default function App() {
+  const { path, query } = useRoute();
+  const inGame = path.startsWith('/play');
+
+  let screen;
+  switch (path) {
+    case '/practise': screen = <Practise />; break;
+    case '/words': screen = <Words />; break;
+    case '/words/add': screen = <AddWord id={query.id} />; break;
+    case '/me': screen = <Me />; break;
+    case '/play/flash': screen = <Flashcards key={JSON.stringify(query)} mode={query.mode || 'quest'} />; break;
+    case '/play/match': screen = <Match key={JSON.stringify(query)} mode={query.mode || 'syn'} />; break;
+    case '/play/gap': screen = <GapFill key={JSON.stringify(query)} mode={query.mode} />; break;
+    default: screen = <Home />;
+  }
+
+  return (
+    <div className={`app ${inGame ? 'in-game' : ''}`}>
+      <main className="main">{screen}</main>
+      {!inGame && (
+        <nav className="tabbar" aria-label="Main">
+          {TABS.map((t) => {
+            const active = t.path === '/' ? path === '/' : path.startsWith(t.path);
+            return (
+              <button key={t.path} className={`tab ${active ? 'active' : ''}`} onClick={() => go(t.path)} aria-current={active ? 'page' : undefined}>
+                <span className="tab-icon" aria-hidden>{t.icon}</span>
+                <span>{t.label}</span>
+              </button>
+            );
+          })}
+        </nav>
+      )}
+    </div>
+  );
+}
