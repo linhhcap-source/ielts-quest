@@ -13,6 +13,9 @@ export default function Practise() {
     { icon: '📝', title: 'Gap-fill', sub: 'Multiple choice', to: '/play/gap?mode=mc' },
     { icon: '⌨', title: 'Gap-fill · typed', sub: 'Spelling counts', to: '/play/gap?mode=typed' },
     { icon: '🔁', title: 'Extra flashcards', sub: 'Words you have started', to: '/play/flash?mode=extra' },
+    { icon: '🧩', title: 'Phrasal verbs', sub: 'Study 10 · writing & speaking', to: '/play/flash?mode=set&set=phrasal' },
+    { icon: '💬', title: 'Idioms', sub: 'Study 10 · mostly for speaking', to: '/play/flash?mode=set&set=idiom' },
+    { icon: '📒', title: 'Notebook', sub: 'All words + your notes · print', to: '/notebook' },
   ];
   const formats = [
     { icon: '📖', title: 'Reading', sub: 'Mini passages · T/F/NG, headings', to: '/reading' },

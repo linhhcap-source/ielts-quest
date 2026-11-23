@@ -1,6 +1,6 @@
 // Builds today's practice queues from words + progress.
 import { today, isDue } from './srs';
-import { shuffle } from './words';
+import { shuffle, groupOf } from './words';
 
 export function dueWords(words, s) {
   const t = today();
@@ -18,7 +18,17 @@ export function newWordsToday(words, s) {
   const quota = Math.max(0, s.settings.newPerDay - introduced);
   const fresh = words.filter((w) => !s.progress[w.id]);
   const first = (s.learnNext || []).map((id) => fresh.find((w) => w.id === id)).filter(Boolean);
-  return [...first, ...fresh.filter((w) => !first.includes(w))].slice(0, quota);
+  // Mix the rest: mostly academic words, with phrasal verbs and idioms sprinkled in
+  const pools = { academic: [], phrasal: [], idiom: [] };
+  fresh.filter((w) => !first.includes(w)).forEach((w) => pools[groupOf(w)].push(w));
+  const PATTERN = ['academic', 'phrasal', 'academic', 'academic', 'idiom', 'academic', 'phrasal', 'academic'];
+  const mixed = [];
+  for (let i = 0; mixed.length < fresh.length - first.length; i++) {
+    const g = PATTERN[i % PATTERN.length];
+    const w = pools[g].shift() || pools.academic.shift() || pools.phrasal.shift() || pools.idiom.shift();
+    if (w) mixed.push(w);
+  }
+  return [...first, ...mixed].slice(0, quota);
 }
 
 // The quest's third task rotates through test-format drills, one per day.

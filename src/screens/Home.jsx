@@ -100,7 +100,7 @@ export default function Home() {
       {wotd && (
         <section className="card">
           <p className="eyebrow">Word of the day</p>
-          <WordDetail w={wotd} p={s.progress[wotd.id]} />
+          <WordDetail w={wotd} p={s.progress[wotd.id]} notes="show" />
         </section>
       )}
       <p className="muted small center">{st.total} words · {st.unseen} not started yet</p>

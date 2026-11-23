@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { getState, getWords, saveCustomWord } from '../lib/store';
+import { getState, getWords, saveCustomWord, setNote } from '../lib/store';
 import { TOPICS, TYPES, slug, autoMark } from '../lib/words';
 import { back } from '../lib/router';
 
@@ -8,8 +8,8 @@ const list = (s) => s.split(',').map((x) => x.trim()).filter(Boolean);
 export default function AddWord({ id }) {
   const existing = id ? getWords(getState()).find((w) => w.id === id) : null;
   const [f, setF] = useState(() => existing ? {
-    ...existing, synonyms: (existing.synonyms || []).join(', '), antonyms: (existing.antonyms || []).join(', '),
-  } : { word: '', type: 'verb', meaning: '', vi: '', family: '', collocation: '', synonyms: '', antonyms: '', example: '', topic: 'Society' });
+    vi_note: '', example_vi: '', ...existing, synonyms: (existing.synonyms || []).join(', '), antonyms: (existing.antonyms || []).join(', '), note: getState().notes[existing.id] || '',
+  } : { word: '', type: 'verb', meaning: '', vi: '', vi_note: '', family: '', collocation: '', synonyms: '', antonyms: '', example: '', example_vi: '', topic: 'Society', note: '' });
   const [msg, setMsg] = useState('');
   const set = (k) => (e) => setF({ ...f, [k]: e.target.value });
 
@@ -19,14 +19,16 @@ export default function AddWord({ id }) {
     if (!word || !f.meaning.trim()) return setMsg('Word and meaning are required.');
     const newId = existing?.id || slug(word);
     if (!existing && getWords(getState()).some((w) => w.id === newId)) return setMsg(`"${word}" is already in your deck.`);
+    const { custom: _c, note: _n, ...base } = existing || {};
     saveCustomWord({
-      id: newId, word, type: f.type, meaning: f.meaning.trim(), vi: f.vi.trim(), family: f.family.trim(),
+      ...base, id: newId, word, type: f.type, meaning: f.meaning.trim(), vi: f.vi.trim(), vi_note: f.vi_note.trim(), family: f.family.trim(),
       collocation: f.collocation.trim(), synonyms: list(f.synonyms), antonyms: list(f.antonyms),
-      example: autoMark(f.example.trim(), word), topic: f.topic, set: existing?.set || 'mine',
+      example: autoMark(f.example.trim(), word), example_vi: f.example_vi.trim(), topic: f.topic, set: existing?.set || 'mine',
     });
+    setNote(newId, f.note);
     if (another) {
       setMsg(`Saved "${word}". Add the next one.`);
-      setF({ ...f, word: '', meaning: '', vi: '', family: '', collocation: '', synonyms: '', antonyms: '', example: '' });
+      setF({ ...f, word: '', meaning: '', vi: '', vi_note: '', family: '', collocation: '', synonyms: '', antonyms: '', example: '', example_vi: '', note: '' });
     } else back();
   }
 
@@ -44,11 +46,14 @@ export default function AddWord({ id }) {
         </div>
         <label>Meaning (English) *<input value={f.meaning} onChange={set('meaning')} required /></label>
         <label>Vietnamese meaning<input value={f.vi} onChange={set('vi')} /></label>
+        <label>Giải thích / cách dùng (tiếng Việt)<textarea rows="2" value={f.vi_note} onChange={set('vi_note')} placeholder="Cách dùng, cấu trúc, lỗi hay gặp…" /></label>
         <label>Example sentence<textarea rows="2" value={f.example} onChange={set('example')} placeholder="The word is detected automatically, or wrap it like *this*" /></label>
+        <label>Example in Vietnamese<input value={f.example_vi} onChange={set('example_vi')} /></label>
         <label>Collocation<input value={f.collocation} onChange={set('collocation')} placeholder="e.g. mitigate the effects" /></label>
         <label>Synonyms<input value={f.synonyms} onChange={set('synonyms')} placeholder="comma, separated" /></label>
         <label>Antonyms<input value={f.antonyms} onChange={set('antonyms')} placeholder="comma, separated" /></label>
         <label>Word family<input value={f.family} onChange={set('family')} placeholder="e.g. mitigation (n); mitigating (adj)" /></label>
+        <label>📝 My notes<textarea rows="3" value={f.note} onChange={set('note')} placeholder="Anything that helps you remember it" /></label>
         {msg && <p className="note">{msg}</p>}
         <div className="row gap">
           {!existing && <button type="button" className="btn ghost grow" onClick={(e) => save(e, true)}>Save &amp; add another</button>}

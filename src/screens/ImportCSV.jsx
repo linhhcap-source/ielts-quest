@@ -4,7 +4,7 @@ import { parseCSV, rowsToWords, TEMPLATE_CSV } from '../lib/csv';
 import { download } from '../lib/download';
 import { back, go } from '../lib/router';
 
-const FIELD_LABELS = { word: 'word', type: 'type', meaning: 'meaning', vi: 'Vietnamese', family: 'word family', collocation: 'collocation', synonyms: 'synonyms', antonyms: 'antonyms', example: 'example', topic: 'topic', box: 'box', last: 'last reviewed', next: 'next review' };
+const FIELD_LABELS = { vi_note: 'Vietnamese explanation', example_vi: 'example (Vietnamese)', note: 'my notes', word: 'word', type: 'type', meaning: 'meaning', vi: 'Vietnamese', family: 'word family', collocation: 'collocation', synonyms: 'synonyms', antonyms: 'antonyms', example: 'example', topic: 'topic', box: 'box', last: 'last reviewed', next: 'next review' };
 
 export default function ImportCSV() {
   const s = useStore();
@@ -42,7 +42,7 @@ export default function ImportCSV() {
       </div>
       <p className="muted small">
         Export your spreadsheet as CSV (Google Sheets: File → Download → CSV; Excel: Save As → CSV UTF-8). The first row must be headers.
-        Recognised columns: word, type, meaning, Vietnamese meaning, word family, collocation, synonyms, antonyms, example sentence, topic, box, last reviewed, next review.
+        Recognised columns: word, type, meaning, Vietnamese meaning, word family, collocation, synonyms, antonyms, example sentence, topic, box, last reviewed, next review, Vietnamese explanation, example (Vietnamese), my notes.
         Separate synonyms with semicolons.
       </p>
       <div className="row gap wrap">

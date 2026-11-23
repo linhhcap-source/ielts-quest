@@ -21,12 +21,15 @@ npm run build      # production build in dist/
 - **Reading:** short academic passages with True/False/Not Given, matching headings and sentence completion. Tap any word to see its card or add it to your deck.
 - **Listening:** word and sentence dictation, plus form and note completion read aloud by the browser's text-to-speech.
 - **Paraphrase Bank:** common IELTS question words with synonyms, antonyms and example paraphrases, plus a quiz.
+- **Phrasal verbs and idioms:** 30 phrasal verbs (Writing and Speaking) and 20 idioms labelled *Speaking only* where they're too informal for essays. New words mix them in with academic words.
+- **Bilingual dictionary:** every word has its meaning in English and Vietnamese, and the example sentence translated into Vietnamese. Many also have a *Cách dùng* usage note. Search works in either language.
+- **My notes and Notebook:** write your own notes on any word (they save automatically). The Notebook shows all your words on one page, and you can print it or save it as a PDF.
 - **CSV import/export:** bring in your spreadsheet (Words → Import CSV), or export your words with their progress (Me → Export CSV).
 
 ## Editing content
 | file | what |
 |---|---|
-| `src/data/words.json` | vocabulary (120 words: 30 core band 7.5 + 90 from AWL sublists 1–3) |
+| `src/data/words.json` | vocabulary: 30 core band 7.5 words, 90 from AWL sublists 1–3, 30 phrasal verbs, 20 idioms |
 | `src/data/passages.json` | reading passages and questions (`tfng`, `headings`, `completion`) |
 | `src/data/listening.json` | listening scripts (`[speaker, line]`) and forms to complete |
 | `src/data/paraphrase.json` | Paraphrase Bank entries |
@@ -44,13 +47,17 @@ Each word in `words.json`:
 | `synonyms`, `antonyms` | arrays of strings |
 | `example` | wrap the target word in `*asterisks*`, used by gap-fill |
 | `topic` | Environment, Education, Technology, Government, Health, Society, Media, Data/trends, Argument |
-| `set` | `core`, `AWL1`, `AWL2`, `AWL3`, `mine` |
+| `set` | `core`, `AWL1`, `AWL2`, `AWL3`, `phrasal`, `idiom`, `mine` |
+| `vi_note` | optional usage explanation in Vietnamese (*Cách dùng*) |
+| `example_vi` | optional Vietnamese translation of the example |
+| `register` | optional: `speaking` (Speaking only) or `both` |
+| `speaking_q` | optional: a Speaking question to practise the phrase with |
 
 Your progress is stored separately (keyed by `id`), so editing the JSON never wipes it.
 
 ### CSV format
 Headers can be in any order and any letter case. The app also accepts files that use semicolons or tabs instead of commas:
-`word, type, meaning, vietnamese meaning, word family, collocation, synonyms, antonyms, example sentence, topic, box, last reviewed, next review`
+`word, type, meaning, vietnamese meaning, word family, collocation, synonyms, antonyms, example sentence, topic, box, last reviewed, next review, vietnamese explanation, example (vietnamese), my notes`
 
 - Separate synonyms and antonyms with `;`.
 - `box` is 1 to 5, and dates can be `2026-11-22` or `22/11/2026`.

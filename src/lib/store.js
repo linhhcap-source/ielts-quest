@@ -16,6 +16,7 @@ const defaults = () => ({
   quest: { day: null, done: {} },
   results: {},          // 'reading:<id>' / 'notes:<id>' -> { best, total, last }
   learnNext: [],        // word ids to introduce before the normal order
+  notes: {},            // wordId -> your own notes / explanation
   settings: { newPerDay: 8, reviewCap: 20, speechRate: 0.95, gapTyped: false },
 });
 
@@ -66,6 +67,13 @@ export function deleteCustomWord(id) {
     const progress = { ...s.progress };
     if (!baseWords.some((b) => b.id === id)) delete progress[id]; // an edited built-in word keeps its progress
     return { ...s, customWords: s.customWords.filter((w) => w.id !== id), progress };
+  });
+}
+export function setNote(id, text) {
+  set((s) => {
+    const notes = { ...s.notes };
+    if (text.trim()) notes[id] = text; else delete notes[id];
+    return { ...s, notes };
   });
 }
 export function resetWordProgress(id) {
@@ -158,7 +166,9 @@ export function importWords(rows, { overwrite = false, withProgress = true } = {
     const all = new Map(getWords(s).map((w) => [w.id, w]));
     const custom = new Map(s.customWords.map((w) => [w.id, w]));
     const progress = { ...s.progress };
-    for (const { word, progress: p } of rows) {
+    const notes = { ...s.notes };
+    for (const { word, progress: p, note } of rows) {
+      if (note) notes[word.id] = note;
       const existing = all.get(word.id);
       if (!existing) { custom.set(word.id, word); all.set(word.id, word); added++; }
       else if (overwrite) {
@@ -169,7 +179,7 @@ export function importWords(rows, { overwrite = false, withProgress = true } = {
       }
       if (withProgress && p) { progress[word.id] = { ...progress[word.id], ...p }; progressSet++; }
     }
-    return { ...s, customWords: [...custom.values()], progress };
+    return { ...s, customWords: [...custom.values()], progress, notes };
   });
   return { added, updated, progressSet };
 }

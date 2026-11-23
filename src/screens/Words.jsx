@@ -5,7 +5,7 @@ import { isDue } from '../lib/srs';
 import { useRoute, go } from '../lib/router';
 import { BoxPill, WordDetail } from '../components/ui';
 
-const FILTERS = { all: 'All', due: 'Due', learning: 'Learning', mastered: 'Mastered', mistakes: 'Mistakes', new: 'New', custom: 'Mine' };
+const FILTERS = { all: 'All', phrasal: 'Phrasal verbs', idiom: 'Idioms', notes: '📝 My notes', due: 'Due', learning: 'Learning', mastered: 'Mastered', mistakes: 'Mistakes', new: 'New', custom: 'Mine' };
 
 export default function Words() {
   const s = useStore();
@@ -24,12 +24,15 @@ export default function Words() {
     mistakes: (w, p) => p?.mistake,
     new: (w, p) => !p,
     custom: (w) => w.custom,
-  }[filter];
+    phrasal: (w) => w.set === 'phrasal' || w.type === 'phrasal verb',
+    idiom: (w) => w.set === 'idiom' || w.type === 'idiom',
+    notes: (w) => !!s.notes[w.id],
+  }[filter] || (() => true);
   const needle = q.trim().toLowerCase();
   const list = words.filter((w) => {
     const p = s.progress[w.id];
     return test(w, p) && (topic === 'All' || w.topic === topic) &&
-      (!needle || w.word.toLowerCase().includes(needle) || w.meaning?.toLowerCase().includes(needle) || w.vi?.toLowerCase().includes(needle));
+      (!needle || [w.word, w.meaning, w.vi, w.vi_note, s.notes[w.id], ...(w.synonyms || [])].some((x) => x?.toLowerCase().includes(needle)));
   });
   const ow = open && words.find((w) => w.id === open);
 
@@ -37,12 +40,13 @@ export default function Words() {
     <div className="screen">
       <div className="row between">
         <h1>Words <span className="muted small">{words.length}</span></h1>
-        <div className="row gap">
-          <button className="btn ghost sm" onClick={() => go('/words/import')}>Import CSV</button>
-          <button className="btn primary sm" onClick={() => go('/words/add')}>+ Add</button>
-        </div>
+        <button className="btn primary sm" onClick={() => go('/words/add')}>+ Add</button>
       </div>
-      <input className="search" type="search" placeholder="Search word, meaning or nghĩa…" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search words" />
+      <div className="row gap">
+        <button className="btn ghost sm grow" onClick={() => go(`/notebook${filter !== 'all' ? `?filter=${filter}` : ''}`)}>📒 Notebook view</button>
+        <button className="btn ghost sm grow" onClick={() => go('/words/import')}>Import CSV</button>
+      </div>
+      <input className="search" type="search" placeholder="Search English or tiếng Việt…" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search words" />
       <div className="scroller" role="tablist" aria-label="Status">
         {Object.entries(FILTERS).map(([k, v]) => <button key={k} className={`chip-btn ${filter === k ? 'on' : ''}`} onClick={() => setFilter(k)}>{v}</button>)}
       </div>
@@ -54,7 +58,7 @@ export default function Words() {
         {list.map((w) => (
           <li key={w.id}>
             <button className="word-row" onClick={() => setOpen(w.id)}>
-              <span><b>{w.word}</b> <span className="muted small">{w.type}</span><br /><span className="muted small">{w.vi || w.meaning}</span></span>
+              <span><b>{w.word}</b> <span className="muted small">{w.type}</span>{s.notes[w.id] && <span title="Has your notes"> 📝</span>}<br /><span className="muted small">{w.vi || w.meaning}</span></span>
               <BoxPill p={s.progress[w.id]} />
             </button>
           </li>

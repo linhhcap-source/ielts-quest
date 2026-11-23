@@ -67,7 +67,7 @@ export default function Me() {
         </div>
         <p className="muted small">CSV is for your spreadsheet: all words with their box and review dates. JSON is the full backup (XP, streak, settings).</p>
         <div className="row gap wrap">
-          <button className="btn ghost" onClick={() => download(`ielts-quest-words-${today()}.csv`, '\uFEFF' + wordsToCSV(getWords(s), s.progress), 'text/csv')}>Export CSV</button>
+          <button className="btn ghost" onClick={() => download(`ielts-quest-words-${today()}.csv`, '\uFEFF' + wordsToCSV(getWords(s), s.progress, s.notes), 'text/csv')}>Export CSV</button>
           <button className="btn ghost" onClick={() => go('/words/import')}>Import CSV</button>
         </div>
         {msg && <p className="note">{msg}</p>}

@@ -1,5 +1,6 @@
+import { useEffect, useRef, useState } from 'react';
 import { speak, canSpeak } from '../lib/speech';
-import { getState } from '../lib/store';
+import { getState, setNote } from '../lib/store';
 import { BOX_LABELS } from '../lib/srs';
 import { go, back } from '../lib/router';
 
@@ -37,21 +38,58 @@ export function Example({ text }) {
   return <>{parts.map((p, i) => (i % 2 ? <mark key={i}>{p}</mark> : p))}</>;
 }
 
-export function WordDetail({ w, p }) {
+/** "Speaking only" / "Writing & Speaking" label for idioms and informal phrases. */
+export function Register({ w }) {
+  if (!w.register) return null;
+  return w.register === 'speaking'
+    ? <span className="chip warn" title="Too informal for Writing">🗣 Speaking only</span>
+    : <span className="chip good" title="Fine in Writing and Speaking">✍️🗣 Writing & Speaking</span>;
+}
+
+/** Your own notes on a word. Saves as you type. */
+export function NoteEditor({ id }) {
+  const [text, setText] = useState(() => getState().notes[id] || '');
+  const [saved, setSaved] = useState(true);
+  const timer = useRef(null);
+  useEffect(() => () => clearTimeout(timer.current), []);
+  function change(v) {
+    setText(v); setSaved(false);
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => { setNote(id, v); setSaved(true); }, 500);
+  }
+  return (
+    <label className="note-editor">
+      <span className="row between"><b>📝 My notes</b><span className="muted small">{saved ? (text ? 'Saved' : '') : 'Saving…'}</span></span>
+      <textarea rows="3" value={text} onChange={(e) => change(e.target.value)} onBlur={() => { clearTimeout(timer.current); setNote(id, text); setSaved(true); }}
+        placeholder="Write it in your own words, English or Tiếng Việt: a memory trick, your own sentence, a mistake you made…" />
+    </label>
+  );
+}
+
+export function WordDetail({ w, p, notes = 'edit' }) {
+  const myNote = getState().notes[w.id];
   return (
     <div className="word-detail">
       <div className="wd-head">
         <div>
           <h2 className="wd-word">{w.word}</h2>
-          <div className="muted">{w.type} · {w.topic}{w.set ? ` · ${w.set}` : ''}</div>
+          <div className="muted">{w.type} · {w.topic}</div>
         </div>
         <SpeakButton text={w.word} />
       </div>
-      <p className="wd-meaning">{w.meaning}</p>
-      {w.vi && <p className="wd-vi">🇻🇳 {w.vi}</p>}
+      {w.register && <div className="chips"><Register w={w} /></div>}
+      <div className="bilingual">
+        <p className="wd-meaning"><span className="lang">EN</span>{w.meaning}</p>
+        {w.vi && <p className="wd-meaning vi"><span className="lang">VI</span>{w.vi}</p>}
+      </div>
+      {w.vi_note && <p className="vi-note"><b>Cách dùng:</b> {w.vi_note}</p>}
       {w.example && (
-        <p className="wd-example"><Example text={w.example} /> <SpeakButton small text={w.example.replace(/\*/g, '')} label="Hear sentence" /></p>
+        <div className="wd-example">
+          <p><Example text={w.example} /> <SpeakButton small text={w.example.replace(/\*/g, '')} label="Hear sentence" /></p>
+          {w.example_vi && <p className="ex-vi">{w.example_vi}</p>}
+        </div>
       )}
+      {w.speaking_q && <p className="small try-it"><b>Try it in Speaking:</b> “{w.speaking_q}”</p>}
       <dl className="wd-grid">
         {w.collocation && <><dt>Collocation</dt><dd>{w.collocation}</dd></>}
         {w.family && w.family !== '—' && <><dt>Word family</dt><dd>{w.family}</dd></>}
@@ -59,6 +97,7 @@ export function WordDetail({ w, p }) {
         {w.antonyms?.length > 0 && <><dt>Antonyms</dt><dd className="chips">{w.antonyms.map((x) => <span key={x} className="chip bad">{x}</span>)}</dd></>}
         {p && <><dt>Progress</dt><dd><BoxPill p={p} /> {p.next && <span className="muted">next {p.next}</span>}</dd></>}
       </dl>
+      {notes === 'edit' ? <NoteEditor key={w.id} id={w.id} /> : notes === 'show' && myNote ? <p className="my-note"><b>📝</b> {myNote}</p> : null}
     </div>
   );
 }

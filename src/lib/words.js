@@ -1,6 +1,9 @@
 // Helpers for word data. Example sentences mark the target word with *asterisks*.
 export const TOPICS = ['Environment', 'Education', 'Technology', 'Government', 'Health', 'Society', 'Media', 'Data/trends', 'Argument'];
-export const TYPES = ['noun', 'verb', 'adj', 'adv'];
+export const TYPES = ['noun', 'verb', 'adj', 'adv', 'phrasal verb', 'idiom'];
+export const SETS = { core: 'Core 7.5', AWL1: 'AWL 1', AWL2: 'AWL 2', AWL3: 'AWL 3', phrasal: 'Phrasal verbs', idiom: 'Idioms', mine: 'My words' };
+/** Which group a word belongs to for mixing new words: academic, phrasal or idiom. */
+export const groupOf = (w) => (w.set === 'phrasal' || w.type === 'phrasal verb' ? 'phrasal' : w.set === 'idiom' || w.type === 'idiom' ? 'idiom' : 'academic');
 
 export const plainExample = (s = '') => s.replace(/\*/g, '');
 

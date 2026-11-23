@@ -285,3 +285,39 @@ th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--bord
 th { color: var(--muted); font-weight: 600; }
 tr.dim td { opacity: .55; }
 .bad-note { background: var(--bad-soft); color: var(--bad); }
+
+/* ---------- bilingual dictionary, notes, notebook ---------- */
+.chip.warn { background: color-mix(in srgb, var(--flame) 15%, transparent); color: var(--flame); }
+.bilingual { display: flex; flex-direction: column; gap: 2px; }
+.bilingual p { margin: .15rem 0; }
+.lang { display: inline-block; font: 700 .62rem/1.6 ui-monospace, monospace; letter-spacing: .05em; padding: 0 5px; margin-right: 8px; border-radius: 4px; background: var(--surface-2); color: var(--muted); vertical-align: 2px; }
+.wd-meaning.vi { color: var(--muted); }
+.vi-note { padding: 8px 12px; border-radius: 10px; background: color-mix(in srgb, var(--good) 10%, transparent); font-size: .92rem; }
+.wd-example p { margin: 0; }
+.ex-vi { font-style: normal; color: var(--muted); font-size: .9rem; margin-top: 4px !important; }
+.try-it { padding: 8px 12px; border: 1px dashed var(--border); border-radius: 10px; }
+.note-editor { display: flex; flex-direction: column; gap: 4px; margin-top: 10px; }
+.note-editor textarea { width: 100%; padding: .6rem .75rem; border-radius: 12px; border: 1px solid var(--border); background: color-mix(in srgb, var(--gold) 8%, var(--surface)); font-size: 16px; resize: vertical; }
+.my-note { padding: 8px 12px; border-radius: 10px; background: color-mix(in srgb, var(--gold) 12%, transparent); white-space: pre-wrap; }
+.mini-select { padding: .4rem .6rem; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); min-height: 38px; }
+.check.small { display: flex; align-items: center; gap: 6px; }
+.nb-list { display: flex; flex-direction: column; gap: 8px; }
+.nb-entry { padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); break-inside: avoid; }
+.nb-entry p { margin: .25rem 0; }
+.nb-entry header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; }
+.nb-word { font-size: 1.1rem; }
+.nb-tags { margin-left: auto; display: flex; gap: 4px; flex-wrap: wrap; }
+.nb-ex { border-left: 3px solid var(--accent); padding-left: 8px; }
+.print-only { display: none; }
+
+@media print {
+  :root { --bg: #fff; --surface: #fff; --surface-2: #f2f2f2; --text: #000; --muted: #444; --border: #ccc; }
+  body { background: #fff; font-size: 11pt; }
+  .tabbar, .no-print, .icon-btn { display: none !important; }
+  .print-only { display: block; }
+  .main { max-width: none; padding: 0; }
+  .screen { animation: none; }
+  .nb-list { display: block; columns: 2; column-gap: 16px; }
+  .nb-entry { margin-bottom: 8px; box-shadow: none; padding: 8px 10px; }
+  .nb-tags .box-pill { display: none; }
+}

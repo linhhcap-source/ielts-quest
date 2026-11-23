@@ -40,6 +40,9 @@ const ALIASES = {
   box: ['box', 'leitner box', 'progress', 'progress (box)'],
   last: ['last reviewed', 'last review', 'last'],
   next: ['next review', 'next', 'due', 'next due'],
+  vi_note: ['vietnamese explanation', 'giải thích', 'giai thich', 'cách dùng', 'usage note (vietnamese)', 'vi note'],
+  example_vi: ['example (vietnamese)', 'vietnamese example', 'ví dụ', 'example vi', 'dịch ví dụ'],
+  note: ['my notes', 'notes', 'note', 'ghi chú', 'ghi chu'],
 };
 const norm = (h) => h.trim().toLowerCase().replace(/[_]+/g, ' ').replace(/\s+/g, ' ');
 
@@ -53,7 +56,7 @@ export function mapHeaders(header) {
 }
 
 const splitList = (s) => (s || '').split(/[;,/|]/).map((x) => x.trim()).filter(Boolean);
-const TYPE_MAP = { n: 'noun', noun: 'noun', v: 'verb', verb: 'verb', adj: 'adj', adjective: 'adj', adv: 'adv', adverb: 'adv' };
+const TYPE_MAP = { n: 'noun', noun: 'noun', v: 'verb', verb: 'verb', adj: 'adj', adjective: 'adj', adv: 'adv', adverb: 'adv', 'phrasal verb': 'phrasal verb', phrasal: 'phrasal verb', pv: 'phrasal verb', idiom: 'idiom', 'idiomatic expression': 'idiom' };
 
 /** Accepts 2026-11-22, 22/11/2026 (Australian order), 2026/11/22. */
 export function parseDate(s) {
@@ -84,6 +87,7 @@ export function rowsToWords(table) {
       meaning: get(r, 'meaning'), vi: get(r, 'vi'), family: get(r, 'family'), collocation: get(r, 'collocation'),
       synonyms: splitList(get(r, 'synonyms')), antonyms: splitList(get(r, 'antonyms')),
       example: autoMark(get(r, 'example'), word), topic, set: 'mine',
+      vi_note: get(r, 'vi_note'), example_vi: get(r, 'example_vi'),
     };
     let progress = null;
     const box = parseInt(get(r, 'box'), 10);
@@ -92,23 +96,23 @@ export function rowsToWords(table) {
       const next = parseDate(get(r, 'next')) || addDays(last, INTERVALS[box - 1]);
       progress = { box, last, next, right: 0, wrong: 0, run: 0, mistake: false, intro: last };
     }
-    rows.push({ word: w, progress, needsMeaning: !w.meaning });
+    rows.push({ word: w, progress, note: get(r, 'note'), needsMeaning: !w.meaning });
   });
   return { rows, errors, map };
 }
 
-const COLS = ['word', 'type', 'meaning', 'vietnamese meaning', 'word family', 'collocation', 'synonyms', 'antonyms', 'example sentence', 'topic', 'box', 'last reviewed', 'next review'];
+const COLS = ['word', 'type', 'meaning', 'vietnamese meaning', 'word family', 'collocation', 'synonyms', 'antonyms', 'example sentence', 'topic', 'box', 'last reviewed', 'next review', 'vietnamese explanation', 'example (vietnamese)', 'my notes'];
 const esc = (v) => (/[",\n;]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v);
 
-export function wordsToCSV(words, progress = {}) {
+export function wordsToCSV(words, progress = {}, notes = {}) {
   const lines = [COLS.join(',')];
   for (const w of words) {
     const p = progress[w.id];
     lines.push([w.word, w.type, w.meaning, w.vi, w.family, w.collocation, (w.synonyms || []).join('; '), (w.antonyms || []).join('; '),
-      w.example || '', w.topic, p?.box || '', p?.last || '', p?.next || ''].map((v) => esc(String(v ?? ''))).join(','));
+      w.example || '', w.topic, p?.box || '', p?.last || '', p?.next || '', w.vi_note || '', w.example_vi || '', notes[w.id] || ''].map((v) => esc(String(v ?? ''))).join(','));
   }
   return lines.join('\r\n');
 }
 
 export const TEMPLATE_CSV = COLS.join(',') + '\r\n' +
-  'ubiquitous,adj,found everywhere,có mặt khắp nơi,ubiquity (n),become ubiquitous,"widespread; pervasive",rare,Smartphones have become *ubiquitous* in classrooms.,Technology,,,\r\n';
+  'ubiquitous,adj,found everywhere,có mặt khắp nơi,ubiquity (n),become ubiquitous,"widespread; pervasive",rare,Smartphones have become *ubiquitous* in classrooms.,Technology,,,,Dùng cho thứ xuất hiện ở khắp mọi nơi.,Điện thoại thông minh đã trở nên phổ biến khắp nơi trong lớp học.,My example: ubiquitous coffee shops in Melbourne\r\n';

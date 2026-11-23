@@ -1,21 +1,28 @@
 import { useEffect, useState, useCallback } from 'react';
 import { getState, getWords, answer, finishSession } from '../lib/store';
-import { reviewQueue, mistakeWords, practicePool } from '../lib/quest';
+import { reviewQueue, mistakeWords, practicePool, dueWords } from '../lib/quest';
 import { go } from '../lib/router';
-import { GameHeader, Summary, Empty, SpeakButton, Example, BoxPill } from '../components/ui';
+import { GameHeader, Summary, Empty, SpeakButton, Example, BoxPill, Register } from '../components/ui';
+import { SETS } from '../lib/words';
 import { speak } from '../lib/speech';
 
-const TITLES = { quest: 'Daily review', mistakes: 'Mistakes deck', extra: 'Extra flashcards' };
+const TITLES = { quest: 'Daily review', mistakes: 'Mistakes deck', extra: 'Extra flashcards', set: 'Study set' };
 
-function buildQueue(mode) {
+function buildQueue(mode, set) {
   const s = getState(), words = getWords(s);
+  if (mode === 'set') {
+    // Due words from this set first, then new ones (these enter your spaced repetition)
+    const inSet = (w) => w.set === set;
+    return [...dueWords(words, s).filter(inSet), ...words.filter((w) => inSet(w) && !s.progress[w.id])].slice(0, 10);
+  }
   if (mode === 'mistakes') return mistakeWords(words, s);
   if (mode === 'extra') return practicePool(words, s, 12, (w) => s.progress[w.id]);
   return reviewQueue(words, s);
 }
 
-export default function Flashcards({ mode }) {
-  const [queue, setQueue] = useState(() => buildQueue(mode));
+export default function Flashcards({ mode, set }) {
+  const [queue, setQueue] = useState(() => buildQueue(mode, set));
+  const title = mode === 'set' ? SETS[set] || 'Study set' : TITLES[mode];
   const [i, setI] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [first, setFirst] = useState({}); // wordId -> first answer (only first counts for SRS)
@@ -58,13 +65,13 @@ export default function Flashcards({ mode }) {
   }, [rate, end]);
 
   if (end) {
-    return <div className="screen"><Summary title={TITLES[mode]} xp={xp} {...end}
-      onAgain={mode === 'quest' ? null : () => go(`/play/flash?mode=${mode}&r=${Date.now()}`)} /></div>;
+    return <div className="screen"><Summary title={title} xp={xp} {...end}
+      onAgain={mode === 'quest' ? null : () => go(`/play/flash?mode=${mode}${set ? `&set=${set}` : ''}&r=${Date.now()}`)} /></div>;
   }
   if (!queue.length) {
     return (
       <div className="screen">
-        <Empty title={mode === 'mistakes' ? 'No mistakes to fix' : 'All caught up'}>
+        <Empty title={mode === 'mistakes' ? 'No mistakes to fix' : mode === 'set' ? 'Nothing new or due in this set' : 'All caught up'}>
           <p className="muted">{mode === 'mistakes' ? 'Words you get wrong anywhere land here.' : 'No words are due. Come back tomorrow, or squeeze in extra practice.'}</p>
           <div className="row gap center">
             <button className="btn ghost" onClick={() => go('/')}>Home</button>
@@ -78,8 +85,8 @@ export default function Flashcards({ mode }) {
   const isNew = !p;
   return (
     <div className="screen game">
-      <GameHeader title={TITLES[mode]} done={i} total={queue.length} xp={xp} />
-      <p className="muted small center">{TITLES[mode]} · {i + 1} / {queue.length} {isNew && <span className="chip accent">new word</span>}</p>
+      <GameHeader title={title} done={i} total={queue.length} xp={xp} />
+      <p className="muted small center">{title} · {i + 1} / {queue.length} {isNew && <span className="chip accent">new word</span>}</p>
 
       <button className={`flashcard ${flipped ? 'flipped' : ''}`} onClick={() => { setFlipped(!flipped); if (!flipped) speak(w.word, getState().settings.speechRate); }}
         aria-label={flipped ? 'Card back' : `Card: ${w.word}. Tap to reveal`}>
@@ -88,6 +95,7 @@ export default function Flashcards({ mode }) {
             <span className="chip">{w.topic}</span>
             <h2 className="fc-word">{w.word}</h2>
             <p className="muted">{w.type}</p>
+            <Register w={w} />
             <p className="fc-hint muted small">Can you say what it means and use it in a sentence?<br />Tap to check</p>
           </div>
         ) : (
@@ -95,7 +103,9 @@ export default function Flashcards({ mode }) {
             <div className="row between"><b className="fc-word-sm">{w.word}</b><SpeakButton text={w.word} /></div>
             <p className="fc-meaning">{w.meaning}</p>
             {w.vi && <p className="wd-vi">🇻🇳 {w.vi}</p>}
-            {w.example && <p className="wd-example"><Example text={w.example} /></p>}
+            {w.vi_note && <p className="vi-note small"><b>Cách dùng:</b> {w.vi_note}</p>}
+            {w.example && <div className="wd-example"><p><Example text={w.example} /></p>{w.example_vi && <p className="ex-vi">{w.example_vi}</p>}</div>}
+            {getState().notes[w.id] && <p className="my-note small"><b>📝</b> {getState().notes[w.id]}</p>}
             {w.collocation && <p className="small"><b>Collocation:</b> {w.collocation}</p>}
             {w.family && w.family !== '—' && <p className="small"><b>Family:</b> {w.family}</p>}
             <div className="chips">
