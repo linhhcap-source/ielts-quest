@@ -5,6 +5,7 @@ import { today } from '../lib/srs';
 import { download } from '../lib/download';
 import { wordsToCSV } from '../lib/csv';
 import { go } from '../lib/router';
+import Dashboard from '../components/Dashboard';
 
 export default function Me() {
   const s = useStore();
@@ -12,8 +13,6 @@ export default function Me() {
   const lv = levelInfo(s.xp);
   const fileRef = useRef(null);
   const [msg, setMsg] = useState('');
-  const totals = Object.values(s.history).reduce((a, h) => ({ answers: a.answers + (h.answers || 0), right: a.right + (h.right || 0) }), { answers: 0, right: 0 });
-  const acc = totals.answers ? Math.round((totals.right / totals.answers) * 100) : 0;
 
   async function onImport(e) {
     const file = e.target.files?.[0];
@@ -29,19 +28,15 @@ export default function Me() {
 
   return (
     <div className="screen">
-      <h1>Me</h1>
+      <h1>Progress</h1>
       <section className="card">
         <p className="eyebrow">Level {lv.level}</p>
         <h2>{lv.title}</h2>
         <div className="bar"><div style={{ width: `${(lv.into / lv.need) * 100}%` }} /></div>
-        <div className="summary-stats">
-          <div><b>{s.xp}</b><span>total XP</span></div>
-          <div><b>{liveStreak(s)}</b><span>streak</span></div>
-          <div><b>{s.streak.best}</b><span>best</span></div>
-          <div><b>{acc}%</b><span>accuracy</span></div>
-        </div>
-        <p className="muted small">{st.learning + st.mastered} words started · {st.mastered} mastered · {st.mistakes} in Mistakes deck</p>
+        <p className="small">{s.xp} XP total · 🔥 {liveStreak(s)}-day streak (best {s.streak.best}) · {st.mistakes} in Mistakes deck</p>
       </section>
+
+      <Dashboard s={s} />
 
       <section className="card form">
         <h2>Daily load</h2>
@@ -77,7 +72,7 @@ export default function Me() {
         <h2>Danger zone</h2>
         <button className="btn ghost danger" onClick={() => { if (confirm('Erase all progress, XP and custom words? Export a backup first if unsure.')) resetAll(); }}>Reset everything</button>
       </section>
-      <p className="muted small center">IELTS Quest v0.1 · no account, everything stays on this device</p>
+      <p className="muted small center">IELTS Quest v0.3 · no account, everything stays on this device</p>
     </div>
   );
 }

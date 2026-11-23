@@ -1,0 +1,22 @@
+[
+  { "basic": "This is very bad for health.", "target": "detrimental", "model": "This is detrimental to health." },
+  { "basic": "Many young people have this problem now.", "target": "prevalent", "model": "This problem is now prevalent among young people." },
+  { "basic": "The rules are very strict.", "target": "stringent", "model": "The regulations are stringent." },
+  { "basic": "Planting trees can make the effects of heat less bad.", "target": "mitigate", "model": "Planting trees can mitigate the effects of heat." },
+  { "basic": "Social media can make the problem worse.", "target": "exacerbate", "model": "Social media can exacerbate the problem." },
+  { "basic": "Phones make it easier for students to talk to teachers.", "target": "facilitate", "model": "Phones facilitate communication between students and teachers." },
+  { "basic": "The change was very small.", "target": "negligible", "model": "The change was negligible." },
+  { "basic": "There was a big increase in sales.", "target": "substantial", "model": "There was a substantial increase in sales." },
+  { "basic": "Some old jobs will not be needed any more.", "target": "obsolete", "model": "Some traditional jobs will become obsolete." },
+  { "basic": "Fake news makes people trust the media less.", "target": "undermine", "model": "Fake news undermines public trust in the media." },
+  { "basic": "A lack of money slows down progress.", "target": "hinder", "model": "A lack of funding hinders progress." },
+  { "basic": "Higher fines can stop people from speeding.", "target": "deter", "model": "Higher fines can deter people from speeding." },
+  { "basic": "There is strong proof that exercise helps.", "target": "compelling", "model": "There is compelling evidence that exercise is beneficial." },
+  { "basic": "Governments should spread health information widely.", "target": "disseminate", "model": "Governments should disseminate health information widely." },
+  { "basic": "Solar power is a realistic option.", "target": "viable", "model": "Solar power is a viable alternative." },
+  { "basic": "Air quality is getting worse.", "target": "deteriorate", "model": "Air quality is deteriorating." },
+  { "basic": "The government should control how companies use data.", "target": "regulate", "model": "The government should regulate how companies use personal data." },
+  { "basic": "We need to limit how much sugar people eat.", "target": "curb", "model": "We need to curb sugar consumption." },
+  { "basic": "Losing some jobs to robots cannot be avoided.", "target": "inevitable", "model": "Some job losses to automation are inevitable." },
+  { "basic": "Tax breaks encourage companies to go green.", "target": "incentive", "model": "Tax breaks provide an incentive for companies to go green." }
+]

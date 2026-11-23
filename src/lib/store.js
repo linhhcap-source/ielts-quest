@@ -17,6 +17,10 @@ const defaults = () => ({
   results: {},          // 'reading:<id>' / 'notes:<id>' -> { best, total, last }
   learnNext: [],        // word ids to introduce before the normal order
   notes: {},            // wordId -> your own notes / explanation
+  mistakeKinds: {},     // 'meaning' | 'spelling' | 'synonym' | 'collocation' | 'word form' -> count
+  proofKinds: {},       // writing-check issue type -> count
+  drafts: {},           // 't1:<id>' / 't2:<id>' / 'sp:<id>' -> saved writing
+  boss: {},             // week (Monday date) -> { won, best }
   settings: { newPerDay: 8, reviewCap: 20, speechRate: 0.95, gapTyped: false },
 });
 
@@ -89,16 +93,34 @@ function bumpHistory(s, patch) {
   return { ...s.history, [day]: n };
 }
 
-/** Record one answer. Returns XP earned. */
-export function answer(wordId, correct, source = 'review') {
+/** Record one answer. kind = what was tested, used for the "mistake types" dashboard. Returns XP earned. */
+export function answer(wordId, correct, source = 'review', kind = 'meaning') {
   const gained = correct ? XP.right : XP.wrong;
   set((s) => {
     const p = applyAnswer(s.progress[wordId], correct, source);
     const progress = { ...s.progress };
     if (p) progress[wordId] = p;
-    return { ...s, progress, xp: s.xp + gained, history: bumpHistory(s, { xp: gained, answers: 1, right: correct ? 1 : 0 }) };
+    const mistakeKinds = correct ? s.mistakeKinds : { ...s.mistakeKinds, [kind]: (s.mistakeKinds[kind] || 0) + 1 };
+    return { ...s, progress, mistakeKinds, xp: s.xp + gained, history: bumpHistory(s, { xp: gained, answers: 1, right: correct ? 1 : 0 }) };
   });
   return gained;
+}
+
+export function logProofIssues(counts) {
+  set((s) => {
+    const proofKinds = { ...s.proofKinds };
+    for (const [k, n] of Object.entries(counts)) proofKinds[k] = (proofKinds[k] || 0) + n;
+    return { ...s, proofKinds };
+  });
+}
+export function saveDraft(key, value) {
+  set((s) => ({ ...s, drafts: { ...s.drafts, [key]: value } }));
+}
+export function saveBoss(week, won, score) {
+  set((s) => {
+    const prev = s.boss[week] || {};
+    return { ...s, boss: { ...s.boss, [week]: { won: prev.won || won, best: Math.max(prev.best || 0, score) } } };
+  });
 }
 
 export function addXp(n) {

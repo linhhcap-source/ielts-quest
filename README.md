@@ -16,8 +16,13 @@ npm run build      # production build in dist/
 - **Netlify:** build command `npm run build`, publish directory `dist`.
 
 ## What's inside
-- **Today's quest:** review due words, a synonym sprint, and a format drill that rotates daily (reading, gap-fill, dictation, note completion). +50 XP for all three.
-- **Vocabulary:** flashcards, synonym/antonym sprint, gap-fill (multiple choice or typed), Mistakes deck.
+- **Today's quest:** review due words, a mini game and a format drill. The mini game and drill rotate daily. +50 XP for all three.
+- **Vocabulary games:** flashcards, synonym/antonym sprint, gap-fill (multiple choice or typed), collocation builder, word family switch (typed), upgrade challenge, 60-second speed round, Mistakes deck.
+- **Weekly boss battle:** 15 mixed questions on the words you practised this week, with 3 lives. +150 XP the first time you win each week.
+- **Writing Task 1:** charts drawn in code → choose trend language → pick the overview → comparison patterns → write section by section → model answer.
+- **Writing Task 2:** identify the question type → paraphrase → plan with Why? / Example? / So what? → timed essay with a word counter and the 5-point proofread checklist (automatic hints for spelling, Australian/British spelling, subject–verb agreement, articles and plurals, paragraphing, a clear position).
+- **Speaking Part 2:** cue card, 1-minute prep and 2-minute talk timers, 3 target words, optional recording (stays on your device), Part 3 questions.
+- **Progress dashboard:** activity, words by box, accuracy by topic, most-missed words, mistake types in games and writing.
 - **Reading:** short academic passages with True/False/Not Given, matching headings and sentence completion. Tap any word to see its card or add it to your deck.
 - **Listening:** word and sentence dictation, plus form and note completion read aloud by the browser's text-to-speech.
 - **Paraphrase Bank:** common IELTS question words with synonyms, antonyms and example paraphrases, plus a quiz.
@@ -33,6 +38,10 @@ npm run build      # production build in dist/
 | `src/data/passages.json` | reading passages and questions (`tfng`, `headings`, `completion`) |
 | `src/data/listening.json` | listening scripts (`[speaker, line]`) and forms to complete |
 | `src/data/paraphrase.json` | Paraphrase Bank entries |
+| `src/data/writing1.json` | Task 1 charts (data, trend/overview/comparison questions, model answers) |
+| `src/data/writing2.json` | Task 2 questions (type, paraphrases, ideas, target words, model intro) |
+| `src/data/speaking.json` | Part 2 cue cards, target words, Part 3 questions |
+| `src/data/upgrade.json` | basic sentences for the upgrade challenge |
 
 In passages and listening forms, add `"word": "<word id>"` to a question whose answer is one of your deck words. Answering it then counts towards that word's spaced repetition.
 
@@ -77,5 +86,7 @@ src/lib/srs.js          Leitner logic and dates
 src/lib/store.js        localStorage state, XP, streak, quest, backup
 src/lib/quest.js        today's queues and stats
 src/lib/csv.js          CSV parse/export
+src/lib/questions.js    question generators (collocation, word family, speed, boss)
+src/lib/proofread.js    automatic writing checks
 src/screens/            one file per screen and game
 ```

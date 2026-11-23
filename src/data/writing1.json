@@ -1,0 +1,114 @@
+[
+  {
+    "id": "energy-mix",
+    "title": "Electricity generation by source",
+    "kind": "line",
+    "caption": "Electricity generated from three sources in Country X, 2000–2020 (TWh)",
+    "unit": "TWh",
+    "x": ["2000", "2005", "2010", "2015", "2020"],
+    "series": [
+      { "name": "Coal", "values": [120, 125, 110, 80, 55] },
+      { "name": "Gas", "values": [40, 45, 50, 52, 51] },
+      { "name": "Solar", "values": [2, 5, 15, 40, 85] }
+    ],
+    "trends": [
+      { "q": "Between 2005 and 2020, coal generation ___.", "options": ["plummeted", "surged", "levelled off", "fluctuated"], "a": "plummeted" },
+      { "q": "From 2015 to 2020, solar power ___.", "options": ["declined", "surged", "levelled off", "fluctuated"], "a": "surged" },
+      { "q": "After 2010, gas generation ___ at about 50 TWh.", "options": ["peaked", "plummeted", "levelled off", "doubled"], "a": "levelled off" }
+    ],
+    "overview": {
+      "options": [
+        { "text": "Coal generation fell significantly, while solar power rose dramatically.", "ok": true },
+        { "text": "By 2020, solar had overtaken coal and gas to become the largest source.", "ok": true },
+        { "text": "Gas generation stood at 51 TWh in 2020.", "ok": false, "why": "A specific number — save details for the body paragraphs." },
+        { "text": "Solar increased by 83 TWh over the period.", "ok": false, "why": "Too detailed: overviews have no numbers." },
+        { "text": "All three sources increased over the period.", "ok": false, "why": "False — coal fell." }
+      ]
+    },
+    "compare": [
+      { "q": "In 2020, solar generated roughly ___ coal.", "options": ["one and a half times as much as", "twice as much as", "half as much as", "the same amount as"], "a": "one and a half times as much as", "why": "85 ÷ 55 ≈ 1.5" },
+      { "q": "Solar ___ gas in around 2016 and coal in around 2018.", "options": ["overtook", "fell below", "matched", "doubled"], "a": "overtook" }
+    ],
+    "hints": { "body1": "Coal and gas: starting points, the coal peak and fall, gas levelling off.", "body2": "Solar: slow start, the surge after 2010, overtaking the others; finish with a comparison." },
+    "model": {
+      "intro": "The line graph compares the amount of electricity generated from coal, gas and solar power in Country X between 2000 and 2020.",
+      "overview": "Overall, coal generation fell considerably while solar power rose dramatically, and by the end of the period solar had overtaken both other sources to become the largest. Gas, by contrast, remained relatively stable.",
+      "body1": "In 2000, coal was by far the dominant source, producing 120 TWh, compared with 40 TWh from gas. Coal generation peaked at 125 TWh in 2005 before plummeting to just 55 TWh in 2020. Gas, meanwhile, rose gradually to around 50 TWh in 2010 and levelled off at roughly this figure for the rest of the period.",
+      "body2": "Solar power, which accounted for a negligible 2 TWh in 2000, grew slowly at first, reaching 15 TWh in 2010. After this, however, it surged, overtaking gas in around 2016 and coal in around 2018. By 2020, solar generated 85 TWh, roughly one and a half times as much as coal."
+    }
+  },
+  {
+    "id": "student-transport",
+    "title": "How students travel to university",
+    "kind": "bar",
+    "caption": "How students travelled to university, 2010 and 2020 (% of students)",
+    "unit": "%",
+    "x": ["Car", "Bus", "Train", "Bicycle", "Walking"],
+    "series": [
+      { "name": "2010", "values": [45, 20, 15, 5, 15] },
+      { "name": "2020", "values": [25, 22, 28, 12, 13] }
+    ],
+    "trends": [
+      { "q": "The proportion of students driving ___ from 45% to 25%.", "options": ["fell considerably", "rose slightly", "remained stable", "peaked"], "a": "fell considerably" },
+      { "q": "The percentage of students cycling ___ between 2010 and 2020.", "options": ["more than doubled", "halved", "levelled off", "plummeted"], "a": "more than doubled" },
+      { "q": "Bus use ___, at around a fifth of students.", "options": ["surged", "remained relatively stable", "fell sharply", "tripled"], "a": "remained relatively stable" }
+    ],
+    "overview": {
+      "options": [
+        { "text": "Car use fell substantially, while train and bicycle use rose.", "ok": true },
+        { "text": "By 2020, the train had replaced the car as the most popular way to travel.", "ok": true },
+        { "text": "Exactly 22% of students took the bus in 2020.", "ok": false, "why": "A specific number — that belongs in a body paragraph." },
+        { "text": "Walking became the most popular option.", "ok": false, "why": "False — walking fell slightly." },
+        { "text": "More students lived on campus in 2020.", "ok": false, "why": "Not shown in the chart. Never add information." }
+      ]
+    },
+    "compare": [
+      { "q": "In 2010, ___ students drove as cycled.", "options": ["nine times as many", "twice as many", "half as many", "three times as many"], "a": "nine times as many", "why": "45 ÷ 5 = 9" },
+      { "q": "In 2020, the proportion travelling by train was ___ in 2010.", "options": ["almost twice as high as", "three times as high as", "slightly lower than", "the same as"], "a": "almost twice as high as", "why": "28% vs 15%" }
+    ],
+    "hints": { "body1": "The modes that fell or stayed similar: car, walking, bus.", "body2": "The modes that grew: train and bicycle." },
+    "model": {
+      "intro": "The bar chart illustrates how students travelled to university in 2010 and 2020, measured as a percentage of all students.",
+      "overview": "Overall, car use declined substantially, while the proportion of students taking the train or cycling grew. As a result, the train replaced the car as the most popular mode of transport by 2020.",
+      "body1": "In 2010, the car was by far the most common choice, used by 45% of students, nine times as many as those who cycled (5%). By 2020, however, this figure had fallen to 25%. Walking also dropped slightly, from 15% to 13%, while bus use remained relatively stable at around a fifth of students.",
+      "body2": "In contrast, train use almost doubled, rising from 15% to 28%, which made it the leading option in 2020. Cycling showed the most dramatic proportional growth, more than doubling from 5% to 12%."
+    }
+  },
+  {
+    "id": "screen-time",
+    "title": "Teenagers' daily screen time",
+    "kind": "line",
+    "caption": "Average daily screen time of teenagers in one country, 2012–2022 (hours)",
+    "unit": "hours",
+    "x": ["2012", "2014", "2016", "2018", "2020", "2022"],
+    "series": [
+      { "name": "Weekdays", "values": [3.0, 3.2, 3.5, 3.4, 5.1, 4.2] },
+      { "name": "Weekends", "values": [4.5, 4.8, 5.0, 5.3, 6.8, 6.0] }
+    ],
+    "trends": [
+      { "q": "Between 2018 and 2020, weekday screen time ___.", "options": ["surged", "levelled off", "plummeted", "fluctuated"], "a": "surged" },
+      { "q": "After 2020, both figures ___.", "options": ["declined", "continued to rise", "levelled off", "doubled"], "a": "declined" },
+      { "q": "Between 2014 and 2018, weekday screen time ___ between 3.2 and 3.5 hours.", "options": ["fluctuated slightly", "plummeted", "surged", "tripled"], "a": "fluctuated slightly" }
+    ],
+    "overview": {
+      "options": [
+        { "text": "Teenagers spent more time on screens at weekends than on weekdays throughout the period.", "ok": true },
+        { "text": "Both figures rose overall, peaking in 2020 before falling back.", "ok": true },
+        { "text": "Weekend screen time was 6.8 hours in 2020.", "ok": false, "why": "A specific number — use it in a body paragraph." },
+        { "text": "Screen time fell steadily over the decade.", "ok": false, "why": "False — it rose overall." },
+        { "text": "Teenagers used phones more than computers.", "ok": false, "why": "The chart doesn't show devices." }
+      ]
+    },
+    "compare": [
+      { "q": "In 2012, weekend screen time was ___ weekday screen time.", "options": ["one and a half times as long as", "twice as long as", "half as long as", "exactly the same as"], "a": "one and a half times as long as", "why": "4.5 ÷ 3.0 = 1.5" },
+      { "q": "Weekday screen time in 2020 was ___ in 2012.", "options": ["70% higher than", "three times higher than", "lower than", "the same as"], "a": "70% higher than", "why": "5.1 vs 3.0" }
+    ],
+    "hints": { "body1": "2012–2018: starting figures and the gradual changes.", "body2": "2018–2022: the surge to the 2020 peak, then the fall." },
+    "model": {
+      "intro": "The line graph compares the average number of hours per day that teenagers in one country spent on screens on weekdays and at weekends between 2012 and 2022.",
+      "overview": "Overall, teenagers consistently spent more time on screens at weekends than on weekdays. Both figures rose over the period, peaking in 2020 before falling back.",
+      "body1": "In 2012, teenagers spent 4.5 hours a day on screens at weekends, one and a half times as long as on weekdays (3 hours). Over the next six years, weekend use rose steadily to 5.3 hours, while weekday use fluctuated slightly between 3.2 and 3.5 hours.",
+      "body2": "Between 2018 and 2020, both figures surged, reaching peaks of 6.8 hours at weekends and 5.1 hours on weekdays, the latter being 70% higher than in 2012. By 2022, however, they had declined to 6 and 4.2 hours respectively."
+    }
+  }
+]

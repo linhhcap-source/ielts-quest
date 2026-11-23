@@ -33,16 +33,25 @@ export function newWordsToday(words, s) {
 
 // The quest's third task rotates through test-format drills, one per day.
 export const DRILLS = {
-  reading: { icon: '📖', title: 'Reading mini-passage', sub: 'T/F/NG, headings, completion · ~6 min', to: '/reading?quest=1' },
-  gap: { icon: '📝', title: 'Academic gap-fill', sub: '10 test-style sentences', to: '/play/gap' },
+  reading: { icon: '📖', title: 'Reading mini-passage', sub: 'T/F/NG, headings, completion · ~6 min', to: '/reading' },
+  task1: { icon: '📈', title: 'Writing Task 1 drill', sub: 'Trend words, overview, comparisons · ~5 min', to: '/writing1' },
   dictation: { icon: '🎧', title: 'Listening dictation', sub: 'Hear it, type it, spelling counts', to: '/play/dictation?mode=word' },
-  notes: { icon: '🗒', title: 'Listening note completion', sub: 'Fill in a form while you listen', to: '/listening?quest=1' },
+  task2: { icon: '✍️', title: 'Writing Task 2 planner', sub: 'Question type, paraphrase, ideas · ~5 min', to: '/writing2' },
+  gap: { icon: '📝', title: 'Academic gap-fill', sub: '10 test-style sentences', to: '/play/gap' },
+  speaking: { icon: '🎤', title: 'Speaking Part 2', sub: '1 min prep, 2 min talk, 3 target words', to: '/speaking' },
+  notes: { icon: '🗒', title: 'Listening note completion', sub: 'Fill in a form while you listen', to: '/listening' },
 };
-export function todaysDrill(day = today()) {
-  const [y, m, d] = day.split('-').map(Number);
-  const n = Math.round(Date.UTC(y, m - 1, d) / 86400000);
-  return ['reading', 'gap', 'dictation', 'notes'][n % 4];
-}
+// The quest's mini-game also rotates daily
+export const MINIS = {
+  match: { icon: '⚡', title: 'Synonym sprint', sub: 'Match 12 pairs against the clock', to: '/play/match?mode=syn' },
+  colloc: { icon: '🔗', title: 'Collocation builder', sub: '"___ the effects" → mitigate', to: '/play/quiz?type=colloc' },
+  family: { icon: '🌳', title: 'Word family switch', sub: 'hinder → hindrance · typed', to: '/play/quiz?type=family' },
+  speed: { icon: '⏱', title: '60-second speed round', sub: 'As many as you can', to: '/play/quiz?type=speed' },
+  upgrade: { icon: '⬆️', title: 'Upgrade challenge', sub: 'Rewrite basic sentences at band 7.5', to: '/play/upgrade' },
+};
+const dayNumber = (day) => { const [y, m, d] = day.split('-').map(Number); return Math.round(Date.UTC(y, m - 1, d) / 86400000); };
+export const todaysDrill = (day = today()) => ['reading', 'task1', 'dictation', 'task2', 'gap', 'speaking', 'notes'][dayNumber(day) % 7];
+export const todaysMini = (day = today()) => ['match', 'colloc', 'family', 'speed', 'upgrade'][dayNumber(day) % 5];
 
 /** Today's flashcard queue: due words (capped) then new words. */
 export function reviewQueue(words, s) {

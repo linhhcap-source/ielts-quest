@@ -1,0 +1,115 @@
+[
+  {
+    "id": "free-university",
+    "prompt": "Some people believe that university education should be free for all students. To what extent do you agree or disagree?",
+    "type": "agree",
+    "why": "'To what extent do you agree or disagree?' asks for your opinion. Choose a clear position and keep it the same in every paragraph.",
+    "paraphrases": [
+      { "text": "It is sometimes argued that tertiary education should be funded entirely by the state, so that students pay nothing.", "ok": true, "why": "New words, same meaning." },
+      { "text": "Some people believe that university education should be free for all students.", "ok": false, "why": "This copies the question. The examiner won't count copied words." },
+      { "text": "Some people think university students should receive a free laptop.", "ok": false, "why": "This changes the meaning." }
+    ],
+    "keywords": [
+      { "from": "some people believe", "to": "it is sometimes argued / many maintain" },
+      { "from": "university education", "to": "tertiary education / higher education" },
+      { "from": "free", "to": "funded by the state / at no cost to students" }
+    ],
+    "ideas": [
+      { "point": "Free tuition widens access", "why": "Cost deters many low-income families from applying.", "example": "A talented student from a rural area may never apply because of fees.", "sowhat": "Society loses skilled graduates it needs." },
+      { "point": "But fully free university is costly for taxpayers", "why": "Funding diverts money from healthcare and schools.", "example": "Income-contingent loans (like Australia's HECS-HELP) let students repay only once they earn enough.", "sowhat": "Targeted support is more sustainable than free tuition for everyone." }
+    ],
+    "words": ["exclude", "viable", "fund", "incentive"],
+    "modelIntro": "It is sometimes argued that tertiary education should be funded entirely by the state. While I accept that cost should never exclude talented students, I believe that completely free university is not a viable policy, and that targeted support is a better approach."
+  },
+  {
+    "id": "roads-or-transport",
+    "prompt": "Some people think that the best way to reduce traffic congestion is to build more roads, while others believe that improving public transport is more effective. Discuss both views and give your own opinion.",
+    "type": "discuss",
+    "why": "'Discuss both views and give your own opinion' — one body paragraph for each view, and your opinion in the introduction and conclusion.",
+    "paraphrases": [
+      { "text": "There is disagreement about whether expanding the road network or investing in public transport is the more effective way to ease congestion.", "ok": true, "why": "Both views are paraphrased accurately." },
+      { "text": "Some people think that the best way to reduce traffic congestion is to build more roads.", "ok": false, "why": "Copied, and only one view is mentioned." },
+      { "text": "Many people think that public transport is too expensive for most commuters.", "ok": false, "why": "This is a different topic." }
+    ],
+    "keywords": [
+      { "from": "reduce", "to": "ease / alleviate / tackle" },
+      { "from": "traffic congestion", "to": "congestion / gridlock / heavy traffic" },
+      { "from": "build more roads", "to": "expand the road network" },
+      { "from": "improving public transport", "to": "investing in public transport" }
+    ],
+    "ideas": [
+      { "point": "New roads add capacity", "why": "More lanes let more cars move at once.", "example": "A new motorway can cut travel times when it first opens.", "sowhat": "But extra roads attract extra drivers, so the benefit soon disappears." },
+      { "point": "Public transport moves more people", "why": "One train can carry the passengers of hundreds of cars.", "example": "Frequent services encourage commuters to leave their cars at home.", "sowhat": "It offers a long-term, more sustainable solution with lower emissions." }
+    ],
+    "words": ["alleviate", "sustainable", "invest", "deal-with"],
+    "modelIntro": "There is disagreement about whether expanding the road network or investing in public transport is the more effective way to alleviate congestion. While new roads may bring short-term relief, I believe that better public transport offers a more sustainable solution."
+  },
+  {
+    "id": "work-from-home",
+    "prompt": "More and more people are choosing to work from home. Do the advantages of this trend outweigh the disadvantages?",
+    "type": "advdis",
+    "why": "'Do the advantages outweigh the disadvantages?' — discuss both sides, then say clearly which is stronger. This is an opinion question too.",
+    "paraphrases": [
+      { "text": "A growing number of employees now work remotely, and it is debatable whether the benefits of this outweigh the drawbacks.", "ok": true, "why": "New words, same meaning." },
+      { "text": "More and more people are choosing to work from home.", "ok": false, "why": "Copied from the question." },
+      { "text": "More people are choosing to work longer hours at the office.", "ok": false, "why": "This is the opposite situation." }
+    ],
+    "keywords": [
+      { "from": "more and more people", "to": "a growing number of employees / an increasing proportion of workers" },
+      { "from": "work from home", "to": "work remotely" },
+      { "from": "advantages / disadvantages", "to": "benefits / drawbacks" }
+    ],
+    "ideas": [
+      { "point": "No daily commute", "why": "Workers save time and money.", "example": "Someone who travelled an hour each way gains ten hours a week.", "sowhat": "Better work–life balance, which can enhance productivity." },
+      { "point": "Isolation from colleagues", "why": "There is less informal contact.", "example": "Junior staff miss the chance to learn by watching experienced colleagues.", "sowhat": "This can hinder their career development." }
+    ],
+    "words": ["hinder", "enhance", "substantial", "detrimental"],
+    "modelIntro": "A growing number of employees now work remotely. Although this trend can hinder social connection at work, I believe its benefits, particularly the time saved and the flexibility it offers, clearly outweigh its drawbacks."
+  },
+  {
+    "id": "screens-outdoors",
+    "prompt": "In many cities, young people are spending less time outdoors and more time on screens. What problems does this cause, and what solutions can you suggest?",
+    "type": "problem",
+    "why": "'What problems… what solutions…' — one body paragraph for problems and one for solutions. Link each solution to a problem.",
+    "paraphrases": [
+      { "text": "In many urban areas, the younger generation now devotes more time to digital devices and less to outdoor activities.", "ok": true, "why": "New words, same meaning." },
+      { "text": "In many cities, young people are spending less time outdoors and more time on screens.", "ok": false, "why": "Copied from the question." },
+      { "text": "In many cities, there are not enough parks for young people.", "ok": false, "why": "This changes the topic to parks." }
+    ],
+    "keywords": [
+      { "from": "cities", "to": "urban areas" },
+      { "from": "young people", "to": "the younger generation / adolescents" },
+      { "from": "on screens", "to": "on digital devices" },
+      { "from": "problems / solutions", "to": "issues / measures" }
+    ],
+    "ideas": [
+      { "point": "Health problems", "why": "A sedentary lifestyle is harmful to the body and mind.", "example": "Obesity and poor sleep are becoming more prevalent among teenagers.", "sowhat": "These lead to long-term health costs for society." },
+      { "point": "Schools and parents can act", "why": "Habits form early.", "example": "Daily outdoor activity at school and screen-free family time.", "sowhat": "Children carry healthier habits into adulthood." }
+    ],
+    "words": ["detrimental", "prevalent", "curb", "alleviate"],
+    "modelIntro": "In many urban areas, the younger generation now devotes more time to digital devices and less to outdoor activities. This essay will argue that this trend is detrimental to their physical and mental health, and that schools and parents can take practical steps to curb it."
+  },
+  {
+    "id": "news-social-media",
+    "prompt": "Many people now get their news from social media rather than newspapers or television. Why is this happening? Is this a positive or negative development?",
+    "type": "twopart",
+    "why": "Two questions = two parts. Answer both directly: one body paragraph for 'Why?' and one for 'positive or negative?', including your opinion.",
+    "paraphrases": [
+      { "text": "A growing proportion of people now rely on social media, rather than traditional outlets such as newspapers and television, for their news.", "ok": true, "why": "New words, same meaning." },
+      { "text": "Many people now get their news from social media rather than newspapers or television.", "ok": false, "why": "Copied from the question." },
+      { "text": "Many journalists now work for social media companies instead of newspapers.", "ok": false, "why": "This is about journalists, not readers." }
+    ],
+    "keywords": [
+      { "from": "many people", "to": "a growing proportion of people" },
+      { "from": "get their news from", "to": "rely on … for news" },
+      { "from": "newspapers or television", "to": "traditional media outlets" },
+      { "from": "positive or negative development", "to": "beneficial or harmful trend" }
+    ],
+    "ideas": [
+      { "point": "Why: convenience and speed", "why": "News is free and appears instantly on smartphones.", "example": "Breaking stories reach people's feeds within minutes.", "sowhat": "Traditional outlets lose their audiences." },
+      { "point": "Mostly negative", "why": "False stories spread faster than accurate ones.", "example": "Misleading health claims can be shared millions of times.", "sowhat": "This undermines public trust, so people need media literacy skills." }
+    ],
+    "words": ["disseminate", "undermine", "scrutinise", "prevalent"],
+    "modelIntro": "A growing proportion of people now rely on social media, rather than traditional outlets such as newspapers and television, for their news. This is largely due to convenience and speed, but I believe it is a largely negative development because it allows misinformation to spread unchecked."
+  }
+]

@@ -1,6 +1,8 @@
 import { useMemo } from 'react';
 import { useStore, getWords, levelInfo, liveStreak, questDone } from '../lib/store';
-import { reviewQueue, dueWords, newWordsToday, stats, DRILLS, todaysDrill } from '../lib/quest';
+import { reviewQueue, dueWords, newWordsToday, stats, DRILLS, todaysDrill, MINIS, todaysMini } from '../lib/quest';
+import { weekStart } from '../lib/srs';
+import { weekWords, BOSS_XP } from './Quiz';
 import { today } from '../lib/srs';
 import { go } from '../lib/router';
 import { WordDetail } from '../components/ui';
@@ -22,6 +24,9 @@ export default function Home() {
   const queueLen = reviewQueue(words, s).length;
   const playedToday = s.streak.last === today();
   const drill = todaysDrill();
+  const mini = todaysMini();
+  const bossWon = s.boss?.[weekStart()]?.won;
+  const weekCount = weekWords(s).length;
 
   const tasks = [
     {
@@ -29,7 +34,7 @@ export default function Home() {
       sub: queueLen ? `${Math.min(due, s.settings.reviewCap)} due + ${fresh} new · flashcards` : 'Nothing due — all caught up',
       to: '/play/flash?mode=quest', done: done.review || queueLen === 0,
     },
-    { id: 'match', icon: '⚡', title: 'Synonym sprint', sub: 'Match 12 pairs against the clock', to: '/play/match?mode=syn', done: done.match },
+    { id: 'match', ...MINIS[mini], title: `Mini game: ${MINIS[mini].title}`, done: done.match },
     { id: 'drill', ...DRILLS[drill], title: `Format drill: ${DRILLS[drill].title}`, done: done.drill },
   ];
   const doneCount = tasks.filter((t) => t.done).length;
@@ -86,6 +91,17 @@ export default function Home() {
         </ol>
         {next && <button className="btn primary block" onClick={() => go(next.to)}>Start: {next.title}</button>}
       </section>
+
+      {weekCount >= 8 && (
+        <button className={`card boss-card ${bossWon ? 'won' : ''}`} onClick={() => go('/play/quiz?type=boss')}>
+          <span className="boss-face" aria-hidden>{bossWon ? '🏆' : '👹'}</span>
+          <span className="grow">
+            <b>{bossWon ? 'Weekly boss defeated' : 'Weekly boss battle'}</b>
+            <span className="muted small block">{bossWon ? 'Rematch any time for practice' : `15 questions on this week's ${weekCount} words · 3 lives · +${BOSS_XP} XP`}</span>
+          </span>
+          <span className="task-go">{bossWon ? 'Rematch' : 'Fight →'}</span>
+        </button>
+      )}
 
       <section className="stat-grid">
         <button className="stat" onClick={() => go('/words?filter=due')}><b>{st.due}</b><span>due today</span></button>

@@ -11,6 +11,13 @@ export function addDays(key, n) {
   return dateKey(new Date(y, m - 1, d + n));
 }
 
+/** Monday of the current week, as YYYY-MM-DD (weeks run Monday–Sunday). */
+export function weekStart(day = today()) {
+  const [y, m, d] = day.split('-').map(Number);
+  const dow = (new Date(y, m - 1, d).getDay() + 6) % 7;
+  return addDays(day, -dow);
+}
+
 export const isDue = (p, day = today()) => !!p && p.box > 0 && p.next <= day;
 
 /**
