@@ -433,3 +433,59 @@ textarea.essay { min-height: 280px; line-height: 1.6; }
 .missed-list li { display: flex; align-items: baseline; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--border); }
 .tooltip.right { left: auto; right: 66px; }
 .bl-label { white-space: normal; line-height: 1.25; }
+
+/* ---------- writing guides ---------- */
+.guide-card { width: 100%; display: flex; align-items: center; gap: 12px; text-align: left; border-color: var(--accent); background: var(--accent-soft); }
+.guide-card.done { background: var(--surface); }
+.guide-icon { font-size: 1.8rem; }
+.linklike { border: 0; background: none; padding: 0; color: var(--accent); font: inherit; font-weight: 650; text-decoration: underline; }
+.g-title { margin-bottom: 0; }
+.g-vi-title { margin-top: 0; }
+.g-body { display: flex; flex-direction: column; gap: 12px; }
+.g-body p { margin: 0; line-height: 1.6; }
+.g-tip { padding: 10px 12px; border-radius: 10px; background: color-mix(in srgb, var(--gold) 12%, transparent); }
+.g-steps { list-style: none; counter-reset: s; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.g-steps li { counter-increment: s; display: flex; flex-direction: column; padding: 10px 12px 10px 44px; position: relative; border: 1px solid var(--border); border-radius: 12px; }
+.g-steps li::before { content: counter(s); position: absolute; left: 12px; top: 10px; width: 22px; height: 22px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; font-size: .75rem; font-weight: 800; }
+.g-steps li span { font-size: .92rem; color: var(--muted); }
+.g-template { padding: 12px; border-radius: 12px; border: 2px dashed var(--accent); background: var(--surface-2); font-size: .95rem; line-height: 1.7; }
+.tpl-line + .tpl-line { margin-top: 4px; }
+.slot { display: inline; padding: 1px 6px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); font-weight: 650; }
+.g-example { padding: 12px; border-left: 3px solid var(--good); background: var(--surface-2); border-radius: 0 12px 12px 0; }
+.g-table td, .g-table th { font-size: .86rem; }
+.g-gb { display: flex; flex-direction: column; gap: 6px; }
+.gb { padding: 8px 12px; border-radius: 10px; }
+.gb.bad { background: var(--bad-soft); color: var(--bad); text-decoration: line-through; text-decoration-thickness: 1px; }
+.gb.good { background: var(--good-soft); color: var(--good); font-weight: 600; }
+.g-quiz { padding: 12px; border-radius: 12px; border: 1px solid var(--border); }
+.g-quiz-q { font-weight: 650; margin-bottom: 8px !important; }
+.g-why { margin-top: 8px !important; }
+.g-check { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.g-check .check { display: flex; gap: 10px; align-items: flex-start; }
+.g-check input { margin-top: 4px; width: 18px; height: 18px; flex: none; }
+/* annotated model: each tag has its own underline style AND label, so meaning is never colour-only */
+.annot { display: flex; flex-direction: column; gap: 8px; }
+.annot-legend { display: flex; flex-wrap: wrap; gap: 6px; }
+.tagchip { border: 1px solid var(--border); background: var(--surface); border-radius: 99px; padding: 4px 10px; font-size: .78rem; font-weight: 700; }
+.tagchip.on { outline: 2px solid var(--text); }
+.annot-explain { min-height: 2.6em; padding: 8px 12px; border-radius: 10px; background: var(--surface-2); font-size: .88rem; }
+.annot-part p { line-height: 1.75; }
+.aseg { cursor: pointer; border-radius: 4px; padding: 1px 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.faded { opacity: .35; }
+.t-para, .tagchip.t-para { background: color-mix(in srgb, var(--series-1) 18%, transparent); border-bottom: 2px solid var(--series-1); }
+.t-ov, .tagchip.t-ov, .t-thesis, .tagchip.t-thesis { background: color-mix(in srgb, var(--series-2) 20%, transparent); border-bottom: 2px dashed var(--series-2); }
+.t-key, .tagchip.t-key, .t-point, .tagchip.t-point { background: color-mix(in srgb, var(--series-2) 12%, transparent); border-bottom: 2px solid var(--series-2); }
+.t-trend, .tagchip.t-trend, .t-explain, .tagchip.t-explain { background: color-mix(in srgb, var(--series-3) 18%, transparent); border-bottom: 2px solid var(--series-3); }
+.t-data, .tagchip.t-data, .t-example, .tagchip.t-example { background: color-mix(in srgb, var(--gold) 20%, transparent); border-bottom: 2px dotted var(--gold); }
+.t-cmp, .tagchip.t-cmp, .t-link, .tagchip.t-link { background: color-mix(in srgb, var(--accent) 16%, transparent); border-bottom: 2px solid var(--accent); }
+.t-conn, .tagchip.t-conn { background: var(--surface-2); border-bottom: 2px dashed var(--muted); }
+/* guided Task 1 writing */
+.part-box { display: flex; flex-direction: column; gap: 6px; padding: 12px; border: 1px solid var(--border); border-radius: 12px; }
+.part-box p { margin: 0; }
+.part-box textarea { width: 100%; padding: .6rem .75rem; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); font-size: 16px; }
+.frames { display: flex; flex-direction: column; gap: 6px; }
+.frame { text-align: left; padding: 8px 10px; border-radius: 10px; border: 1px dashed var(--accent); background: var(--accent-soft); color: var(--text); font-size: .88rem; }
+.live-checks { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 2px; font-size: .84rem; }
+.live-checks .ok { color: var(--good); }
+.live-checks .no { color: var(--flame); font-weight: 600; }
+.live-checks .tip { color: var(--muted); }

@@ -15,6 +15,14 @@ const TYPES = [
   ['twopart', 'Two-part (direct) question'],
 ];
 const STEPS = ['Type', 'Paraphrase', 'Ideas', 'Write'];
+const BODY = (opener, link) => `${opener} [main idea]. This is because [explain why]. For example, [specific example]. ${link} [link back to the question].`;
+const SKELETON = {
+  agree: ['[Paraphrase the question]. I [completely / partly] [agree / disagree] that [position], because [reason 1] and [reason 2].', BODY('Firstly,', 'Therefore,'), BODY('Furthermore,', 'As a result,'), 'In conclusion, I [agree / disagree] that [position in new words] because [idea 1] and [idea 2].'],
+  discuss: ['[Paraphrase both views]. While [view A] has some merit, I believe that [your view].', 'On the one hand, some people argue that [view A]. This is because [explain]. For example, [example]. [Link: why this view is understandable].', 'On the other hand, others believe that [view B]. This is because [explain]. For instance, [example]. In my view, this argument is more convincing because [reason].', 'In conclusion, although [view A], I believe that [your view] because [main reason].'],
+  advdis: ['[Paraphrase the question]. This essay will argue that the [advantages / disadvantages] of this trend clearly outweigh the [disadvantages / advantages].', BODY('The main advantage of [X] is that', 'This means that'), BODY('However, [X] also has a significant drawback:', 'Consequently,'), 'In conclusion, although [X] has some [drawbacks / benefits], its [benefits / drawbacks] are more significant because [reason].'],
+  problem: ['[Paraphrase the question]. This essay will outline the main problems this causes and suggest some practical solutions.', 'The most serious problem is that [problem 1]. This is because [explain]. For example, [example]. A further issue is [problem 2], which [effect].', 'To tackle these problems, [who] should [solution 1]. This would [how it helps problem 1]. For instance, [example]. In addition, [solution 2] would help to [solve problem 2].', 'In conclusion, [the trend] causes [problem 1] and [problem 2], but these can be addressed by [solution 1] and [solution 2].'],
+  twopart: ['[Paraphrase the question]. This is mainly due to [reason], and I believe it is a largely [positive / negative] development because [reason].', 'There are several reasons why [the trend]. The main one is that [reason 1]. For example, [example]. Another factor is [reason 2].', 'In my view, this is a largely [positive / negative] development. This is because [explain]. For instance, [example]. As a result, [link back to the question].', 'In conclusion, [trend] is mainly caused by [reason], and I believe it is [positive / negative] because [reason].'],
+};
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 /** Highlight the question words that need paraphrasing. */
@@ -136,6 +144,13 @@ export default function Task2({ id }) {
               )}
             </div>
             <p className="muted small">Planning drill done ✓. Write a full essay (40 min, 250+ words) or just one body paragraph (15 min). Press Enter twice between paragraphs.</p>
+            <div className="row gap wrap">
+              <button className="btn ghost sm" onClick={() => {
+                const sk = SKELETON[p.type].join('\n\n');
+                if (!essay.trim() || confirm('Replace what you have written with the essay template?')) { setEssay(sk); keep({ essay: sk }); }
+              }}>🧩 Insert essay template</button>
+              <button className="btn ghost sm" onClick={() => go('/guide?t=2&l=structure')}>📘 How to structure it</button>
+            </div>
             <textarea className="essay" rows="14" value={essay} onChange={(e) => { setEssay(e.target.value); keep({ essay: e.target.value }); }} spellCheck="true" lang="en-AU" placeholder={p.modelIntro.split('.')[0] + '…'} aria-label="Your essay" />
             <div className="row between small">
               <span className={`wc ${wc >= 250 ? 'ok' : ''}`}>{wc} / 250 words</span>

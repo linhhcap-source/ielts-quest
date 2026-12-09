@@ -23,6 +23,7 @@ import Task1 from './screens/Task1';
 import Task2 from './screens/Task2';
 import SpeakingList from './screens/SpeakingList';
 import Speaking from './screens/Speaking';
+import Guide from './screens/Guide';
 
 const ic = (d) => <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">{d}</svg>;
 const TABS = [
@@ -46,6 +47,7 @@ export default function App() {
     case '/writing1': screen = <WritingList key="1" task={1} />; break;
     case '/writing2': screen = <WritingList key="2" task={2} />; break;
     case '/speaking': screen = <SpeakingList />; break;
+    case '/guide': screen = <Guide key={`${query.t}-${query.l}`} task={query.t || '1'} lesson={query.l} />; break;
     case '/play/quiz': screen = <Quiz key={JSON.stringify(query)} type={query.type} />; break;
     case '/play/upgrade': screen = <Upgrade key={JSON.stringify(query)} />; break;
     case '/play/task1': screen = <Task1 key={query.id} id={query.id} />; break;
@@ -71,7 +73,7 @@ export default function App() {
       {!inGame && (
         <nav className="tabbar" aria-label="Main">
           {TABS.map((t) => {
-            const active = t.path === '/' ? path === '/' : t.path === '/words' ? path.startsWith('/words') || path === '/notebook' : t.path === '/practise' ? ['/practise', '/reading', '/listening', '/paraphrase', '/writing1', '/writing2', '/speaking'].includes(path) : path.startsWith(t.path);
+            const active = t.path === '/' ? path === '/' : t.path === '/words' ? path.startsWith('/words') || path === '/notebook' : t.path === '/practise' ? ['/practise', '/reading', '/listening', '/paraphrase', '/writing1', '/writing2', '/speaking', '/guide'].includes(path) : path.startsWith(t.path);
             return (
               <button key={t.path} className={`tab ${active ? 'active' : ''}`} onClick={() => go(t.path)} aria-current={active ? 'page' : undefined}>
                 <span className="tab-icon" aria-hidden>{t.icon}</span>

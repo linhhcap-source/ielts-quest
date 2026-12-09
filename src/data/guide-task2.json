@@ -1,0 +1,129 @@
+{
+  "title": "Writing Task 2 guide",
+  "intro": "One essay structure that works for every question type. 6 short lessons.",
+  "lessons": [
+    {
+      "id": "big-picture",
+      "title": "1. What Task 2 asks you to do",
+      "vi_title": "Task 2 yêu cầu gì?",
+      "blocks": [
+        { "type": "p", "text": "You write an essay giving your view on a question. **40 minutes, at least 250 words**, worth **two thirds** of your Writing score, so do Task 2 first or give it the most time." },
+        { "type": "p", "text": "To score well you must: **answer every part** of the question, give a **clear position** where the question asks for one, and **develop** each idea with explanation and examples." },
+        { "type": "tip", "text": "Aim for **260–300 words** in 4 paragraphs. Spend 5 minutes planning, 30 writing, 5 checking." },
+        { "type": "vi", "text": "Task 2: bài luận 40 phút, tối thiểu 250 từ, chiếm 2/3 điểm Writing. Phải trả lời đủ mọi ý của đề, nêu rõ quan điểm (nếu đề hỏi), và phát triển ý bằng giải thích + ví dụ." }
+      ]
+    },
+    {
+      "id": "structure",
+      "title": "2. The 4-paragraph essay",
+      "vi_title": "Cấu trúc bài luận 4 đoạn",
+      "blocks": [
+        { "type": "steps", "items": [
+          { "title": "Introduction · 2 sentences · ~50 words", "text": "Paraphrase the question + your thesis (your answer / position)." },
+          { "title": "Body 1 · ~100 words", "text": "One main idea, developed with Point → Explain → Example → Link." },
+          { "title": "Body 2 · ~100 words", "text": "A second main idea, developed the same way." },
+          { "title": "Conclusion · 1–2 sentences · ~40 words", "text": "\"In conclusion, …\" Restate your position and summarise your two ideas. No new ideas." }
+        ]},
+        { "type": "table", "head": ["Question type", "Body 1", "Body 2", "Your opinion"], "rows": [
+          ["To what extent do you agree or disagree?", "Reason 1 for your view", "Reason 2 (or the other side + why you still disagree)", "Intro + conclusion, the same all the way through"],
+          ["Discuss both views and give your opinion", "View A", "View B (usually the one you agree with)", "Intro + conclusion"],
+          ["Advantages and disadvantages", "Advantages", "Disadvantages", "Only if asked (\"Do the advantages outweigh…?\")"],
+          ["Problems / causes and solutions", "Problems (or causes)", "Solutions, linked to each problem", "Not needed"],
+          ["Two-part question", "Answer question 1", "Answer question 2", "Where a question asks for one"]
+        ]},
+        { "type": "vi", "text": "Mở bài (viết lại đề + quan điểm) → Thân bài 1 → Thân bài 2 → Kết bài (nhắc lại quan điểm, không thêm ý mới). Nội dung hai đoạn thân bài phụ thuộc dạng đề — xem bảng." }
+      ]
+    },
+    {
+      "id": "intro-conclusion",
+      "title": "3. Introduction and conclusion formulas",
+      "vi_title": "Công thức mở bài và kết bài",
+      "blocks": [
+        { "type": "template", "label": "Introduction", "text": "[Paraphrase of the question topic]. [Thesis: I believe that … / This essay will argue that … / While …, I believe that …]." },
+        { "type": "example", "label": "Example", "text": "It is sometimes argued that tertiary education should be funded entirely by the state. While I accept that cost should never exclude talented students, I believe that completely free university is not a viable policy." },
+        { "type": "template", "label": "Conclusion", "text": "In conclusion, [restate your position in new words] because [idea 1] and [idea 2]." },
+        { "type": "tip", "text": "Your **thesis** is the most important sentence in the essay. The examiner should know your answer after reading the introduction." },
+        { "type": "quiz", "q": "Which is the clearest thesis for 'To what extent do you agree or disagree?'", "options": ["There are many opinions about this topic.", "This essay will discuss both sides.", "I completely agree that public transport should be free, because it would reduce congestion and pollution."], "a": "I completely agree that public transport should be free, because it would reduce congestion and pollution.", "why": "It answers the question directly and previews both body paragraphs." },
+        { "type": "vi", "text": "Mở bài = câu viết lại đề + câu nêu quan điểm (thesis). Kết bài bắt đầu bằng 'In conclusion,' và nhắc lại quan điểm bằng từ ngữ khác. Không đưa ý mới vào kết bài." }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "4. Body paragraphs: PEEL",
+      "vi_title": "Thân bài: công thức PEEL",
+      "blocks": [
+        { "type": "steps", "items": [
+          { "title": "P — Point (topic sentence)", "text": "One sentence: the main idea of the paragraph." },
+          { "title": "E — Explain (Why?)", "text": "1–2 sentences explaining why this is true." },
+          { "title": "E — Example (For example?)", "text": "A specific, realistic example — a situation, a country, a group of people." },
+          { "title": "L — Link (So what?)", "text": "Show how this answers the question / supports your position." }
+        ]},
+        { "type": "p", "text": "This is the same as the **Why? / For example? / So what?** planner in the Task 2 drills." },
+        { "type": "example", "label": "One PEEL paragraph", "text": "**Admittedly, free tuition would widen access to higher education.** (P) In many countries, high fees deter students from low-income families from applying, even when they have the ability to succeed. (E) For example, a gifted student from a rural area may choose to start work immediately rather than take on years of debt. (E) When this happens, society loses skilled graduates such as engineers and doctors, so removing financial barriers clearly has some merit. (L)" },
+        { "type": "table", "head": ["Job", "Linking words"], "rows": [
+          ["Adding", "Furthermore · In addition · Moreover"],
+          ["Contrasting", "However · On the other hand · Although · While · Whereas"],
+          ["Explaining", "This is because · This means that · As a result · Consequently"],
+          ["Example", "For example · For instance · such as · A clear example is"],
+          ["Conceding", "Admittedly · It is true that … ; however, …"],
+          ["Concluding", "In conclusion · To conclude"]
+        ]},
+        { "type": "tip", "text": "Don't start every sentence with a linking word. 1–2 per paragraph plus 'This', 'which' and 'such' is enough." },
+        { "type": "vi", "text": "Mỗi đoạn thân bài: P (câu chủ đề) → E (giải thích tại sao) → E (ví dụ cụ thể) → L (liên hệ lại câu hỏi). Một đoạn chỉ một ý chính." }
+      ]
+    },
+    {
+      "id": "model",
+      "title": "5. A band 7+ model essay, explained",
+      "vi_title": "Bài mẫu band 7+ có chú thích",
+      "blocks": [
+        { "type": "p", "text": "**Question:** Some people believe that university education should be free for all students. To what extent do you agree or disagree?" },
+        { "type": "annotated",
+          "tags": {
+            "para": { "label": "Paraphrase", "explain": "The question topic in new words." },
+            "thesis": { "label": "Thesis", "explain": "Your answer to the question — clear and specific." },
+            "point": { "label": "Point", "explain": "Topic sentence: the paragraph's main idea." },
+            "explain": { "label": "Explain", "explain": "Why the point is true." },
+            "example": { "label": "Example", "explain": "A specific, realistic example." },
+            "link": { "label": "Link", "explain": "Connects the paragraph back to the question and your position." },
+            "conn": { "label": "Linking word", "explain": "Shows the relationship between ideas." }
+          },
+          "parts": [
+            { "label": "Introduction", "segs": [["It is sometimes argued that tertiary education should be funded entirely by the state, so that students pay no fees at all.", "para"], [" ", ""], ["While I accept that cost should never exclude talented young people, I believe that making university completely free for everyone is not a viable policy, and that targeted support is a better approach.", "thesis"]] },
+            { "label": "Body 1", "segs": [["Admittedly", "conn"], [", ", ""], ["free tuition would widen access to higher education.", "point"], [" ", ""], ["In many countries, high fees deter students from low-income families from applying, even when they have the ability to succeed.", "explain"], [" ", ""], ["For example, a gifted student from a rural area may choose to start work immediately rather than take on years of debt.", "example"], [" ", ""], ["When this happens, society loses skilled graduates such as engineers and doctors, so removing financial barriers clearly has some merit.", "link"]] },
+            { "label": "Body 2", "segs": [["However", "conn"], [", ", ""], ["funding every student entirely from taxes would place a substantial burden on public finances.", "point"], [" ", ""], ["Money spent on fees for wealthy students, who could easily afford to pay, is money that cannot be invested in schools or hospitals.", "explain"], [" ", ""], ["A more sustainable solution is income-contingent loans, such as Australia's HECS-HELP scheme, under which graduates only repay their debt once they earn above a certain salary.", "example"], [" ", ""], ["This system protects poorer students while ensuring that those who benefit most from a degree contribute to its cost.", "link"]] },
+            { "label": "Conclusion", "segs": [["In conclusion", "conn"], [", ", ""], ["although free university education would remove an important obstacle for disadvantaged students, I disagree that it should be free for all. Targeted support, such as scholarships and fair loan schemes, would achieve the same goal at a far lower cost to society.", "thesis"]] }
+          ]
+        },
+        { "type": "tip", "text": "Notice: the position (partly disagree) is the **same** in the introduction, Body 2 and the conclusion. Body 1 admits the other side, then Body 2 explains why the writer still disagrees." },
+        { "type": "vi", "text": "Bài mẫu: quan điểm nhất quán từ mở bài đến kết bài. Thân bài 1 thừa nhận mặt tích cực (Admittedly…), thân bài 2 phản biện (However…). Mỗi đoạn đều có câu chủ đề, giải thích, ví dụ và liên hệ." }
+      ]
+    },
+    {
+      "id": "checklist",
+      "title": "6. Your 40-minute plan and checklist",
+      "vi_title": "Kế hoạch 40 phút và danh sách kiểm tra",
+      "blocks": [
+        { "type": "steps", "items": [
+          { "title": "Minutes 0–5: Plan", "text": "Identify the question type. Underline the key words. Decide your position and two main ideas (Why? / Example? / So what?)." },
+          { "title": "Minutes 5–10: Introduction", "text": "Paraphrase + thesis." },
+          { "title": "Minutes 10–30: Body 1 and Body 2", "text": "PEEL for each." },
+          { "title": "Minutes 30–35: Conclusion", "text": "Restate your position." },
+          { "title": "Minutes 35–40: Proofread", "text": "Spelling, subject–verb agreement, articles, plurals." }
+        ]},
+        { "type": "checklist", "items": [
+          "I answered every part of the question",
+          "My position is clear in the introduction and conclusion (if the question asks for one)",
+          "Each body paragraph has ONE main idea with an explanation and an example",
+          "I paraphrased the question instead of copying it",
+          "I used linking words — but not at the start of every sentence",
+          "Spelling (Australian/British), subject–verb agreement, articles, plural -s",
+          "No contractions or informal words (kids, stuff, a lot of)",
+          "At least 250 words"
+        ]},
+        { "type": "link", "text": "Plan and write a Task 2 essay →", "to": "/writing2" },
+        { "type": "vi", "text": "5 phút lập dàn ý → 25 phút viết mở bài và thân bài → 5 phút kết bài → 5 phút kiểm tra lỗi. Mỗi đoạn một ý, quan điểm rõ ràng, tối thiểu 250 từ." }
+      ]
+    }
+  ]
+}

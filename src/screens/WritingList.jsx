@@ -18,6 +18,20 @@ export default function WritingList({ task }) {
           ? 'Each drill: choose trend language → pick the overview → comparisons → write your report section by section → compare with a model.'
           : 'Each drill: identify the question type → paraphrase → plan ideas (Why? / Example? / So what?) → optional timed essay with proofread checklist.'}
       </p>
+      {(() => {
+        const read = Object.keys(s.results).filter((k) => k.startsWith(`guide${task}:`)).length;
+        const total = task === 1 ? 10 : 6;
+        return (
+          <button className={`card guide-card ${read >= total ? 'done' : ''}`} onClick={() => go(`/guide?t=${task}`)}>
+            <span className="guide-icon" aria-hidden>📘</span>
+            <span className="grow">
+              <b>{read ? `Task ${task} guide · ${read}/${total} lessons` : `New to Task ${task}? Start with the guide`}</b>
+              <span className="muted small block">{task === 1 ? 'Structure, overview, trend language, model answer explained' : 'Essay structure for each question type, PEEL paragraphs, model essay'}</span>
+            </span>
+            <span className="task-go">{read >= total ? 'Review' : read ? 'Continue →' : 'Learn →'}</span>
+          </button>
+        );
+      })()}
       <ul className="list">
         {items.map((x) => (
           <li key={x.id}>

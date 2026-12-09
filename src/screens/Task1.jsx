@@ -2,6 +2,7 @@ import { useState } from 'react';
 import charts from '../data/writing1.json';
 import { getState, addXp, finishSession, saveResult, saveDraft, XP } from '../lib/store';
 import { wordCount } from '../lib/proofread';
+import { checkPart, framesFor } from '../lib/task1check';
 import { back, go } from '../lib/router';
 import Chart from '../components/Chart';
 import ProofPanel from '../components/ProofPanel';
@@ -9,11 +10,40 @@ import { Empty } from '../components/ui';
 
 const STEPS = ['Trends', 'Overview', 'Compare', 'Write', 'Model'];
 const PARTS = [
-  ['intro', 'Introduction', 'Paraphrase the title: The line graph / bar chart compares / illustrates … between … and …'],
-  ['overview', 'Overview', 'Overall, … (main trends, NO numbers). In addition, …'],
-  ['body1', 'Body paragraph 1', ''],
-  ['body2', 'Body paragraph 2', ''],
+  ['intro', 'Introduction', 'Paraphrase the title: The line graph / bar chart compares / illustrates … between … and …', '1 sentence · ~25 words · paraphrase the title'],
+  ['overview', 'Overview', 'Overall, … (main trends, NO numbers). In addition, …', '"Overall, …" · 2 main features · no numbers'],
+  ['body1', 'Body paragraph 1', '', 'First group of data · numbers + trend words + comparison'],
+  ['body2', 'Body paragraph 2', '', 'Second group of data · numbers + trend words + comparison'],
 ];
+
+/** One paragraph box with its purpose, tap-to-insert frames and live checks. */
+function PartBox({ k, label, ph, goal, value, onChange, chart, hint }) {
+  const [frames, setFrames] = useState(false);
+  const checks = checkPart(k, value, chart);
+  return (
+    <div className="part-box">
+      <div className="row between">
+        <b>{label}</b>
+        <button type="button" className="btn ghost sm" onClick={() => setFrames(!frames)}>{frames ? 'Hide frames' : '🧩 Sentence frames'}</button>
+      </div>
+      <p className="muted small">{goal}{hint ? ` · ${hint}` : ''}</p>
+      {frames && (
+        <div className="frames">
+          <p className="small muted">Tap to add, then replace the [ ] parts:</p>
+          {framesFor(k, chart).map((f) => (
+            <button type="button" key={f} className="frame" onClick={() => onChange((value.trim() ? value.trim() + ' ' : '') + f)}>{f}</button>
+          ))}
+        </div>
+      )}
+      <textarea rows={k === 'intro' ? 2 : 4} value={value} onChange={(e) => onChange(e.target.value)} spellCheck="true" lang="en-AU" placeholder={ph || hint} aria-label={label} />
+      {checks.length > 0 && (
+        <ul className="live-checks">
+          {checks.map((c, i) => <li key={i} className={c.ok === true ? 'ok' : c.ok === false ? 'no' : 'tip'}>{c.ok === true ? '✓' : c.ok === false ? '•' : 'ℹ'} {c.text}</li>)}
+        </ul>
+      )}
+    </div>
+  );
+}
 
 function MC({ item, value, onPick }) {
   return (
@@ -105,12 +135,9 @@ export default function Task1({ id }) {
       {step === 3 && (
         <section className="card form">
           <h3>4 · Write your report <span className={`wc ${wc >= 150 ? 'ok' : ''}`}>{wc}/150 words</span></h3>
-          <p className="muted small">Your draft saves automatically. Spend about 20 minutes, or write just the intro and overview for a quick drill.</p>
-          {PARTS.map(([k, label, ph]) => (
-            <label key={k}>{label}
-              <textarea rows={k === 'intro' ? 2 : 4} value={draft[k]} onChange={(e) => setPart(k, e.target.value)} spellCheck="true" lang="en-AU"
-                placeholder={ph || c.hints[k]} />
-            </label>
+          <p className="muted small">Your draft saves automatically. Spend about 20 minutes, or write just the intro and overview for a quick drill. Stuck? Tap <b>Sentence frames</b>, or read the <button type="button" className="linklike" onClick={() => go('/guide?t=1&l=structure')}>Task 1 guide</button>.</p>
+          {PARTS.map(([k, label, ph, goal]) => (
+            <PartBox key={k} k={k} label={label} ph={ph} goal={goal} hint={c.hints[k]} value={draft[k]} onChange={(v) => setPart(k, v)} chart={c} />
           ))}
         </section>
       )}

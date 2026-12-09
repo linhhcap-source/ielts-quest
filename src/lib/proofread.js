@@ -71,6 +71,7 @@ export function proofread(text, { task = 2, needsPosition = true } = {}) {
   add('spelling', findAll(text, /\b(kids|stuff|gonna|wanna|lots of|a lot of|nowadays)\b/i, (m) => ({ text: m[0], fix: { kids: 'children', stuff: 'things / items', gonna: 'going to', wanna: 'want to', 'lots of': 'many / a great deal of', 'a lot of': 'many / a considerable number of', nowadays: 'currently / in recent years' }[m[0].toLowerCase()], msg: 'Informal — choose a more academic phrase' })));
 
   // --- paragraphs
+  if (/\[[^\]]{2,}\]/.test(text)) issues.push({ check: 'paragraphs', msg: 'Replace the [ ] parts of the template with your own words.' });
   const paras = text.split(/\n\s*\n|\n/).map((p) => p.trim()).filter(Boolean);
   const words = (s) => (s.match(/\b[\w'-]+\b/g) || []).length;
   const want = task === 1 ? 4 : 4;
