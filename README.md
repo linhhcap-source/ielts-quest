@@ -19,7 +19,7 @@ npm run build      # production build in dist/
 - **Today's quest:** review due words, a mini game and a format drill. The mini game and drill rotate daily. +50 XP for all three.
 - **Vocabulary games:** flashcards, synonym/antonym sprint, gap-fill (multiple choice or typed), collocation builder, word family switch (typed), upgrade challenge, 60-second speed round, Mistakes deck.
 - **Weekly boss battle:** 15 mixed questions on the words you practised this week, with 3 lives. +150 XP the first time you win each week.
-- **Writing Coach (start here for writing):** 12 step-by-step lessons (8 for Task 1, 4 for Task 2). Each one teaches a single skill: learn → watch a worked example → try with help (wrong answers explain why, and you try again) → fix a mistake → write on your own with live hints → compare with a model → save key points to *My writing notes*. Until you finish the course, the next lesson is the third task in Today's quest (`src/data/course-writing.json`).
+- **Writing Coach (start here for writing):** 14 step-by-step lessons (10 for Task 1, including two on trend vocabulary, and 4 for Task 2). Each one teaches a single skill: learn → watch a worked example → try with help (wrong answers explain why, and you try again) → fix a mistake → write on your own with live hints → compare with a model → save key points to *My writing notes*. Until you finish the course, the next lesson is the third task in Today's quest (`src/data/course-writing.json`).
 - **Writing guides (reference):** an 11-lesson Task 1 guide and a 7-lesson Task 2 guide in English with Vietnamese summaries: structure, formulas, colour-coded model answers, language banks, common mistakes, checklists and mini quizzes (`src/data/guide-task1.json`, `guide-task2.json`).
 - **Writing Task 1:** charts drawn in code → choose trend language → pick the overview → comparison patterns → write section by section, with tap-to-insert sentence frames and live feedback on each paragraph → model answer.
 - **Writing Task 2:** identify the question type → paraphrase → plan with Why? / Example? / So what? → timed essay (with an insertable essay template for each question type), a word counter and the 5-point proofread checklist (automatic hints for spelling, Australian/British spelling, subject–verb agreement, articles and plurals, paragraphing, a clear position).
@@ -37,7 +37,7 @@ npm run build      # production build in dist/
 ## Editing content
 | file | what |
 |---|---|
-| `src/data/words.json` | vocabulary: 30 core band 7.5 words, 90 from AWL sublists 1–3, 30 phrasal verbs, 20 idioms |
+| `src/data/words.json` | Writing vocabulary: Task 1 (trends, size, speed, peaks, approximation, proportion, comparison, process/maps) and Task 2 (argument, cause/effect, problem/solution, evaluation, plus topic words: 30 core band 7.5 + 90 AWL + phrasal verbs). Idioms are in 'Speaking extras', hidden unless switched on in Progress. Fields: `writing` ([1], [2] or [1, 2]), `group`, `past` (verb past tense) |
 | `src/data/passages.json` | reading passages and questions (`tfng`, `headings`, `completion`) |
 | `src/data/listening.json` | listening scripts (`[speaker, line]`) and forms to complete |
 | `src/data/paraphrase.json` | Paraphrase Bank entries |

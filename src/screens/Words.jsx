@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import { useStore, getWords, deleteCustomWord, resetWordProgress, isBuiltIn } from '../lib/store';
-import { TOPICS } from '../lib/words';
+import { TOPICS, T1_GROUPS, T2_GROUPS, isT1, isT2 } from '../lib/words';
 import { isDue } from '../lib/srs';
 import { useRoute, go } from '../lib/router';
 import { BoxPill, WordDetail } from '../components/ui';
 
-const FILTERS = { all: 'All', phrasal: 'Phrasal verbs', idiom: 'Idioms', notes: '📝 My notes', due: 'Due', learning: 'Learning', mastered: 'Mastered', mistakes: 'Mistakes', new: 'New', custom: 'Mine' };
+const FILTERS = { all: 'All', t1: '📈 Task 1', t2: '✍️ Task 2', notes: '📝 My notes', due: 'Due', learning: 'Learning', mastered: 'Mastered', mistakes: 'Mistakes', new: 'New', custom: 'Mine' };
 
 export default function Words() {
   const s = useStore();
@@ -13,7 +13,9 @@ export default function Words() {
   const { query } = useRoute();
   const [q, setQ] = useState('');
   const [topic, setTopic] = useState('All');
+  const [group, setGroup] = useState('All');
   const [filter, setFilter] = useState(query.filter || 'all');
+  const groups = filter === 't1' ? T1_GROUPS : filter === 't2' ? T2_GROUPS : null;
   const [open, setOpen] = useState(null);
 
   const test = {
@@ -24,15 +26,15 @@ export default function Words() {
     mistakes: (w, p) => p?.mistake,
     new: (w, p) => !p,
     custom: (w) => w.custom,
-    phrasal: (w) => w.set === 'phrasal' || w.type === 'phrasal verb',
-    idiom: (w) => w.set === 'idiom' || w.type === 'idiom',
+    t1: (w) => isT1(w),
+    t2: (w) => isT2(w),
     notes: (w) => !!s.notes[w.id],
   }[filter] || (() => true);
   const needle = q.trim().toLowerCase();
   const list = words.filter((w) => {
     const p = s.progress[w.id];
-    return test(w, p) && (topic === 'All' || w.topic === topic) &&
-      (!needle || [w.word, w.meaning, w.vi, w.vi_note, s.notes[w.id], ...(w.synonyms || [])].some((x) => x?.toLowerCase().includes(needle)));
+    return test(w, p) && (groups ? group === 'All' || w.group === group : topic === 'All' || w.topic === topic) &&
+      (!needle || [w.word, w.meaning, w.vi, s.notes[w.id], ...(w.synonyms || [])].some((x) => x?.toLowerCase().includes(needle)));
   });
   const ow = open && words.find((w) => w.id === open);
 
@@ -48,17 +50,23 @@ export default function Words() {
       </div>
       <input className="search" type="search" placeholder="Search English or tiếng Việt…" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search words" />
       <div className="scroller" role="tablist" aria-label="Status">
-        {Object.entries(FILTERS).map(([k, v]) => <button key={k} className={`chip-btn ${filter === k ? 'on' : ''}`} onClick={() => setFilter(k)}>{v}</button>)}
+        {Object.entries(FILTERS).map(([k, v]) => <button key={k} className={`chip-btn ${filter === k ? 'on' : ''}`} onClick={() => { setFilter(k); setGroup('All'); }}>{v}</button>)}
       </div>
-      <div className="scroller" aria-label="Topic">
-        {['All', ...TOPICS, ...[...new Set(words.map((w) => w.topic))].filter((t) => t && !TOPICS.includes(t))].map((t) => <button key={t} className={`chip-btn ${topic === t ? 'on' : ''}`} onClick={() => setTopic(t)}>{t}</button>)}
-      </div>
+      {groups ? (
+        <div className="scroller" aria-label="Group">
+          {['All', ...groups].map((g) => <button key={g} className={`chip-btn ${group === g ? 'on' : ''}`} onClick={() => setGroup(g)}>{g}</button>)}
+        </div>
+      ) : (
+        <div className="scroller" aria-label="Topic">
+          {['All', ...TOPICS, ...[...new Set(words.map((w) => w.topic))].filter((t) => t && !TOPICS.includes(t))].map((t) => <button key={t} className={`chip-btn ${topic === t ? 'on' : ''}`} onClick={() => setTopic(t)}>{t}</button>)}
+        </div>
+      )}
 
       <ul className="word-list">
         {list.map((w) => (
           <li key={w.id}>
             <button className="word-row" onClick={() => setOpen(w.id)}>
-              <span><b>{w.word}</b> <span className="muted small">{w.type}</span>{s.notes[w.id] && <span title="Has your notes"> 📝</span>}<br /><span className="muted small">{w.vi || w.meaning}</span></span>
+              <span><b>{w.word}</b> <span className="muted small">{w.type}{w.past ? ` · ${w.past}` : ''}</span>{s.notes[w.id] && <span title="Has your notes"> 📝</span>}<br /><span className="muted small">{w.vi || w.meaning}</span></span>
               <BoxPill p={s.progress[w.id]} />
             </button>
           </li>

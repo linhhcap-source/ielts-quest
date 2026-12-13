@@ -192,6 +192,7 @@ function evalChecks(checks, text, source) {
     else if (c.nocopy) pass = copied(t, source || '').length === 0;
     else if (c.minSentences) pass = sentences >= c.minSentences;
     else if (c.minWords) pass = wc >= c.minWords && (!c.maxWords || wc <= c.maxWords);
+    else if (c.distinct) pass = new Set((t.toLowerCase().match(new RegExp(c.distinct, 'gi')) || []).map((x) => x.toLowerCase())).size >= (c.min || 2);
     return { ok: pass, text: pass ? c.ok : c.no };
   });
 }

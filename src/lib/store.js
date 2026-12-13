@@ -55,11 +55,11 @@ export const useStore = () => useSyncExternalStore((l) => (listeners.add(l), () 
 // ---------- words ----------
 let wordsCache = { custom: null, list: baseWords };
 export function getWords(s = state) {
-  if (wordsCache.custom !== s.customWords) {
+  if (wordsCache.custom !== s.customWords || wordsCache.extras !== s.settings.speakingExtras) {
     const custom = new Map(s.customWords.map((w) => [w.id, { ...w, custom: true }]));
     const list = baseWords.map((w) => custom.get(w.id) || w);
     custom.forEach((w, id) => { if (!baseWords.some((b) => b.id === id)) list.push(w); });
-    wordsCache = { custom: s.customWords, list };
+    wordsCache = { custom: s.customWords, extras: s.settings.speakingExtras, list: s.settings.speakingExtras ? list : list.filter((w) => !w.extra) };
   }
   return wordsCache.list;
 }

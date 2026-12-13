@@ -1,9 +1,27 @@
 // Helpers for word data. Example sentences mark the target word with *asterisks*.
 export const TOPICS = ['Environment', 'Education', 'Technology', 'Government', 'Health', 'Society', 'Media', 'Data/trends', 'Argument'];
-export const TYPES = ['noun', 'verb', 'adj', 'adv', 'phrasal verb', 'idiom'];
-export const SETS = { core: 'Core 7.5', AWL1: 'AWL 1', AWL2: 'AWL 2', AWL3: 'AWL 3', phrasal: 'Phrasal verbs', idiom: 'Idioms', mine: 'My words' };
+export const TYPES = ['noun', 'verb', 'adj', 'adv', 'phrasal verb', 'phrase', 'conj', 'idiom'];
+export const SETS = { task1: 'Task 1 vocabulary', task2: 'Task 2 vocabulary', t1: 'Task 1 vocabulary', t2: 'Task 2 vocabulary', core: 'Core 7.5', AWL1: 'AWL 1', AWL2: 'AWL 2', AWL3: 'AWL 3', phrasal: 'Phrasal verbs', idiom: 'Idioms', mine: 'My words' };
+/** Display order of the Writing groups. */
+export const T1_GROUPS = ['Going up', 'Going down', 'No change', 'Up and down', 'Highest & lowest', 'Size of change', 'Speed of change', 'Approximation', 'Proportion', 'Comparison', 'Describing the chart', 'Process & maps'];
+export const T2_GROUPS = ['Opinion & argument', 'Cause & effect', 'Problem & solution', 'Evaluating', 'Useful phrasal verbs', 'Idioms for essays'];
+export const isT1 = (w) => (w.writing || []).includes(1);
+export const isT2 = (w) => (w.writing || [2]).includes(2) && !w.extra;
 /** Which group a word belongs to for mixing new words: academic, phrasal or idiom. */
-export const groupOf = (w) => (w.set === 'phrasal' || w.type === 'phrasal verb' ? 'phrasal' : w.set === 'idiom' || w.type === 'idiom' ? 'idiom' : 'academic');
+// Words in the same cluster can fit the same gap ("demand ___" → surged / fell), so they can't be each other's distractors.
+const CLUSTERS = [['Going up', 'Going down', 'No change', 'Up and down', 'Highest & lowest'], ['Size of change', 'Speed of change', 'Approximation']];
+export function sameCluster(a, b) {
+  return CLUSTERS.some((c) => c.includes(a.group) && c.includes(b.group));
+}
+/** For mixing new words: Task 1 trend vocabulary vs everything else. */
+export const groupOf = (w) => ((w.writing || []).length === 1 && w.writing[0] === 1 ? 't1' : 't2');
+
+/** The same form of another word as the answer shows (past tense if the answer is past tense), or null. */
+export function sameForm(answer, w, x) {
+  const a = answer.toLowerCase();
+  if (w.past && a === w.past.toLowerCase()) return x.past || null;
+  return x.word;
+}
 
 export const plainExample = (s = '') => s.replace(/\*/g, '');
 
@@ -39,7 +57,7 @@ export function shuffle(a) {
 const lc = (s) => s.toLowerCase();
 /** True if a and b are near-synonyms, so one can't be a distractor for the other. */
 export function related(a, b) {
-  return a.id === b.id || (a.synonyms || []).map(lc).includes(lc(b.word)) || (b.synonyms || []).map(lc).includes(lc(a.word));
+  return a.id === b.id || sameCluster(a, b) || (a.synonyms || []).map(lc).includes(lc(b.word)) || (b.synonyms || []).map(lc).includes(lc(a.word));
 }
 
 /** Find the deck word for a token in a passage, allowing simple inflections (hindered, mitigates, identified). */

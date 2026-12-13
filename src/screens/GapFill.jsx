@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { getState, getWords, answer, finishSession } from '../lib/store';
 import { practicePool } from '../lib/quest';
-import { splitExample, shuffle, related } from '../lib/words';
+import { splitExample, shuffle, related, sameForm } from '../lib/words';
 import { go } from '../lib/router';
 import { GameHeader, Summary, SpeakButton, SpellDiff } from '../components/ui';
 
@@ -11,8 +11,8 @@ function buildQuestions() {
   const s = getState(), words = getWords(s);
   return practicePool(words, s, N, (w) => splitExample(w)).map((w) => {
     const gap = splitExample(w);
-    const distractors = shuffle(words.filter((x) => x.type === w.type && !related(x, w) && x.word.toLowerCase() !== gap.answer.toLowerCase()))
-      .slice(0, 3).map((x) => x.word);
+    const distractors = shuffle(words.filter((x) => x.type === w.type && !related(x, w)))
+      .map((x) => sameForm(gap.answer, w, x)).filter((d) => d && d.toLowerCase() !== gap.answer.toLowerCase()).slice(0, 3);
     return { w, ...gap, options: shuffle([gap.answer, ...distractors]) };
   });
 }

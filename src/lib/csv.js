@@ -56,7 +56,7 @@ export function mapHeaders(header) {
 }
 
 const splitList = (s) => (s || '').split(/[;,/|]/).map((x) => x.trim()).filter(Boolean);
-const TYPE_MAP = { n: 'noun', noun: 'noun', v: 'verb', verb: 'verb', adj: 'adj', adjective: 'adj', adv: 'adv', adverb: 'adv', 'phrasal verb': 'phrasal verb', phrasal: 'phrasal verb', pv: 'phrasal verb', idiom: 'idiom', 'idiomatic expression': 'idiom' };
+const TYPE_MAP = { n: 'noun', noun: 'noun', v: 'verb', verb: 'verb', adj: 'adj', adjective: 'adj', adv: 'adv', adverb: 'adv', 'phrasal verb': 'phrasal verb', phrasal: 'phrasal verb', pv: 'phrasal verb', idiom: 'idiom', 'idiomatic expression': 'idiom', phrase: 'phrase', conj: 'conj', conjunction: 'conj' };
 
 /** Accepts 2026-11-22, 22/11/2026 (Australian order), 2026/11/22. */
 export function parseDate(s) {

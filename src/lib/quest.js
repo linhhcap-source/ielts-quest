@@ -19,13 +19,13 @@ export function newWordsToday(words, s) {
   const fresh = words.filter((w) => !s.progress[w.id]);
   const first = (s.learnNext || []).map((id) => fresh.find((w) => w.id === id)).filter(Boolean);
   // Mix the rest: mostly academic words, with phrasal verbs and idioms sprinkled in
-  const pools = { academic: [], phrasal: [], idiom: [] };
+  const pools = { t1: [], t2: [] };
   fresh.filter((w) => !first.includes(w)).forEach((w) => pools[groupOf(w)].push(w));
-  const PATTERN = ['academic', 'phrasal', 'academic', 'academic', 'idiom', 'academic', 'phrasal', 'academic'];
+  const PATTERN = ['t1', 't1', 't2', 't1', 't2', 't1', 't1', 't2']; // Task 1 trend words first, mixed with Task 2
   const mixed = [];
   for (let i = 0; mixed.length < fresh.length - first.length; i++) {
     const g = PATTERN[i % PATTERN.length];
-    const w = pools[g].shift() || pools.academic.shift() || pools.phrasal.shift() || pools.idiom.shift();
+    const w = pools[g].shift() || pools.t1.shift() || pools.t2.shift();
     if (w) mixed.push(w);
   }
   return [...first, ...mixed].slice(0, quota);

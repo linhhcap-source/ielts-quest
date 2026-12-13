@@ -555,3 +555,4 @@ textarea.essay { min-height: 280px; line-height: 1.6; }
 .coach-home .bar { display: block; margin-top: 6px; }
 .coach-home .bar > span { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--good)); border-radius: inherit; }
 .coach-feedback, .slot-why, .live-checks, .result-sentence { scroll-margin-bottom: 96px; }
+.nb-group { margin: 6px 0 8px; padding-bottom: 4px; border-bottom: 2px solid var(--accent); color: var(--accent); font-size: .95rem; }

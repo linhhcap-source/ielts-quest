@@ -878,6 +878,488 @@
    ]
   },
   {
+   "id": "t1-vocab-trends",
+   "task": 1,
+   "title": "Trend words: up, down, flat, peak",
+   "vi_title": "Từ vựng xu hướng: tăng, giảm, đi ngang, đỉnh",
+   "minutes": 8,
+   "goal": "Learn 25+ ways to describe a line, so you never repeat 'increase' five times.",
+   "steps": [
+    {
+     "type": "teach",
+     "title": "Why you need more than 'increase'",
+     "text": "Band 6 reports repeat the same words: *increased… increased… decreased…*\nBand 7 needs a **range** of vocabulary, used precisely.\n\nEvery trend word answers one question first: **which direction?**\n\n**↗ Up:** rise · increase · grow · climb\n**↗↗ Up, big and fast:** surge · soar · rocket · jump · shoot up\n**↘ Down:** fall · decrease · decline · drop · descend\n**↘↘ Down, big and fast:** plummet · plunge · slump\n**↘ Down, small and brief:** dip\n**→ Flat:** remain stable · level off · plateau · stabilise\n**↕ Up and down:** fluctuate",
+     "vi": "Band 7 cần đa dạng từ vựng. Trước hết hãy xác định HƯỚNG: tăng (rise, climb), tăng mạnh (surge, soar), giảm (fall, decline), giảm mạnh (plummet, plunge), giảm nhẹ (dip), đi ngang (level off, plateau), dao động (fluctuate)."
+    },
+    {
+     "type": "teach",
+     "title": "Top and bottom: peak and lowest point",
+     "text": "**▲ The highest point**\nWeekend screen time **peaked at** 6.8 hours in 2020.\n…**reached a peak of** 6.8 hours.\n…hit a **record high**.\n\n**▼ The lowest point**\nUnemployment **reached its lowest point** of 3.5% in 2019.\n…**hit a low of** 3.5%.\nHouse prices **bottomed out** in 2012 (then rose again).\n\n**Prepositions:** peak**ed at** + number · **a peak of** + number",
+     "vi": "Đỉnh: peaked at 6.8 / reached a peak of 6.8. Đáy: reached its lowest point / hit a low of / bottomed out (chạm đáy rồi tăng lại)."
+    },
+    {
+     "type": "teach",
+     "title": "Past tense: the irregular ones",
+     "text": "Your chart is about past years, so you need the **past simple**. Learn the irregular ones:\n\nrise → **rose** · fall → **fell** · grow → **grew** · shoot up → **shot up** · go up → **went up** · overtake → **overtook**\n\nAnd the spelling ones:\ndrop → **dropped** · dip → **dipped** · plummet → **plummeted** · level off → **levelled off** · plateau → **plateaued** · stabilise → **stabilised**",
+     "vi": "Thì quá khứ đơn cho các năm trong quá khứ. Bất quy tắc: rise–rose, fall–fell, grow–grew. Chính tả: dropped, plummeted (1 t), levelled off (2 l)."
+    },
+    {
+     "type": "reveal",
+     "title": "Watch: describing one line with 4 different words",
+     "chart": "screen-time",
+     "items": [
+      {
+       "label": "2012–2016 (3.0 → 3.5)",
+       "to": "Weekday screen time rose gradually…",
+       "why": "A small, slow rise → rose gradually."
+      },
+      {
+       "label": "2016–2018 (3.5 → 3.4)",
+       "to": "…then dipped slightly…",
+       "why": "A tiny, short fall → dipped (not 'plummeted')."
+      },
+      {
+       "label": "2018–2020 (3.4 → 5.1)",
+       "to": "…before surging to a peak of 5.1 hours in 2020…",
+       "why": "Big and fast → surged. The top → a peak of."
+      },
+      {
+       "label": "2020–2022 (5.1 → 4.2)",
+       "to": "…and then declining to 4.2 hours.",
+       "why": "A clear fall, not dramatic → declined."
+      }
+     ],
+     "result": "Weekday screen time rose gradually, then dipped slightly, before surging to a peak of 5.1 hours in 2020 and then declining to 4.2 hours."
+    },
+    {
+     "type": "choose",
+     "q": "Which word means 'a very fast, very large fall'?",
+     "hint": "Think of something falling off a cliff.",
+     "options": [
+      {
+       "t": "plummeted",
+       "ok": true,
+       "why": "Yes: plummet / plunge = fall very fast and very far."
+      },
+      {
+       "t": "dipped",
+       "ok": false,
+       "why": "'dip' is a small, short fall."
+      },
+      {
+       "t": "levelled off",
+       "ok": false,
+       "why": "'level off' means it stopped changing."
+      }
+     ]
+    },
+    {
+     "type": "choose",
+     "q": "What is the OPPOSITE of 'surge'?",
+     "hint": "surge = rise suddenly and strongly. Find a sudden, strong fall.",
+     "options": [
+      {
+       "t": "plunge",
+       "ok": true,
+       "why": "Correct: surge ↗↗ vs plunge ↘↘."
+      },
+      {
+       "t": "increase",
+       "ok": false,
+       "why": "That's a synonym (same direction), not the opposite."
+      },
+      {
+       "t": "peak",
+       "ok": false,
+       "why": "'peak' is the highest point, not a fall."
+      }
+     ]
+    },
+    {
+     "type": "choose",
+     "chart": "tourists",
+     "q": "Which verb fits Brisbane (1.5 → 1.5 → 1.6 → 1.5 → 1.6 → 1.5)?",
+     "hint": "Is the line going anywhere?",
+     "options": [
+      {
+       "t": "remained stable",
+       "ok": true,
+       "why": "Yes: tiny ups and downs around the same level = remained stable (or 'fluctuated slightly around 1.5 million')."
+      },
+      {
+       "t": "soared",
+       "ok": false,
+       "why": "Soar = rise very high. Brisbane barely moved."
+      },
+      {
+       "t": "plummeted",
+       "ok": false,
+       "why": "It didn't fall."
+      }
+     ]
+    },
+    {
+     "type": "build",
+     "chart": "screen-time",
+     "q": "Build a sentence about weekend screen time:",
+     "slots": [
+      {
+       "label": "Subject",
+       "options": [
+        {
+         "t": "Weekend screen time",
+         "ok": true,
+         "why": "Clear subject."
+        }
+       ]
+      },
+      {
+       "label": "Verb",
+       "options": [
+        {
+         "t": "peaked at",
+         "ok": true,
+         "why": "peak + AT + number."
+        },
+        {
+         "t": "peaked",
+         "ok": false,
+         "why": "Without 'at', the number has nothing to attach to."
+        },
+        {
+         "t": "peaked on",
+         "ok": false,
+         "why": "Wrong preposition: peaked AT."
+        }
+       ]
+      },
+      {
+       "label": "Number",
+       "options": [
+        {
+         "t": "6.8 hours in 2020,",
+         "ok": true,
+         "why": "Number + year."
+        }
+       ]
+      },
+      {
+       "label": "Then",
+       "options": [
+        {
+         "t": "before falling to 6 hours in 2022.",
+         "ok": true,
+         "why": "before + V-ing. Nice way to join two movements."
+        },
+        {
+         "t": "before fall to 6 hours in 2022.",
+         "ok": false,
+         "why": "After 'before', use the -ing form: before falling."
+        },
+        {
+         "t": "before fell to 6 hours in 2022.",
+         "ok": false,
+         "why": "After 'before', use the -ing form: before falling."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "fix",
+     "q": "Fix the 3 verb mistakes.",
+     "wrong": "Sales rised dramatically, peaked in 2019 at 50,000 and then fall.",
+     "checks": [
+      {
+       "re": "\\brised\\b",
+       "want": false,
+       "ok": "No 'rised'",
+       "no": "rise → rose"
+      },
+      {
+       "re": "\\brose\\b",
+       "want": true,
+       "ok": "'rose' ✓",
+       "no": "Use the past tense: rose"
+      },
+      {
+       "re": "\\bthen fall\\b",
+       "want": false,
+       "ok": "No present tense 'fall'",
+       "no": "Past tense: then fell"
+      },
+      {
+       "re": "\\bfell\\b",
+       "want": true,
+       "ok": "'fell' ✓",
+       "no": "Past tense of fall: fell"
+      }
+     ],
+     "model": "Sales rose dramatically, peaked at 50,000 in 2019 and then fell."
+    },
+    {
+     "type": "write",
+     "chart": "energy-mix",
+     "q": "Describe the COAL line in 1–2 sentences. Use at least 2 different trend words, and 'peak'.",
+     "frames": [
+      "Coal generation [rose slightly] to [number] in [year], where it peaked, before [plummeting] to [number] in [year]."
+     ],
+     "checks": [
+      {
+       "distinct": "\\b(rose|ris(e|es|en|ing)|increas\\w*|grew|grow(s|n|ing)?|climb\\w*|surg\\w*|soar\\w*|rocket\\w*|jump\\w*|shot up|shoot(s|ing)? up|doubl\\w*|tripl\\w*|recover\\w*|fell|fall(s|en|ing)?|decreas\\w*|declin\\w*|drop\\w*|dip(s|ped|ping)?|descend\\w*|plummet\\w*|plung\\w*|slump\\w*|halv\\w*|dwindl\\w*|remain\\w* (stable|steady|constant)|level\\w* (off|out)|plateau\\w*|stabilis\\w*|fluctuat\\w*|peak\\w*|bottom\\w* out)\\b",
+       "min": 2,
+       "ok": "2+ different trend words",
+       "no": "Use at least 2 different trend verbs (e.g. rose / peaked / plummeted)"
+      },
+      {
+       "re": "\\bpeak",
+       "want": true,
+       "ok": "Uses 'peak'",
+       "no": "Describe the highest point with 'peak' (peaked at / a peak of)"
+      },
+      {
+       "re": "125",
+       "want": true,
+       "ok": "Peak figure (125)",
+       "no": "Include the peak figure: 125 TWh"
+      },
+      {
+       "re": "55",
+       "want": true,
+       "ok": "End figure (55)",
+       "no": "Include the final figure: 55 TWh"
+      },
+      {
+       "re": "\\b(rised|falled|plummetted)\\b",
+       "want": false,
+       "ok": "Spelling of past forms",
+       "no": "Check the past forms: rose, fell, plummeted"
+      }
+     ],
+     "model": "Coal generation rose slightly from 120 TWh to a peak of 125 TWh in 2005, before plummeting to just 55 TWh in 2020."
+    },
+    {
+     "type": "recap",
+     "points": [
+      "Up: rise · increase · grow · climb. Big and fast: surge · soar · rocket.",
+      "Down: fall · decrease · decline · drop. Big and fast: plummet · plunge. Small: dip.",
+      "Flat: remain stable · level off · plateau. Up and down: fluctuate.",
+      "peaked AT 6.8 / reached a peak OF 6.8 / reached its lowest point.",
+      "Past: rose · fell · grew · dropped · plummeted · levelled off."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1-vocab-size",
+   "task": 1,
+   "title": "Size, speed, synonyms and antonyms",
+   "vi_title": "Mức độ, tốc độ, từ đồng nghĩa và trái nghĩa",
+   "minutes": 8,
+   "goal": "Say HOW MUCH and HOW FAST, and vary your words with synonyms.",
+   "steps": [
+    {
+     "type": "teach",
+     "title": "Two questions after direction",
+     "text": "After 'which direction?', ask:\n\n**How much? (size)**\nsmall: slight · marginal · minimal · modest\nmedium: moderate\nlarge: considerable · significant · noticeable · marked\nvery large: substantial · dramatic · sharp · steep\n\n**How fast? (speed)**\nslow: gradual · steady  ↔  fast: rapid · sudden · sharp",
+     "vi": "Sau hướng, hỏi: Thay đổi bao nhiêu (nhỏ: slight, marginal; vừa: moderate; lớn: considerable, significant; rất lớn: substantial, dramatic)? Nhanh hay chậm (gradual, steady ↔ rapid, sudden)?"
+    },
+    {
+     "type": "teach",
+     "title": "Two sentence patterns",
+     "text": "**Verb + adverb:**\nCar use **fell sharply**.\n\n**There was + adjective + noun:**\nThere was **a sharp fall in** car use.\n\nAdverb (-ly) goes with a **verb**. Adjective goes with a **noun**.\n✗ a sharply fall  ✓ a sharp fall\n✗ fell sharp  ✓ fell sharply\n\n**Prepositions after the noun:**\na rise **in** car use (what changed) · a rise **of** 10% (how much)",
+     "vi": "Trạng từ (-ly) đi với động từ: fell sharply. Tính từ đi với danh từ: a sharp fall. Sau danh từ: a rise IN + cái gì / a rise OF + bao nhiêu."
+    },
+    {
+     "type": "teach",
+     "title": "Synonyms and antonyms to vary your writing",
+     "text": "**Synonyms** (same meaning, use to avoid repetition):\nsignificant ≈ considerable ≈ substantial ≈ marked\nslight ≈ marginal ≈ minimal\ngradual ≈ steady\nsharp ≈ steep ≈ dramatic\nexceed ≈ surpass ≈ overtake\n\n**Antonyms** (opposites, great for contrast with 'whereas'):\nsignificant ↔ **insignificant** · considerable ↔ **negligible**\nsharp ↔ **gradual** · steady ↔ **erratic** · rapid ↔ **slow**\nrise ↔ fall · surge ↔ plunge · peak ↔ **lowest point**\nstable ↔ **volatile**",
+     "vi": "Đồng nghĩa giúp tránh lặp: significant ≈ considerable ≈ substantial. Trái nghĩa dùng để đối chiếu: significant ↔ insignificant, sharp ↔ gradual, peak ↔ lowest point."
+    },
+    {
+     "type": "choose",
+     "q": "Unemployment went from 40% to 41%. Which is the most precise?",
+     "hint": "A 1-point change is very small.",
+     "options": [
+      {
+       "t": "Unemployment rose marginally.",
+       "ok": true,
+       "why": "Yes: marginally / slightly for very small changes."
+      },
+      {
+       "t": "Unemployment rose dramatically.",
+       "ok": false,
+       "why": "Dramatically is for very big changes."
+      },
+      {
+       "t": "Unemployment rose significantly.",
+       "ok": false,
+       "why": "'Significantly' means big enough to matter. 1% is not."
+      }
+     ]
+    },
+    {
+     "type": "choose",
+     "q": "Which is a SYNONYM of 'a considerable increase'?",
+     "hint": "Same size: large.",
+     "options": [
+      {
+       "t": "a substantial increase",
+       "ok": true,
+       "why": "Yes: considerable ≈ substantial ≈ significant."
+      },
+      {
+       "t": "a marginal increase",
+       "ok": false,
+       "why": "Marginal = very small, the opposite size."
+      },
+      {
+       "t": "an insignificant increase",
+       "ok": false,
+       "why": "Insignificant is the antonym."
+      }
+     ]
+    },
+    {
+     "type": "choose",
+     "q": "Coal fell sharply, ___ gas rose gradually.",
+     "hint": "You need a contrast word.",
+     "options": [
+      {
+       "t": "whereas",
+       "ok": true,
+       "why": "whereas / while = contrast between two different trends."
+      },
+      {
+       "t": "because",
+       "ok": false,
+       "why": "No reasons in Task 1, and there's no cause here."
+      },
+      {
+       "t": "similarly",
+       "ok": false,
+       "why": "Similarly is for the same trend, but these are opposite."
+      }
+     ]
+    },
+    {
+     "type": "build",
+     "q": "Change 'Car use fell sharply.' into the noun pattern:",
+     "slots": [
+      {
+       "label": "Start",
+       "options": [
+        {
+         "t": "There was",
+         "ok": true,
+         "why": "Good: There was + a + adjective + noun."
+        }
+       ]
+      },
+      {
+       "label": "Adjective + noun",
+       "options": [
+        {
+         "t": "a sharp fall",
+         "ok": true,
+         "why": "Adjective (sharp) + noun (fall)."
+        },
+        {
+         "t": "a sharply fall",
+         "ok": false,
+         "why": "Before a noun, use the adjective: sharp, not sharply."
+        },
+        {
+         "t": "a sharp falling",
+         "ok": false,
+         "why": "The noun is 'fall', not 'falling'."
+        }
+       ]
+      },
+      {
+       "label": "Preposition",
+       "options": [
+        {
+         "t": "in car use.",
+         "ok": true,
+         "why": "a fall IN + what changed."
+        },
+        {
+         "t": "of car use.",
+         "ok": false,
+         "why": "'of' is for the amount: a fall of 20%. For what changed, use 'in'."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "fix",
+     "q": "Fix the 2 mistakes.",
+     "wrong": "There was a significantly increase of the number of students.",
+     "checks": [
+      {
+       "re": "\\bsignificantly increase\\b",
+       "want": false,
+       "ok": "No adverb before the noun",
+       "no": "Before a noun use the adjective: a significant increase"
+      },
+      {
+       "re": "\\ba significant increase\\b",
+       "want": true,
+       "ok": "'a significant increase' ✓",
+       "no": "Write: a significant increase"
+      },
+      {
+       "re": "\\bincrease in the number\\b",
+       "want": true,
+       "ok": "'increase in' ✓",
+       "no": "an increase IN the number of… (what changed)"
+      }
+     ],
+     "model": "There was a significant increase in the number of students."
+    },
+    {
+     "type": "write",
+     "q": "Rewrite this repetitive text using varied size/speed words and at least 2 different trend verbs: 'Sales increased. Then sales increased again. Then sales decreased.'",
+     "frames": [
+      "Sales [rose slightly] at first and then [climbed sharply], before [falling steadily]."
+     ],
+     "checks": [
+      {
+       "distinct": "\\b(rose|ris(e|es|en|ing)|increas\\w*|grew|grow(s|n|ing)?|climb\\w*|surg\\w*|soar\\w*|rocket\\w*|jump\\w*|shot up|shoot(s|ing)? up|doubl\\w*|tripl\\w*|recover\\w*|fell|fall(s|en|ing)?|decreas\\w*|declin\\w*|drop\\w*|dip(s|ped|ping)?|descend\\w*|plummet\\w*|plung\\w*|slump\\w*|halv\\w*|dwindl\\w*|remain\\w* (stable|steady|constant)|level\\w* (off|out)|plateau\\w*|stabilis\\w*|fluctuat\\w*|peak\\w*|bottom\\w* out)\\b",
+       "min": 2,
+       "ok": "2+ different trend verbs",
+       "no": "Use at least 2 different trend verbs (rose / climbed / fell…)"
+      },
+      {
+       "distinct": "\\b(slight(ly)?|marginal(ly)?|modest(ly)?|moderate(ly)?|considerabl[ey]|significant(ly)?|substantial(ly)?|dramatic(ally)?|sharp(ly)?|steep(ly)?|noticeabl[ey]|marked(ly)?|gradual(ly)?|steady|steadily|rapid(ly)?|sudden(ly)?)\\b",
+       "min": 2,
+       "ok": "2+ size or speed words",
+       "no": "Add size/speed words: slightly, sharply, steadily…"
+      },
+      {
+       "re": "\\bincreased\\b.*\\bincreased\\b",
+       "want": false,
+       "ok": "No repeated verb",
+       "no": "Don't repeat 'increased'; use a synonym"
+      }
+     ],
+     "model": "Sales rose slightly at first and then climbed sharply, before falling steadily towards the end of the period."
+    },
+    {
+     "type": "recap",
+     "points": [
+      "Size: slight / marginal → moderate → considerable / significant → substantial / dramatic.",
+      "Speed: gradual / steady ↔ rapid / sudden / sharp.",
+      "Verb + adverb (fell sharply) OR there was + adjective + noun (a sharp fall in…).",
+      "a rise IN car use (what) / a rise OF 10% (how much).",
+      "Antonyms: significant ↔ insignificant · sharp ↔ gradual · peak ↔ lowest point · stable ↔ volatile."
+     ]
+    }
+   ]
+  },
+  {
    "id": "t1-compare",
    "task": 1,
    "title": "Compare two things",

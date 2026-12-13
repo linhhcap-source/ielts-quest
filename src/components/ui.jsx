@@ -73,7 +73,7 @@ export function WordDetail({ w, p, notes = 'edit' }) {
       <div className="wd-head">
         <div>
           <h2 className="wd-word">{w.word}</h2>
-          <div className="muted">{w.type} · {w.topic}</div>
+          <div className="muted">{w.type}{w.past ? ` (past: ${w.past})` : ''} · {w.group || w.topic}</div>
         </div>
         <SpeakButton text={w.word} />
       </div>

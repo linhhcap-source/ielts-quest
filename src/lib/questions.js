@@ -1,5 +1,5 @@
 // Question generators shared by the collocation, word-family, speed-round and boss games.
-import { splitExample, shuffle, related } from './words';
+import { splitExample, shuffle, related, sameForm } from './words';
 
 const lc = (s) => (s || '').toLowerCase();
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -31,7 +31,8 @@ export function qSynonym(w, words) {
 export function qGap(w, words) {
   const g = splitExample(w);
   if (!g) return null;
-  return mc('meaning', w, `${g.before}_____${g.after}`, g.answer, pick(sameType(w, words), 3).map((x) => x.word), w.meaning);
+  const ds = shuffle(sameType(w, words)).map((x) => sameForm(g.answer, w, x)).filter(Boolean).slice(0, 3);
+  return mc('meaning', w, `${g.before}_____${g.after}`, g.answer, ds, w.meaning);
 }
 
 /** "_____ the effects" → mitigate. Uses the first collocation that contains the word. */

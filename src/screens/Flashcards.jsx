@@ -3,7 +3,7 @@ import { getState, getWords, answer, finishSession } from '../lib/store';
 import { reviewQueue, mistakeWords, practicePool, dueWords } from '../lib/quest';
 import { go } from '../lib/router';
 import { GameHeader, Summary, Empty, SpeakButton, Example, BoxPill, Register } from '../components/ui';
-import { SETS } from '../lib/words';
+import { SETS, isT1, isT2 } from '../lib/words';
 import { speak } from '../lib/speech';
 
 const TITLES = { quest: 'Daily review', mistakes: 'Mistakes deck', extra: 'Extra flashcards', set: 'Study set' };
@@ -12,7 +12,7 @@ function buildQueue(mode, set) {
   const s = getState(), words = getWords(s);
   if (mode === 'set') {
     // Due words from this set first, then new ones (these enter your spaced repetition)
-    const inSet = (w) => w.set === set;
+    const inSet = (w) => (set === 't1' ? isT1(w) : set === 't2' ? isT2(w) : w.set === set);
     return [...dueWords(words, s).filter(inSet), ...words.filter((w) => inSet(w) && !s.progress[w.id])].slice(0, 10);
   }
   if (mode === 'mistakes') return mistakeWords(words, s);
@@ -94,7 +94,7 @@ export default function Flashcards({ mode, set }) {
           <div className="fc-face front" key="f">
             <span className="chip">{w.topic}</span>
             <h2 className="fc-word">{w.word}</h2>
-            <p className="muted">{w.type}</p>
+            <p className="muted">{w.type}{w.group ? ` · ${w.group}` : ''}</p>
             <Register w={w} />
             <p className="fc-hint muted small">Can you say what it means and use it in a sentence?<br />Tap to check</p>
           </div>
@@ -103,6 +103,7 @@ export default function Flashcards({ mode, set }) {
             <div className="row between"><b className="fc-word-sm">{w.word}</b><SpeakButton text={w.word} /></div>
             <p className="fc-meaning">{w.meaning}</p>
             {w.vi && <p className="wd-vi">🇻🇳 {w.vi}</p>}
+            {w.past && <p className="small"><b>Past:</b> {w.past}</p>}
             {w.vi_note && <p className="vi-note small"><b>Cách dùng:</b> {w.vi_note}</p>}
             {w.example && <div className="wd-example"><p><Example text={w.example} /></p>{w.example_vi && <p className="ex-vi">{w.example_vi}</p>}</div>}
             {getState().notes[w.id] && <p className="my-note small"><b>📝</b> {getState().notes[w.id]}</p>}

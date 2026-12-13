@@ -49,6 +49,7 @@ export default function Me() {
         <label>Voice speed: <b>{s.settings.speechRate.toFixed(2)}×</b>
           <input type="range" min="0.6" max="1.3" step="0.05" value={s.settings.speechRate} onChange={(e) => updateSettings({ speechRate: +e.target.value })} />
         </label>
+        <label className="check"><input type="checkbox" checked={!!s.settings.speakingExtras} onChange={(e) => updateSettings({ speakingExtras: e.target.checked })} /> Include Speaking extras (idioms for Speaking only)</label>
         <label className="check"><input type="checkbox" checked={s.settings.gapTyped} onChange={(e) => updateSettings({ gapTyped: e.target.checked })} /> Quest gap-fill uses typing (harder — spelling counts)</label>
       </section>
 
