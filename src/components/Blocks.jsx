@@ -2,10 +2,12 @@ import { useState } from 'react';
 import { go } from '../lib/router';
 import { addXp, XP } from '../lib/store';
 
-/** **bold** and line breaks */
+/** **bold**, *italic* and line breaks */
 export function Rich({ text }) {
   return (text || '').split('\n').map((line, li) => (
-    <span key={li}>{li > 0 && <br />}{line.split(/\*\*(.+?)\*\*/).map((p, i) => (i % 2 ? <b key={i}>{p}</b> : p))}</span>
+    <span key={li}>{li > 0 && <br />}{line.split(/(\*\*.+?\*\*|\*[^*]+?\*)/).map((p, i) => (
+      p.startsWith('**') && p.endsWith('**') && p.length > 4 ? <b key={i}>{p.slice(2, -2)}</b>
+        : p.startsWith('*') && p.endsWith('*') && p.length > 2 ? <i key={i}>{p.slice(1, -1)}</i> : p))}</span>
   ));
 }
 /** Template with [slots] highlighted */

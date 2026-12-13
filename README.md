@@ -19,13 +19,14 @@ npm run build      # production build in dist/
 - **Today's quest:** review due words, a mini game and a format drill. The mini game and drill rotate daily. +50 XP for all three.
 - **Vocabulary games:** flashcards, synonym/antonym sprint, gap-fill (multiple choice or typed), collocation builder, word family switch (typed), upgrade challenge, 60-second speed round, Mistakes deck.
 - **Weekly boss battle:** 15 mixed questions on the words you practised this week, with 3 lives. +150 XP the first time you win each week.
-- **Writing guides:** a 10-lesson Task 1 guide and a 6-lesson Task 2 guide in English with Vietnamese summaries: structure, formulas, colour-coded model answers, language banks, common mistakes, checklists and mini quizzes (`src/data/guide-task1.json`, `guide-task2.json`).
+- **Writing guides:** an 11-lesson Task 1 guide and a 7-lesson Task 2 guide in English with Vietnamese summaries: structure, formulas, colour-coded model answers, language banks, common mistakes, checklists and mini quizzes (`src/data/guide-task1.json`, `guide-task2.json`).
 - **Writing Task 1:** charts drawn in code → choose trend language → pick the overview → comparison patterns → write section by section, with tap-to-insert sentence frames and live feedback on each paragraph → model answer.
 - **Writing Task 2:** identify the question type → paraphrase → plan with Why? / Example? / So what? → timed essay (with an insertable essay template for each question type), a word counter and the 5-point proofread checklist (automatic hints for spelling, Australian/British spelling, subject–verb agreement, articles and plurals, paragraphing, a clear position).
 - **Speaking Part 2:** cue card, 1-minute prep and 2-minute talk timers, 3 target words, optional recording (stays on your device), Part 3 questions.
 - **Progress dashboard:** activity, words by box, accuracy by topic, most-missed words, mistake types in games and writing.
 - **Reading:** short academic passages with True/False/Not Given, matching headings and sentence completion. Tap any word to see its card or add it to your deck.
 - **Listening:** word and sentence dictation, plus form and note completion read aloud by the browser's text-to-speech.
+- **Linking words:** a bilingual bank in 13 categories, based on a class handout with corrections noted, plus a quiz (`src/data/linking.json`).
 - **Paraphrase Bank:** common IELTS question words with synonyms, antonyms and example paraphrases, plus a quiz.
 - **Phrasal verbs and idioms:** 30 phrasal verbs (Writing and Speaking) and 20 idioms labelled *Speaking only* where they're too informal for essays. New words mix them in with academic words.
 - **Bilingual dictionary:** every word has its meaning in English and Vietnamese, and the example sentence translated into Vietnamese. Many also have a *Cách dùng* usage note. Search works in either language.

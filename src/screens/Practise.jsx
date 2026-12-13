@@ -29,6 +29,7 @@ export default function Practise() {
     { icon: '✍️', title: 'Writing Task 2', sub: 'Plan + timed essay + proofread', to: '/writing2' },
     { icon: '🎤', title: 'Speaking Part 2', sub: 'Cue cards · timer · record', to: '/speaking' },
     { icon: '👹', title: 'Boss battle', sub: "This week's words · 3 lives", to: '/play/quiz?type=boss' },
+    { icon: '🔗', title: 'Linking words', sub: 'Your handout, bilingual + quiz', to: '/linking' },
     { icon: '🔄', title: 'Paraphrase Bank', sub: 'Question words → your words', to: '/paraphrase' },
     { icon: '❓', title: 'Paraphrase quiz', sub: '10 quick questions', to: '/play/para' },
   ];

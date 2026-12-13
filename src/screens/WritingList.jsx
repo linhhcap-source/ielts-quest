@@ -2,6 +2,7 @@ import charts from '../data/writing1.json';
 import prompts from '../data/writing2.json';
 import { useStore } from '../lib/store';
 import { go } from '../lib/router';
+import { GUIDES } from './Guide';
 
 
 export default function WritingList({ task }) {
@@ -20,7 +21,7 @@ export default function WritingList({ task }) {
       </p>
       {(() => {
         const read = Object.keys(s.results).filter((k) => k.startsWith(`guide${task}:`)).length;
-        const total = task === 1 ? 10 : 6;
+        const total = GUIDES[task].lessons.length;
         return (
           <button className={`card guide-card ${read >= total ? 'done' : ''}`} onClick={() => go(`/guide?t=${task}`)}>
             <span className="guide-icon" aria-hidden>📘</span>

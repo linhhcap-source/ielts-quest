@@ -1,0 +1,134 @@
+{
+  "source": "Based on your class handout 'LINKING WORDS', with corrections marked ✎.",
+  "categories": [
+    { "id": "result", "title": "Result", "vi": "Nêu kết quả", "items": [
+      { "en": "As a result", "vi": "Kết quả là" },
+      { "en": "As a consequence (of) · Consequently", "vi": "Do hệ quả (của) · Hậu quả là" },
+      { "en": "Therefore · Thus · Hence", "vi": "Do đó, vì thế", "note": "Hence is very formal; use it sparingly." },
+      { "en": "So", "vi": "Vì vậy", "informal": true, "note": "Fine in the middle of a sentence (…, so …). Avoid starting a sentence with 'So' in essays." },
+      { "en": "For this reason", "vi": "Vì lý do này" }
+    ]},
+    { "id": "emphasis", "title": "Emphasis", "vi": "Nhấn mạnh", "items": [
+      { "en": "Undoubtedly · Clearly · Obviously", "vi": "Rõ ràng là", "note": "Use only for things that really are clear; 'Obviously' can sound rude to the reader." },
+      { "en": "Particularly · In particular · Especially", "vi": "Đặc biệt là" },
+      { "en": "More importantly", "vi": "Quan trọng hơn là" },
+      { "en": "Absolutely · Definitely", "vi": "Chắc chắn là", "informal": true, "note": "Spoken English. In essays use 'certainly' or remove it." },
+      { "en": "Without a doubt · Unquestionably", "vi": "Không nghi ngờ gì", "note": "Strong — don't overuse it in an argument." },
+      { "en": "It should be noted that", "vi": "Cần lưu ý rằng" }
+    ]},
+    { "id": "adding", "title": "Adding ideas", "vi": "Thêm ý, bổ sung", "items": [
+      { "en": "Additionally · In addition", "vi": "Thêm vào đó" },
+      { "en": "In addition to this", "vi": "Thêm vào đó" },
+      { "en": "Furthermore · Moreover", "vi": "Hơn nữa" },
+      { "en": "Also", "vi": "Cũng", "informal": true, "note": "Put it inside the sentence (It also…), not at the start." },
+      { "en": "As well as (this)", "vi": "Cũng như" },
+      { "en": "Along with", "vi": "Cùng với" },
+      { "en": "Besides · Apart from this", "vi": "Ngoài ra" },
+      { "en": "Not only … but also", "vi": "Không những … mà còn" }
+    ]},
+    { "id": "reason", "title": "Reason and purpose", "vi": "Lý do, nguyên nhân, mục đích", "items": [
+      { "en": "because of + noun / V-ing", "vi": "Bởi vì (+ danh từ)" },
+      { "en": "because + subject + verb", "vi": "Bởi vì (+ mệnh đề)", "note": "because the cost rose ✓ / because of the cost ✓ / because of the cost rose ✗" },
+      { "en": "Owing to + noun / V-ing / the fact that", "vi": "Bởi vì" },
+      { "en": "Due to + noun / V-ing / the fact that", "vi": "Bởi vì" },
+      { "en": "With this in mind", "vi": "Với suy nghĩ này" },
+      { "en": "In fact", "vi": "Trên thực tế" },
+      { "en": "Actually", "vi": "Thực ra", "informal": true, "note": "Spoken English — use 'In fact' in essays." },
+      { "en": "in order to / so as to + verb", "vi": "Để mà" },
+      { "en": "so that / in order that + subject + verb", "vi": "Để cho" }
+    ]},
+    { "id": "example", "title": "Examples and explanation", "vi": "Đưa ra ví dụ, giải thích", "items": [
+      { "en": "For example · For instance", "vi": "Ví dụ" },
+      { "en": "such as + noun", "vi": "Chẳng hạn như" },
+      { "en": "To demonstrate · To clarify", "vi": "Để chứng minh · Để làm rõ" },
+      { "en": "To illustrate · As an illustration", "vi": "Để minh hoạ" },
+      { "en": "This is evidenced by", "vi": "Điều này được chứng minh bởi", "note": "✎ More natural than 'Proof of this'." },
+      { "en": "Namely · To be more specific", "vi": "Cụ thể là" },
+      { "en": "In this case", "vi": "Trong trường hợp này" }
+    ]},
+    { "id": "contrast", "title": "Contrast", "vi": "So sánh sự khác nhau", "items": [
+      { "en": "However", "vi": "Tuy nhiên" },
+      { "en": "Nevertheless · Nonetheless", "vi": "Tuy nhiên, dù vậy" },
+      { "en": "All the same", "vi": "Tuy vậy, dù sao", "note": "✎ Means 'nevertheless' — not 'all equal' (the handout listed it under similarity)." },
+      { "en": "Unlike + noun", "vi": "Không giống như", "note": "✎ The handout also had 'không thích', but 'unlike' never means 'dislike'." },
+      { "en": "On the other hand", "vi": "Mặt khác" },
+      { "en": "Despite / In spite of + noun / V-ing", "vi": "Mặc dù", "note": "Despite the cost ✓ / Despite the cost is high ✗ (use 'Although' + clause)." },
+      { "en": "In contrast · Conversely · Contrary to", "vi": "Trái ngược với" },
+      { "en": "While · Whereas · Whilst", "vi": "Trong khi", "note": "Great for Task 1: Coal fell, whereas solar rose." },
+      { "en": "Alternatively", "vi": "Một cách khác là, hoặc là" },
+      { "en": "Even so", "vi": "Ngay cả như vậy" },
+      { "en": "In contrast to / Unlike", "vi": "Khác với", "note": "✎ More natural than 'Differing from'." }
+    ]},
+    { "id": "similarity", "title": "Similarity", "vi": "Thể hiện sự tương tự", "items": [
+      { "en": "Similarly · Likewise", "vi": "Tương tự" },
+      { "en": "Similar to + noun", "vi": "Tương tự như" },
+      { "en": "Equally", "vi": "Cũng (quan trọng) như vậy", "note": "✎ e.g. 'Equally, schools must…'. (All the same moved to Contrast.)" },
+      { "en": "Just as · Just like", "vi": "Cũng như" },
+      { "en": "Compared with / Compared to", "vi": "So với" },
+      { "en": "By the same token", "vi": "Tương tự như vậy, cũng vì lý do đó", "note": "✎ The handout had 'Bởi lẽ ấy'; it means 'for the same reason / similarly'." },
+      { "en": "In the same way", "vi": "Theo cùng một cách" },
+      { "en": "Correspondingly", "vi": "Tương ứng" }
+    ]},
+    { "id": "sequence", "title": "Sequencing", "vi": "Sắp xếp ý", "items": [
+      { "en": "First / Firstly", "vi": "Đầu tiên" },
+      { "en": "Second / Secondly", "vi": "Thứ hai" },
+      { "en": "Third / Thirdly", "vi": "Thứ ba" },
+      { "en": "Finally", "vi": "Cuối cùng" },
+      { "en": "At this time", "vi": "Tại thời điểm này" },
+      { "en": "Following this", "vi": "Tiếp theo", "note": "✎ 'Following' alone needs a noun: 'Following the reform, …'." },
+      { "en": "Previously · Before this", "vi": "Trước đây · Trước đó" },
+      { "en": "Subsequently", "vi": "Sau đó", "note": "Great for Task 1 process diagrams." },
+      { "en": "Above all", "vi": "Trên hết" },
+      { "en": "Lastly and most importantly", "vi": "Cuối cùng và quan trọng nhất" },
+      { "en": "Last but not least", "vi": "Cuối cùng nhưng không kém phần quan trọng", "note": "Very common — examiners see it a lot. 'Finally' is fine." }
+    ]},
+    { "id": "summary", "title": "Summarising", "vi": "Tổng hợp, tóm tắt", "items": [
+      { "en": "To summarise · To sum up · In short", "vi": "Tóm lại" },
+      { "en": "To conclude · In conclusion · In summary", "vi": "Tóm lại, kết luận lại" },
+      { "en": "Briefly", "vi": "Nói ngắn gọn" },
+      { "en": "Altogether", "vi": "Nhìn chung, tổng cộng" }
+    ]},
+    { "id": "condition", "title": "Conditions", "vi": "Điều kiện", "items": [
+      { "en": "In that case", "vi": "Nếu vậy thì", "note": "✎ Moved from 'Summarising' — it introduces a consequence of a situation." },
+      { "en": "In case", "vi": "Phòng khi", "note": "✎ Moved from 'Summarising'." },
+      { "en": "Unless", "vi": "Trừ khi", "note": "✎ Moved from 'Summarising'. Unless = if … not." },
+      { "en": "Even if", "vi": "Thậm chí nếu" }
+    ]},
+    { "id": "concession", "title": "Concession", "vi": "Nhượng bộ", "items": [
+      { "en": "Admittedly", "vi": "Phải thừa nhận rằng", "note": "Admittedly, … However, … — a balanced paragraph in two moves." },
+      { "en": "Although / Even though + subject + verb", "vi": "Mặc dù" },
+      { "en": "In spite of + noun", "vi": "Mặc dù" },
+      { "en": "Even so", "vi": "Ngay cả như vậy" },
+      { "en": "However", "vi": "Tuy nhiên" }
+    ]},
+    { "id": "general", "title": "Generalisation", "vi": "Khái quát lại", "items": [
+      { "en": "As a rule", "vi": "Như một quy luật" },
+      { "en": "For the most part", "vi": "Phần lớn, hầu hết" },
+      { "en": "In general · Generally", "vi": "Nói chung" },
+      { "en": "On the whole · Overall", "vi": "Nhìn chung", "note": "'Overall' starts your Task 1 overview." },
+      { "en": "In most cases", "vi": "Trong hầu hết các trường hợp" }
+    ]},
+    { "id": "restate", "title": "Restating", "vi": "Nói cách khác", "items": [
+      { "en": "In other words", "vi": "Nói cách khác" },
+      { "en": "To put it differently", "vi": "Nói cách khác" }
+    ]}
+  ],
+  "quiz": [
+    { "q": "Car use fell sharply. ___, train use almost doubled.", "options": ["In contrast", "Similarly", "For example", "As a result"], "a": "In contrast" },
+    { "q": "University fees rose by 30%. ___, many students dropped out.", "options": ["As a result", "However", "Similarly", "For instance"], "a": "As a result" },
+    { "q": "Many cities are investing in cycling. ___, Melbourne has added dozens of kilometres of new bike lanes.", "options": ["For instance", "Nevertheless", "Unless", "In contrast"], "a": "For instance" },
+    { "q": "___ the high cost, many families still choose private schools.", "options": ["Despite", "Although", "However", "Because"], "a": "Despite", "why": "Despite + noun. 'Although' needs a clause (Although the cost is high…)." },
+    { "q": "___ public transport is cheaper, many people still drive.", "options": ["Although", "Despite", "In spite of", "Due to"], "a": "Although", "why": "Although + subject + verb." },
+    { "q": "Exercise improves physical health. ___, it reduces stress.", "options": ["In addition", "However", "Therefore", "Unlike"], "a": "In addition" },
+    { "q": "Coal generation fell, ___ solar power rose dramatically.", "options": ["whereas", "despite", "because of", "in order to"], "a": "whereas" },
+    { "q": "Many young people move to cities ___ find work.", "options": ["in order to", "so that", "due to", "unless"], "a": "in order to", "why": "in order to + verb. 'so that' needs a clause (so that they can find work)." },
+    { "q": "The scheme failed ___ a lack of funding.", "options": ["due to", "because", "in order to", "although"], "a": "due to", "why": "due to + noun. 'because' needs a clause." },
+    { "q": "___, both views have some merit, but I side with the latter.", "options": ["To sum up", "For instance", "Moreover", "Unless"], "a": "To sum up" },
+    { "q": "Online learning is convenient. ___, it can feel isolating.", "options": ["Nevertheless", "Furthermore", "Similarly", "For example"], "a": "Nevertheless" },
+    { "q": "Admittedly, free tuition widens access. ___, the cost to taxpayers would be enormous.", "options": ["Even so", "Similarly", "Therefore", "Firstly"], "a": "Even so" },
+    { "q": "Rents in Sydney rose steeply. ___, rents in Melbourne climbed considerably.", "options": ["Similarly", "In contrast", "Unless", "Despite this"], "a": "Similarly" },
+    { "q": "Some drinks, ___ cola and energy drinks, contain large amounts of sugar.", "options": ["such as", "unlike", "whereas", "despite"], "a": "such as" },
+    { "q": "___ older adults, young people rarely read printed newspapers.", "options": ["Unlike", "Although", "Similarly", "Because"], "a": "Unlike", "why": "Unlike + noun." },
+    { "q": "The policy will not work ___ it is properly funded.", "options": ["unless", "in case", "although", "so"], "a": "unless", "why": "unless = if … not." }
+  ]
+}

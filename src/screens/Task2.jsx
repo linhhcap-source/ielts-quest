@@ -149,7 +149,8 @@ export default function Task2({ id }) {
                 const sk = SKELETON[p.type].join('\n\n');
                 if (!essay.trim() || confirm('Replace what you have written with the essay template?')) { setEssay(sk); keep({ essay: sk }); }
               }}>🧩 Insert essay template</button>
-              <button className="btn ghost sm" onClick={() => go('/guide?t=2&l=structure')}>📘 How to structure it</button>
+              <button className="btn ghost sm" onClick={() => go('/guide?t=2&l=templates')}>📘 Templates by type</button>
+              <button className="btn ghost sm" onClick={() => go('/linking')}>🔗 Linking words</button>
             </div>
             <textarea className="essay" rows="14" value={essay} onChange={(e) => { setEssay(e.target.value); keep({ essay: e.target.value }); }} spellCheck="true" lang="en-AU" placeholder={p.modelIntro.split('.')[0] + '…'} aria-label="Your essay" />
             <div className="row between small">

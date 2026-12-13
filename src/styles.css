@@ -489,3 +489,9 @@ textarea.essay { min-height: 280px; line-height: 1.6; }
 .live-checks .ok { color: var(--good); }
 .live-checks .no { color: var(--flame); font-weight: 600; }
 .live-checks .tip { color: var(--muted); }
+.link-cat h3 { margin-bottom: 6px; }
+.link-cat ul { list-style: none; margin: 0; padding: 0; }
+.link-cat li { padding: 8px 0; border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: 2px; }
+.link-cat li:first-child { border-top: 0; }
+.link-note { margin: 2px 0 0; color: var(--muted); }
+.link-note.fix { color: var(--accent); }

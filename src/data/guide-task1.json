@@ -1,22 +1,53 @@
 {
   "title": "Writing Task 1 guide",
-  "intro": "Learn the structure once, then use it for every chart. 10 short lessons, about 3 minutes each.",
+  "intro": "Learn the structure once, then use it for every chart. 11 short lessons, about 3 minutes each.",
   "lessons": [
     {
       "id": "big-picture",
       "title": "1. What Task 1 asks you to do",
       "vi_title": "Task 1 yêu cầu gì?",
       "blocks": [
-        { "type": "p", "text": "You get a chart, graph, table, map or process diagram. You have **20 minutes** to write **at least 150 words** describing the most important information. Task 1 is worth **one third** of your Writing score (Task 2 is two thirds)." },
-        { "type": "p", "text": "Your job is to **describe**, not explain. Don't give reasons (\"because people became richer\") or opinions (\"this is good\"). Report what the chart shows." },
-        { "type": "table", "head": ["Marking criterion", "What it means for you"], "rows": [
-          ["Task Achievement", "A clear **overview** + the key features + accurate numbers"],
-          ["Coherence & Cohesion", "Clear paragraphs, data grouped logically, good linking (while, by contrast…)"],
-          ["Lexical Resource", "Varied trend and comparison language (rose, surged, twice as many as…)"],
-          ["Grammatical Range & Accuracy", "A mix of sentence structures with few errors"]
-        ]},
-        { "type": "tip", "text": "Aim for **160–190 words**. Writing more does not get a higher score, and it takes time away from Task 2." },
-        { "type": "vi", "text": "Task 1: mô tả biểu đồ trong 20 phút, tối thiểu 150 từ, chiếm 1/3 điểm Writing. Chỉ MÔ TẢ số liệu — không giải thích nguyên nhân, không nêu ý kiến cá nhân. Điểm quan trọng nhất: phải có đoạn tổng quan (overview)." }
+        {
+          "type": "p",
+          "text": "You get a chart, graph, table, map or process diagram. You have **20 minutes** to write **at least 150 words** describing the most important information. Task 1 is worth **one third** of your Writing score (Task 2 is two thirds)."
+        },
+        {
+          "type": "p",
+          "text": "Your job is to **describe**, not explain. Don't give reasons (\"because people became richer\") or opinions (\"this is good\"). Report what the chart shows."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Marking criterion",
+            "What it means for you"
+          ],
+          "rows": [
+            [
+              "Task Achievement",
+              "A clear **overview** + the key features + accurate numbers"
+            ],
+            [
+              "Coherence & Cohesion",
+              "Clear paragraphs, data grouped logically, good linking (while, by contrast…)"
+            ],
+            [
+              "Lexical Resource",
+              "Varied trend and comparison language (rose, surged, twice as many as…)"
+            ],
+            [
+              "Grammatical Range & Accuracy",
+              "A mix of sentence structures with few errors"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Aim for **160–190 words**. Writing more does not get a higher score, and it takes time away from Task 2."
+        },
+        {
+          "type": "vi",
+          "text": "Task 1: mô tả biểu đồ trong 20 phút, tối thiểu 150 từ, chiếm 1/3 điểm Writing. Chỉ MÔ TẢ số liệu — không giải thích nguyên nhân, không nêu ý kiến cá nhân. Điểm quan trọng nhất: phải có đoạn tổng quan (overview)."
+        }
       ]
     },
     {
@@ -24,33 +55,303 @@
       "title": "2. The 4-paragraph structure",
       "vi_title": "Cấu trúc 4 đoạn",
       "blocks": [
-        { "type": "p", "text": "Use the same 4 paragraphs for **every** Task 1. You never have to think about structure again." },
-        { "type": "steps", "items": [
-          { "title": "Introduction · 1 sentence · ~25 words", "text": "Paraphrase the title: what the chart shows, where, and when." },
-          { "title": "Overview · 1–2 sentences · ~35 words", "text": "\"Overall, …\" + the 2 most important features. **No numbers.**" },
-          { "title": "Body 1 · 3–4 sentences · ~60 words", "text": "The first group of data, with key numbers and comparisons." },
-          { "title": "Body 2 · 3–4 sentences · ~60 words", "text": "The second group of data, with key numbers and comparisons." }
-        ]},
-        { "type": "tip", "text": "**No conclusion.** The overview does that job. Many students write \"In conclusion…\" at the end and repeat the overview: that wastes time." },
-        { "type": "p", "text": "Tap any coloured part of this model answer to see what it is doing:" },
-        { "type": "annotated", "ref": "energy-mix",
-          "tags": {
-            "para": { "label": "Paraphrase", "explain": "The title's words changed: 'shows' → 'compares', 'from…to' → 'between…and'." },
-            "ov": { "label": "Overview signal", "explain": "'Overall' tells the examiner: this is the overview." },
-            "key": { "label": "Main feature", "explain": "A big trend described WITHOUT numbers." },
-            "trend": { "label": "Trend language", "explain": "Verb (+ adverb) describing the change." },
-            "data": { "label": "Data", "explain": "Key numbers that support the description. Not every number — the important ones." },
-            "cmp": { "label": "Comparison", "explain": "Comparing two items earns marks for 'key features'." },
-            "link": { "label": "Linking", "explain": "Connects ideas: while, by contrast, meanwhile, however." }
-          },
-          "parts": [
-            { "label": "Introduction", "segs": [["The line graph ", ""], ["compares", "para"], [" the amount of electricity generated from coal, gas and solar power in Country X ", ""], ["between 2000 and 2020", "para"], [".", ""]] },
-            { "label": "Overview", "segs": [["Overall", "ov"], [", ", ""], ["coal generation fell considerably", "key"], [" ", ""], ["while", "link"], [" ", ""], ["solar power rose dramatically", "key"], [", and by the end of the period ", ""], ["solar had overtaken both other sources", "key"], [" to become the largest. Gas, ", ""], ["by contrast", "link"], [", remained relatively stable.", ""]] },
-            { "label": "Body 1", "segs": [["In 2000, coal was by far the dominant source, producing ", ""], ["120 TWh", "data"], [", ", ""], ["compared with 40 TWh from gas", "cmp"], [". Coal generation ", ""], ["peaked at", "trend"], [" ", ""], ["125 TWh in 2005", "data"], [" before ", ""], ["plummeting", "trend"], [" to just ", ""], ["55 TWh in 2020", "data"], [". Gas, ", ""], ["meanwhile", "link"], [", ", ""], ["rose gradually", "trend"], [" to around 50 TWh in 2010 and ", ""], ["levelled off", "trend"], [" at roughly this figure for the rest of the period.", ""]] },
-            { "label": "Body 2", "segs": [["Solar power, which accounted for a negligible ", ""], ["2 TWh in 2000", "data"], [", ", ""], ["grew slowly", "trend"], [" at first, reaching 15 TWh in 2010. After this, ", ""], ["however", "link"], [", it ", ""], ["surged", "trend"], [", ", ""], ["overtaking gas", "cmp"], [" in around 2016 and coal in around 2018. By 2020, solar generated ", ""], ["85 TWh", "data"], [", ", ""], ["roughly one and a half times as much as coal", "cmp"], [".", ""]] }
+        {
+          "type": "p",
+          "text": "Use the same 4 paragraphs for **every** Task 1. You never have to think about structure again."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Introduction · 1 sentence · ~25 words",
+              "text": "Paraphrase the title: what the chart shows, where, and when."
+            },
+            {
+              "title": "Overview · 1–2 sentences · ~35 words",
+              "text": "\"Overall, …\" + the 2 most important features. **No numbers.**"
+            },
+            {
+              "title": "Body 1 · 3–4 sentences · ~60 words",
+              "text": "The first group of data, with key numbers and comparisons."
+            },
+            {
+              "title": "Body 2 · 3–4 sentences · ~60 words",
+              "text": "The second group of data, with key numbers and comparisons."
+            }
           ]
         },
-        { "type": "vi", "text": "Mở bài (1 câu, viết lại đề) → Tổng quan (2 đặc điểm chính, KHÔNG có số liệu) → Thân bài 1 → Thân bài 2 (số liệu + so sánh). Không cần kết bài — đoạn tổng quan đã làm nhiệm vụ đó." }
+        {
+          "type": "tip",
+          "text": "**No conclusion.** The overview does that job. Many students write \"In conclusion…\" at the end and repeat the overview: that wastes time."
+        },
+        {
+          "type": "p",
+          "text": "Tap any coloured part of this model answer to see what it is doing:"
+        },
+        {
+          "type": "annotated",
+          "ref": "energy-mix",
+          "tags": {
+            "para": {
+              "label": "Paraphrase",
+              "explain": "The title's words changed: 'shows' → 'compares', 'from…to' → 'between…and'."
+            },
+            "ov": {
+              "label": "Overview signal",
+              "explain": "'Overall' tells the examiner: this is the overview."
+            },
+            "key": {
+              "label": "Main feature",
+              "explain": "A big trend described WITHOUT numbers."
+            },
+            "trend": {
+              "label": "Trend language",
+              "explain": "Verb (+ adverb) describing the change."
+            },
+            "data": {
+              "label": "Data",
+              "explain": "Key numbers that support the description. Not every number — the important ones."
+            },
+            "cmp": {
+              "label": "Comparison",
+              "explain": "Comparing two items earns marks for 'key features'."
+            },
+            "link": {
+              "label": "Linking",
+              "explain": "Connects ideas: while, by contrast, meanwhile, however."
+            }
+          },
+          "parts": [
+            {
+              "label": "Introduction",
+              "segs": [
+                [
+                  "The line graph ",
+                  ""
+                ],
+                [
+                  "compares",
+                  "para"
+                ],
+                [
+                  " the amount of electricity generated from coal, gas and solar power in Country X ",
+                  ""
+                ],
+                [
+                  "between 2000 and 2020",
+                  "para"
+                ],
+                [
+                  ".",
+                  ""
+                ]
+              ]
+            },
+            {
+              "label": "Overview",
+              "segs": [
+                [
+                  "Overall",
+                  "ov"
+                ],
+                [
+                  ", ",
+                  ""
+                ],
+                [
+                  "coal generation fell considerably",
+                  "key"
+                ],
+                [
+                  " ",
+                  ""
+                ],
+                [
+                  "while",
+                  "link"
+                ],
+                [
+                  " ",
+                  ""
+                ],
+                [
+                  "solar power rose dramatically",
+                  "key"
+                ],
+                [
+                  ", and by the end of the period ",
+                  ""
+                ],
+                [
+                  "solar had overtaken both other sources",
+                  "key"
+                ],
+                [
+                  " to become the largest. Gas, ",
+                  ""
+                ],
+                [
+                  "by contrast",
+                  "link"
+                ],
+                [
+                  ", remained relatively stable.",
+                  ""
+                ]
+              ]
+            },
+            {
+              "label": "Body 1",
+              "segs": [
+                [
+                  "In 2000, coal was by far the dominant source, producing ",
+                  ""
+                ],
+                [
+                  "120 TWh",
+                  "data"
+                ],
+                [
+                  ", ",
+                  ""
+                ],
+                [
+                  "compared with 40 TWh from gas",
+                  "cmp"
+                ],
+                [
+                  ". Coal generation ",
+                  ""
+                ],
+                [
+                  "peaked at",
+                  "trend"
+                ],
+                [
+                  " ",
+                  ""
+                ],
+                [
+                  "125 TWh in 2005",
+                  "data"
+                ],
+                [
+                  " before ",
+                  ""
+                ],
+                [
+                  "plummeting",
+                  "trend"
+                ],
+                [
+                  " to just ",
+                  ""
+                ],
+                [
+                  "55 TWh in 2020",
+                  "data"
+                ],
+                [
+                  ". Gas, ",
+                  ""
+                ],
+                [
+                  "meanwhile",
+                  "link"
+                ],
+                [
+                  ", ",
+                  ""
+                ],
+                [
+                  "rose gradually",
+                  "trend"
+                ],
+                [
+                  " to around 50 TWh in 2010 and ",
+                  ""
+                ],
+                [
+                  "levelled off",
+                  "trend"
+                ],
+                [
+                  " at roughly this figure for the rest of the period.",
+                  ""
+                ]
+              ]
+            },
+            {
+              "label": "Body 2",
+              "segs": [
+                [
+                  "Solar power, which accounted for a negligible ",
+                  ""
+                ],
+                [
+                  "2 TWh in 2000",
+                  "data"
+                ],
+                [
+                  ", ",
+                  ""
+                ],
+                [
+                  "grew slowly",
+                  "trend"
+                ],
+                [
+                  " at first, reaching 15 TWh in 2010. After this, ",
+                  ""
+                ],
+                [
+                  "however",
+                  "link"
+                ],
+                [
+                  ", it ",
+                  ""
+                ],
+                [
+                  "surged",
+                  "trend"
+                ],
+                [
+                  ", ",
+                  ""
+                ],
+                [
+                  "overtaking gas",
+                  "cmp"
+                ],
+                [
+                  " in around 2016 and coal in around 2018. By 2020, solar generated ",
+                  ""
+                ],
+                [
+                  "85 TWh",
+                  "data"
+                ],
+                [
+                  ", ",
+                  ""
+                ],
+                [
+                  "roughly one and a half times as much as coal",
+                  "cmp"
+                ],
+                [
+                  ".",
+                  ""
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "vi",
+          "text": "Mở bài (1 câu, viết lại đề) → Tổng quan (2 đặc điểm chính, KHÔNG có số liệu) → Thân bài 1 → Thân bài 2 (số liệu + so sánh). Không cần kết bài — đoạn tổng quan đã làm nhiệm vụ đó."
+        }
       ]
     },
     {
@@ -58,31 +359,86 @@
       "title": "3. Introduction: paraphrase the title",
       "vi_title": "Mở bài: viết lại đề bài",
       "blocks": [
-        { "type": "p", "text": "One sentence that says what the chart shows, in **your own words**. Copied words from the question are not counted towards your 150." },
-        { "type": "template", "label": "Formula", "text": "The [line graph / bar chart / pie chart / table] [illustrates / compares / gives information about] [what is measured] in [where] [between YEAR and YEAR]." },
-        { "type": "table", "head": ["In the title", "You write"], "rows": [
-          ["shows", "illustrates · compares · gives information about · depicts"],
-          ["the number of", "how many · the figures for"],
-          ["the percentage of", "the proportion of · what percentage of"],
-          ["the amount of", "how much · the quantity of"],
-          ["from 2000 to 2020", "between 2000 and 2020 · over a 20-year period"],
-          ["in three countries", "in Australia, Japan and Vietnam (name them)"],
-          ["people", "individuals · residents · citizens"]
-        ]},
-        { "type": "good-bad", "label": "Title: The graph below shows the number of tourists visiting three cities from 2010 to 2020.",
+        {
+          "type": "p",
+          "text": "One sentence that says what the chart shows, in **your own words**. Copied words from the question are not counted towards your 150."
+        },
+        {
+          "type": "template",
+          "label": "Formula",
+          "text": "The [line graph / bar chart / pie chart / table] [illustrates / compares / gives information about] [what is measured] in [where] [between YEAR and YEAR]."
+        },
+        {
+          "type": "table",
+          "head": [
+            "In the title",
+            "You write"
+          ],
+          "rows": [
+            [
+              "shows",
+              "illustrates · compares · gives information about · depicts"
+            ],
+            [
+              "the number of",
+              "how many · the figures for"
+            ],
+            [
+              "the percentage of",
+              "the proportion of · what percentage of"
+            ],
+            [
+              "the amount of",
+              "how much · the quantity of"
+            ],
+            [
+              "from 2000 to 2020",
+              "between 2000 and 2020 · over a 20-year period"
+            ],
+            [
+              "in three countries",
+              "in Australia, Japan and Vietnam (name them)"
+            ],
+            [
+              "people",
+              "individuals · residents · citizens"
+            ]
+          ]
+        },
+        {
+          "type": "good-bad",
+          "label": "Title: The graph below shows the number of tourists visiting three cities from 2010 to 2020.",
           "bad": "The graph below shows the number of tourists visiting three cities from 2010 to 2020.",
           "good": "The line graph illustrates how many tourists visited Sydney, Melbourne and Brisbane between 2010 and 2020.",
-          "why": "Same meaning, new words, and the cities are named. Never copy 'below'." },
-        { "type": "quiz", "q": "Title: 'The chart shows the percentage of students who used public transport in 2015 and 2025.' Which is the best introduction?",
+          "why": "Same meaning, new words, and the cities are named. Never copy 'below'."
+        },
+        {
+          "type": "quiz",
+          "q": "Title: 'The chart shows the percentage of students who used public transport in 2015 and 2025.' Which is the best introduction?",
           "options": [
             "The chart shows the percentage of students who used public transport in 2015 and 2025.",
             "The bar chart compares the proportion of students who travelled by public transport in 2015 and 2025.",
             "The bar chart shows that public transport became more popular, which is good for the environment."
           ],
           "a": "The bar chart compares the proportion of students who travelled by public transport in 2015 and 2025.",
-          "why": "Option 1 is copied. Option 3 gives a trend and an opinion — the introduction only says what the chart shows." },
-        { "type": "quiz", "q": "Which verb is NOT a good replacement for 'shows' in an introduction?", "options": ["illustrates", "compares", "proves", "gives information about"], "a": "proves", "why": "A chart doesn't 'prove' anything — that's an argument word. Use neutral describing verbs." },
-        { "type": "vi", "text": "Mở bài chỉ cần 1 câu: loại biểu đồ + động từ (illustrates/compares) + nội dung + địa điểm + thời gian. Đổi từ ngữ của đề, KHÔNG chép lại. Không viết 'below'." }
+          "why": "Option 1 is copied. Option 3 gives a trend and an opinion — the introduction only says what the chart shows."
+        },
+        {
+          "type": "quiz",
+          "q": "Which verb is NOT a good replacement for 'shows' in an introduction?",
+          "options": [
+            "illustrates",
+            "compares",
+            "proves",
+            "gives information about"
+          ],
+          "a": "proves",
+          "why": "A chart doesn't 'prove' anything — that's an argument word. Use neutral describing verbs."
+        },
+        {
+          "type": "vi",
+          "text": "Mở bài chỉ cần 1 câu: loại biểu đồ + động từ (illustrates/compares) + nội dung + địa điểm + thời gian. Đổi từ ngữ của đề, KHÔNG chép lại. Không viết 'below'."
+        }
       ]
     },
     {
@@ -90,29 +446,68 @@
       "title": "4. Overview: the most important paragraph",
       "vi_title": "Tổng quan: đoạn quan trọng nhất",
       "blocks": [
-        { "type": "p", "text": "The overview gives the **big picture** in 1–2 sentences. If you leave it out, examiners usually can't give you more than **band 5** for Task Achievement — however good the rest is." },
-        { "type": "steps", "items": [
-          { "title": "Ask: what went up, and what went down overall?", "text": "Compare the start and the end, not the small changes." },
-          { "title": "Ask: what was biggest / smallest?", "text": "Which item was highest for most of the period?" },
-          { "title": "Ask: did the ranking change?", "text": "Did one item overtake another? That is almost always a main feature." },
-          { "title": "Pick the 2 strongest answers", "text": "Write them with 'Overall, …'. No numbers, no years in the middle of the period." }
-        ]},
-        { "type": "template", "label": "Formula 1", "text": "Overall, it is clear that [main feature 1], while [main feature 2]." },
-        { "type": "template", "label": "Formula 2", "text": "Overall, [X] [rose / fell] [considerably] over the period, whereas [Y] [remained stable]. In addition, [X] [overtook] [Y] to become the [largest / most popular] [category]." },
-        { "type": "good-bad", "label": "Overview for the electricity graph",
+        {
+          "type": "p",
+          "text": "The overview gives the **big picture** in 1–2 sentences. If you leave it out, examiners usually can't give you more than **band 5** for Task Achievement — however good the rest is."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Ask: what went up, and what went down overall?",
+              "text": "Compare the start and the end, not the small changes."
+            },
+            {
+              "title": "Ask: what was biggest / smallest?",
+              "text": "Which item was highest for most of the period?"
+            },
+            {
+              "title": "Ask: did the ranking change?",
+              "text": "Did one item overtake another? That is almost always a main feature."
+            },
+            {
+              "title": "Pick the 2 strongest answers",
+              "text": "Write them with 'Overall, …'. No numbers, no years in the middle of the period."
+            }
+          ]
+        },
+        {
+          "type": "template",
+          "label": "Formula 1",
+          "text": "Overall, it is clear that [main feature 1], while [main feature 2]."
+        },
+        {
+          "type": "template",
+          "label": "Formula 2",
+          "text": "Overall, [X] [rose / fell] [considerably] over the period, whereas [Y] [remained stable]. In addition, [X] [overtook] [Y] to become the [largest / most popular] [category]."
+        },
+        {
+          "type": "good-bad",
+          "label": "Overview for the electricity graph",
           "bad": "Overall, coal fell from 125 TWh to 55 TWh and solar rose from 2 TWh to 85 TWh.",
           "good": "Overall, coal generation fell considerably while solar power rose dramatically, and by 2020 solar had become the largest source.",
-          "why": "Numbers belong in the body paragraphs. The overview describes the trends in words." },
-        { "type": "quiz", "q": "Which sentence is a good overview?",
+          "why": "Numbers belong in the body paragraphs. The overview describes the trends in words."
+        },
+        {
+          "type": "quiz",
+          "q": "Which sentence is a good overview?",
           "options": [
             "In 2010, 35% of people used the bus.",
             "Overall, car use declined steadily, while cycling became considerably more popular.",
             "Overall, I think cycling is better for cities."
           ],
           "a": "Overall, car use declined steadily, while cycling became considerably more popular.",
-          "why": "Option 1 is a detail with a number. Option 3 is an opinion." },
-        { "type": "link", "text": "Practise picking overview features →", "to": "/writing1" },
-        { "type": "vi", "text": "Thiếu tổng quan thì Task Achievement thường không quá band 5. Tổng quan = 2 đặc điểm nổi bật nhất (xu hướng tăng/giảm chung, cao nhất/thấp nhất, sự thay đổi thứ hạng). Bắt đầu bằng 'Overall,' và KHÔNG đưa số liệu." }
+          "why": "Option 1 is a detail with a number. Option 3 is an opinion."
+        },
+        {
+          "type": "link",
+          "text": "Practise picking overview features →",
+          "to": "/writing1"
+        },
+        {
+          "type": "vi",
+          "text": "Thiếu tổng quan thì Task Achievement thường không quá band 5. Tổng quan = 2 đặc điểm nổi bật nhất (xu hướng tăng/giảm chung, cao nhất/thấp nhất, sự thay đổi thứ hạng). Bắt đầu bằng 'Overall,' và KHÔNG đưa số liệu."
+        }
       ]
     },
     {
@@ -120,27 +515,89 @@
       "title": "5. Body paragraphs: group, don't list",
       "vi_title": "Thân bài: nhóm số liệu, đừng liệt kê",
       "blocks": [
-        { "type": "p", "text": "The biggest mistake is going through the chart one number at a time. Instead, **put similar data together** in one paragraph and the rest in the other." },
-        { "type": "table", "head": ["How to group", "Good for", "Example"], "rows": [
-          ["By trend", "Line graphs", "Body 1: the items that fell · Body 2: the items that rose"],
-          ["By category", "Bar charts, tables", "Body 1: cars and buses · Body 2: trains and bicycles"],
-          ["By time", "One item that changes direction", "Body 1: 2000–2010 · Body 2: 2010–2020"],
-          ["By size", "Pie charts", "Body 1: the biggest shares · Body 2: the smaller ones"]
-        ]},
-        { "type": "p", "text": "Each sentence: **start point → change (trend word + number) → comparison**. Use 2–3 numbers per sentence at most." },
-        { "type": "template", "label": "Sentence frames", "text": "In [year], [X] stood at [number], compared with [number] for [Y].\n[X] then rose [steadily] to [number] in [year].\n[X] peaked at [number] in [year] before [falling sharply] to [number].\nBy contrast, [Y] remained stable at around [number].\nBy [year], [X] had overtaken [Y], reaching [number]." },
-        { "type": "table", "head": ["Sentence style", "Example"], "rows": [
-          ["Subject + verb + adverb", "Coal generation **fell sharply** to 55 TWh."],
-          ["There was + adjective + noun", "**There was a sharp fall** in coal generation, to 55 TWh."],
-          ["Subject + saw / experienced", "Coal generation **saw a sharp fall** to 55 TWh."],
-          ["…, before + V-ing", "Coal peaked at 125 TWh **before plummeting** to 55 TWh."]
-        ]},
-        { "type": "tip", "text": "Mixing these styles is how you show **grammatical range** (one of the 4 criteria)." },
-        { "type": "good-bad", "label": "Listing vs grouping",
+        {
+          "type": "p",
+          "text": "The biggest mistake is going through the chart one number at a time. Instead, **put similar data together** in one paragraph and the rest in the other."
+        },
+        {
+          "type": "table",
+          "head": [
+            "How to group",
+            "Good for",
+            "Example"
+          ],
+          "rows": [
+            [
+              "By trend",
+              "Line graphs",
+              "Body 1: the items that fell · Body 2: the items that rose"
+            ],
+            [
+              "By category",
+              "Bar charts, tables",
+              "Body 1: cars and buses · Body 2: trains and bicycles"
+            ],
+            [
+              "By time",
+              "One item that changes direction",
+              "Body 1: 2000–2010 · Body 2: 2010–2020"
+            ],
+            [
+              "By size",
+              "Pie charts",
+              "Body 1: the biggest shares · Body 2: the smaller ones"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Each sentence: **start point → change (trend word + number) → comparison**. Use 2–3 numbers per sentence at most."
+        },
+        {
+          "type": "template",
+          "label": "Sentence frames",
+          "text": "In [year], [X] stood at [number], compared with [number] for [Y].\n[X] then rose [steadily] to [number] in [year].\n[X] peaked at [number] in [year] before [falling sharply] to [number].\nBy contrast, [Y] remained stable at around [number].\nBy [year], [X] had overtaken [Y], reaching [number]."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Sentence style",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Subject + verb + adverb",
+              "Coal generation **fell sharply** to 55 TWh."
+            ],
+            [
+              "There was + adjective + noun",
+              "**There was a sharp fall** in coal generation, to 55 TWh."
+            ],
+            [
+              "Subject + saw / experienced",
+              "Coal generation **saw a sharp fall** to 55 TWh."
+            ],
+            [
+              "…, before + V-ing",
+              "Coal peaked at 125 TWh **before plummeting** to 55 TWh."
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mixing these styles is how you show **grammatical range** (one of the 4 criteria)."
+        },
+        {
+          "type": "good-bad",
+          "label": "Listing vs grouping",
           "bad": "In 2000 coal was 120. In 2005 coal was 125. In 2010 coal was 110. In 2015 coal was 80. In 2020 coal was 55.",
           "good": "Coal generation peaked at 125 TWh in 2005 before plummeting to just 55 TWh in 2020, less than half its peak.",
-          "why": "One sentence with a trend, two key numbers and a comparison says more than five sentences of numbers." },
-        { "type": "vi", "text": "Thân bài: nhóm các số liệu giống nhau (cùng tăng, cùng giảm, cùng loại) vào một đoạn. Mỗi câu: điểm bắt đầu → thay đổi (từ chỉ xu hướng + số liệu) → so sánh. Chỉ chọn số liệu quan trọng, đừng liệt kê tất cả." }
+          "why": "One sentence with a trend, two key numbers and a comparison says more than five sentences of numbers."
+        },
+        {
+          "type": "vi",
+          "text": "Thân bài: nhóm các số liệu giống nhau (cùng tăng, cùng giảm, cùng loại) vào một đoạn. Mỗi câu: điểm bắt đầu → thay đổi (từ chỉ xu hướng + số liệu) → so sánh. Chỉ chọn số liệu quan trọng, đừng liệt kê tất cả."
+        }
       ]
     },
     {
@@ -148,127 +605,728 @@
       "title": "6. Trend language, prepositions and tenses",
       "vi_title": "Từ vựng xu hướng, giới từ, thì",
       "blocks": [
-        { "type": "table", "head": ["Direction", "Verbs", "Big change"], "rows": [
-          ["↗ Up", "rise · increase · grow · climb", "surge · soar · rocket"],
-          ["↘ Down", "fall · decline · drop · decrease", "plummet · plunge"],
-          ["→ Flat", "remain stable · level off · plateau · stay at", ""],
-          ["↕ Up and down", "fluctuate (around / between … and …)", ""],
-          ["▲ Top / ▼ bottom", "peak at · reach a peak of", "hit a low of · bottom out at"]
-        ]},
-        { "type": "table", "head": ["Size of change", "Adverb", "Adjective"], "rows": [
-          ["small", "slightly · marginally", "a slight / marginal rise"],
-          ["steady", "gradually · steadily", "a gradual / steady fall"],
-          ["big", "significantly · considerably · substantially", "a significant / considerable increase"],
-          ["sudden / huge", "sharply · dramatically", "a sharp / dramatic drop"]
-        ]},
-        { "type": "table", "head": ["Preposition", "Meaning", "Example"], "rows": [
-          ["rose **to** 50%", "the final figure", "Sales rose to 50 million."],
-          ["rose **by** 10%", "the size of the change", "Sales rose by 10 million."],
-          ["a rise **of** 10%", "after a noun", "There was a rise of 10%."],
-          ["**from** 40% **to** 50%", "start → end", "It grew from 40% to 50%."],
-          ["stood **at** / peaked **at**", "a single point", "It stood at 40% in 2010."]
-        ]},
-        { "type": "quiz", "q": "Unemployment rose ___ 5% to 8%.", "options": ["from", "by", "of", "at"], "a": "from", "why": "from (start) … to (end)." },
-        { "type": "quiz", "q": "Sales increased ___ 20%, from 100 to 120 units.", "options": ["to", "by", "at", "of"], "a": "by", "why": "'by' gives the size of the change (+20%)." },
-        { "type": "quiz", "q": "There was a sharp increase ___ 15% in 2019.", "options": ["by", "to", "of", "at"], "a": "of", "why": "After a noun (an increase), use 'of'." },
-        { "type": "table", "head": ["Time in the chart", "Tense", "Example"], "rows": [
-          ["Past years (2000–2020)", "Past simple", "Coal **fell** to 55 TWh."],
-          ["By a past year", "Past perfect", "By 2020, solar **had overtaken** coal."],
-          ["Future / projection (2030)", "be expected / projected to", "Solar **is projected to reach** 120 TWh by 2030."],
-          ["No time given", "Present simple", "Cars **account for** 40% of journeys."]
-        ]},
-        { "type": "table", "head": ["Approximate", "Use"], "rows": [
-          ["approximately · roughly · around · about", "close to the number"],
-          ["just over · slightly more than", "a bit above"],
-          ["just under · nearly · almost", "a bit below"]
-        ]},
-        { "type": "vi", "text": "TO = con số cuối cùng (rose to 50%). BY = mức thay đổi (rose by 10%). OF = sau danh từ (a rise of 10%). Năm trong quá khứ → quá khứ đơn; 'By 2020' → quá khứ hoàn thành (had risen); dự báo tương lai → is expected/projected to." }
+        {
+          "type": "table",
+          "head": [
+            "Direction",
+            "Verbs",
+            "Big change"
+          ],
+          "rows": [
+            [
+              "↗ Up",
+              "rise · increase · grow · climb",
+              "surge · soar · rocket"
+            ],
+            [
+              "↘ Down",
+              "fall · decline · drop · decrease",
+              "plummet · plunge"
+            ],
+            [
+              "→ Flat",
+              "remain stable · level off · plateau · stay at",
+              ""
+            ],
+            [
+              "↕ Up and down",
+              "fluctuate (around / between … and …)",
+              ""
+            ],
+            [
+              "▲ Top / ▼ bottom",
+              "peak at · reach a peak of",
+              "hit a low of · bottom out at"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Size of change",
+            "Adverb",
+            "Adjective"
+          ],
+          "rows": [
+            [
+              "small",
+              "slightly · marginally",
+              "a slight / marginal rise"
+            ],
+            [
+              "steady",
+              "gradually · steadily",
+              "a gradual / steady fall"
+            ],
+            [
+              "big",
+              "significantly · considerably · substantially",
+              "a significant / considerable increase"
+            ],
+            [
+              "sudden / huge",
+              "sharply · dramatically",
+              "a sharp / dramatic drop"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Preposition",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "rose **to** 50%",
+              "the final figure",
+              "Sales rose to 50 million."
+            ],
+            [
+              "rose **by** 10%",
+              "the size of the change",
+              "Sales rose by 10 million."
+            ],
+            [
+              "a rise **of** 10%",
+              "after a noun",
+              "There was a rise of 10%."
+            ],
+            [
+              "**from** 40% **to** 50%",
+              "start → end",
+              "It grew from 40% to 50%."
+            ],
+            [
+              "stood **at** / peaked **at**",
+              "a single point",
+              "It stood at 40% in 2010."
+            ]
+          ]
+        },
+        {
+          "type": "quiz",
+          "q": "Unemployment rose ___ 5% to 8%.",
+          "options": [
+            "from",
+            "by",
+            "of",
+            "at"
+          ],
+          "a": "from",
+          "why": "from (start) … to (end)."
+        },
+        {
+          "type": "quiz",
+          "q": "Sales increased ___ 20%, from 100 to 120 units.",
+          "options": [
+            "to",
+            "by",
+            "at",
+            "of"
+          ],
+          "a": "by",
+          "why": "'by' gives the size of the change (+20%)."
+        },
+        {
+          "type": "quiz",
+          "q": "There was a sharp increase ___ 15% in 2019.",
+          "options": [
+            "by",
+            "to",
+            "of",
+            "at"
+          ],
+          "a": "of",
+          "why": "After a noun (an increase), use 'of'."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Time in the chart",
+            "Tense",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Past years (2000–2020)",
+              "Past simple",
+              "Coal **fell** to 55 TWh."
+            ],
+            [
+              "By a past year",
+              "Past perfect",
+              "By 2020, solar **had overtaken** coal."
+            ],
+            [
+              "Future / projection (2030)",
+              "be expected / projected to",
+              "Solar **is projected to reach** 120 TWh by 2030."
+            ],
+            [
+              "No time given",
+              "Present simple",
+              "Cars **account for** 40% of journeys."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Approximate",
+            "Use"
+          ],
+          "rows": [
+            [
+              "approximately · roughly · around · about",
+              "close to the number"
+            ],
+            [
+              "just over · slightly more than",
+              "a bit above"
+            ],
+            [
+              "just under · nearly · almost",
+              "a bit below"
+            ]
+          ]
+        },
+        {
+          "type": "vi",
+          "text": "TO = con số cuối cùng (rose to 50%). BY = mức thay đổi (rose by 10%). OF = sau danh từ (a rise of 10%). Năm trong quá khứ → quá khứ đơn; 'By 2020' → quá khứ hoàn thành (had risen); dự báo tương lai → is expected/projected to."
+        }
+      ]
+    },
+    {
+      "id": "size-of-change",
+      "title": "7. Size of change, fractions and verb forms",
+      "vi_title": "Mức độ thay đổi, phân số và dạng động từ",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Examiners reward **precise** language: not just *increased*, but *increased slightly* or *increased substantially*. Learn the scale from small to large."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "Adjective (+ noun)",
+            "Adverb (+ verb)"
+          ],
+          "rows": [
+            [
+              "Small",
+              "minimal · marginal · slight · small",
+              "minimally · marginally · slightly"
+            ],
+            [
+              "Medium",
+              "moderate",
+              "moderately"
+            ],
+            [
+              "Large",
+              "considerable · noticeable · significant · large",
+              "considerably · noticeably · significantly"
+            ],
+            [
+              "Very large",
+              "substantial · great · steep · sizeable",
+              "substantially · steeply · greatly"
+            ]
+          ]
+        },
+        {
+          "type": "template",
+          "label": "Two ways to say it",
+          "text": "There was a [slight / significant / steep] increase in the number of visitors.\nThe number of visitors increased [slightly / significantly / steeply]."
+        },
+        {
+          "type": "tip",
+          "text": "**Careful:** *small* and *large* have no adverb for this meaning. Don't write \"increased small\" or \"increased largely\" (*largely* means *mostly*). Use **slightly** or **considerably**."
+        },
+        {
+          "type": "quiz",
+          "q": "The number of visitors increased ___. (from 1,000 to 1,020)",
+          "options": [
+            "marginally",
+            "substantially",
+            "largely",
+            "small"
+          ],
+          "a": "marginally",
+          "why": "A 2% change is tiny → marginally / slightly. 'largely' and 'small' are not correct here."
+        },
+        {
+          "type": "quiz",
+          "q": "There was a ___ rise in house prices, from $400,000 to $700,000.",
+          "options": [
+            "substantial",
+            "substantially",
+            "marginal",
+            "moderately"
+          ],
+          "a": "substantial",
+          "why": "Before a noun (a … rise) use the adjective. +75% is a very large change."
+        },
+        {
+          "type": "p",
+          "text": "**Fractions sound more natural than exact percentages**, especially in the overview and when you compare:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Percentage",
+            "Fraction / phrase"
+          ],
+          "rows": [
+            [
+              "10%",
+              "one in ten"
+            ],
+            [
+              "20%",
+              "a fifth · one in five"
+            ],
+            [
+              "25%",
+              "a quarter"
+            ],
+            [
+              "33–34%",
+              "(roughly) a third · one-third"
+            ],
+            [
+              "50%",
+              "half"
+            ],
+            [
+              "66%",
+              "two-thirds"
+            ],
+            [
+              "75%",
+              "three-quarters"
+            ],
+            [
+              "48%",
+              "just under half · nearly half"
+            ],
+            [
+              "52%",
+              "just over half · a slight majority"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "label": "Example",
+          "text": "The price of avocados rose from £1.00 to £1.34 between 2010 and 2015, an increase of **roughly one-third**. (around · roughly · approximately)"
+        },
+        {
+          "type": "quiz",
+          "q": "Peanut butter rose from £1.50 to £3. The price ___.",
+          "options": [
+            "doubled",
+            "rose by a third",
+            "rose by half",
+            "tripled"
+          ],
+          "a": "doubled",
+          "why": "£1.50 × 2 = £3 → it doubled (a 100% increase)."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Base",
+            "Past simple",
+            "Past participle (had…)"
+          ],
+          "rows": [
+            [
+              "rise",
+              "**rose**",
+              "risen"
+            ],
+            [
+              "fall",
+              "**fell**",
+              "fallen"
+            ],
+            [
+              "grow",
+              "**grew**",
+              "grown"
+            ],
+            [
+              "go up / go down",
+              "**went** up / down",
+              "gone up / down"
+            ],
+            [
+              "shoot up",
+              "**shot** up",
+              "shot up"
+            ],
+            [
+              "increase · decrease · climb · decline · drop · jump",
+              "increased · decreased · climbed · declined · **dropped** · jumped",
+              "(same as past)"
+            ],
+            [
+              "level off · level out",
+              "**levelled** off (UK/AU spelling: double l)",
+              "levelled off"
+            ],
+            [
+              "plateau",
+              "plateaued",
+              "plateaued"
+            ]
+          ]
+        },
+        {
+          "type": "good-bad",
+          "label": "'reduce' needs an object",
+          "bad": "The price of petrol reduced in 2010.",
+          "good": "The price of petrol fell in 2010. / The government reduced fuel taxes.",
+          "why": "**reduce** = make something smaller (someone reduces something). For the number itself, use fall / drop / decrease / decline."
+        },
+        {
+          "type": "quiz",
+          "q": "Between 2015 and 2020, unemployment ___ sharply.",
+          "options": [
+            "rised",
+            "rose",
+            "risen",
+            "was rose"
+          ],
+          "a": "rose",
+          "why": "rise → rose → risen. 'rised' doesn't exist."
+        },
+        {
+          "type": "table",
+          "head": [
+            "No change",
+            "Example"
+          ],
+          "rows": [
+            [
+              "stayed the same",
+              "Between 1990 and 2000, the price of petrol stayed the same."
+            ],
+            [
+              "remained (stable) at",
+              "… remained at 115 USD."
+            ],
+            [
+              "levelled out / levelled off at",
+              "… levelled out at 115 USD."
+            ],
+            [
+              "plateaued (at)",
+              "… plateaued at 115 USD."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Two lines",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "converge",
+              "move closer together",
+              "The two lines converged in 2015, when both stood at 40%."
+            ],
+            [
+              "diverge",
+              "move further apart",
+              "After 2015, the figures diverged sharply."
+            ]
+          ]
+        },
+        {
+          "type": "vi",
+          "text": "Mức độ từ nhỏ đến lớn: slight/marginal → moderate → considerable/significant → substantial/steep. Tính từ đi với danh từ (a slight rise), trạng từ đi với động từ (rose slightly). Không viết 'increased small/largely'. Dùng phân số: 34% ≈ roughly one-third. Động từ bất quy tắc: rise-rose-risen, fall-fell-fallen, go-went, shoot-shot. 'reduce' phải có tân ngữ — giá cả tự giảm thì dùng 'fell'. converge = hội tụ (gần nhau lại), diverge = tách xa nhau."
+        }
       ]
     },
     {
       "id": "comparisons",
-      "title": "7. Comparison language",
+      "title": "8. Comparison language",
       "vi_title": "Ngôn ngữ so sánh",
       "blocks": [
-        { "type": "table", "head": ["Pattern", "Example"], "rows": [
-          ["twice / three times as many … as", "Twice as many students cycled in 2020 as in 2010."],
-          ["twice / half as much … as", "Solar produced half as much electricity as coal."],
-          ["X times higher than", "Car use was nine times higher than cycling."],
-          ["X% higher / lower than", "Weekday use was 70% higher than in 2012."],
-          ["the highest · the lowest · the largest share", "The car was the most popular option."],
-          ["overtook · surpassed", "Solar overtook coal in 2018."],
-          ["followed by", "The car was the most common (45%), followed by the bus (20%)."],
-          ["respectively", "Sales were 20 and 35 units respectively."],
-          ["while · whereas · by contrast", "Coal fell, whereas solar rose."]
-        ]},
-        { "type": "good-bad", "label": "Very common mistake",
+        {
+          "type": "table",
+          "head": [
+            "Pattern",
+            "Example"
+          ],
+          "rows": [
+            [
+              "twice / three times as many … as",
+              "Twice as many students cycled in 2020 as in 2010."
+            ],
+            [
+              "twice / half as much … as",
+              "Solar produced half as much electricity as coal."
+            ],
+            [
+              "X times higher than",
+              "Car use was nine times higher than cycling."
+            ],
+            [
+              "X% higher / lower than",
+              "Weekday use was 70% higher than in 2012."
+            ],
+            [
+              "the highest · the lowest · the largest share",
+              "The car was the most popular option."
+            ],
+            [
+              "overtook · surpassed",
+              "Solar overtook coal in 2018."
+            ],
+            [
+              "followed by",
+              "The car was the most common (45%), followed by the bus (20%)."
+            ],
+            [
+              "respectively",
+              "Sales were 20 and 35 units respectively."
+            ],
+            [
+              "while · whereas · by contrast",
+              "Coal fell, whereas solar rose."
+            ]
+          ]
+        },
+        {
+          "type": "good-bad",
+          "label": "Very common mistake",
           "bad": "Solar produced two times more than coal.",
           "good": "Solar produced twice as much electricity as coal.",
-          "why": "Use 'twice as much/many … as'. Countable nouns (people, cars) → many / fewer / the number of. Uncountable (electricity, money) → much / less / the amount of." },
-        { "type": "quiz", "q": "In 2020, 28% of students took the train and 14% took the bus. The train was ___ the bus.", "options": ["twice as popular as", "two times more popular than", "the double of", "twice popular than"], "a": "twice as popular as", "why": "twice as + adjective + as." },
-        { "type": "quiz", "q": "There were ___ cars in 2020 than in 2010.", "options": ["fewer", "less", "lower", "smaller"], "a": "fewer", "why": "Cars are countable → fewer. (Less is for uncountable: less electricity.)" },
-        { "type": "tip", "text": "**percent** comes after a number (45 percent / 45%). **percentage** is a noun (the percentage of students)." },
-        { "type": "vi", "text": "So sánh gấp đôi: 'twice as many/much … as' — KHÔNG viết 'two times more than'. Danh từ đếm được (people, cars): many, fewer, the number of. Không đếm được (electricity, money): much, less, the amount of." }
+          "why": "Use 'twice as much/many … as'. Countable nouns (people, cars) → many / fewer / the number of. Uncountable (electricity, money) → much / less / the amount of."
+        },
+        {
+          "type": "quiz",
+          "q": "In 2020, 28% of students took the train and 14% took the bus. The train was ___ the bus.",
+          "options": [
+            "twice as popular as",
+            "two times more popular than",
+            "the double of",
+            "twice popular than"
+          ],
+          "a": "twice as popular as",
+          "why": "twice as + adjective + as."
+        },
+        {
+          "type": "quiz",
+          "q": "There were ___ cars in 2020 than in 2010.",
+          "options": [
+            "fewer",
+            "less",
+            "lower",
+            "smaller"
+          ],
+          "a": "fewer",
+          "why": "Cars are countable → fewer. (Less is for uncountable: less electricity.)"
+        },
+        {
+          "type": "tip",
+          "text": "**percent** comes after a number (45 percent / 45%). **percentage** is a noun (the percentage of students)."
+        },
+        {
+          "type": "vi",
+          "text": "So sánh gấp đôi: 'twice as many/much … as' — KHÔNG viết 'two times more than'. Danh từ đếm được (people, cars): many, fewer, the number of. Không đếm được (electricity, money): much, less, the amount of."
+        }
       ]
     },
     {
       "id": "chart-types",
-      "title": "8. Other chart types: pie, table, process, map",
+      "title": "9. Other chart types: pie, table, process, map",
       "vi_title": "Các dạng biểu đồ khác",
       "blocks": [
-        { "type": "p", "text": "The 4-paragraph structure stays the same. Only the **overview focus** and **language** change." },
-        { "type": "table", "head": ["Type", "Overview focus", "Key language"], "rows": [
-          ["Pie chart", "The largest and smallest shares; how the shares changed", "accounted for · made up · constituted · the largest share · a quarter · a third · just under half"],
-          ["Table", "Highest / lowest; the overall pattern", "Pick 6–8 key numbers only. Group rows or columns."],
-          ["Process diagram", "How many stages; where it begins and ends", "Passive voice (is collected, is heated) · First, … Next, … After that, … Finally, …"],
-          ["Map", "The main changes: more developed, more residential, trees removed", "was built · was demolished · was replaced by · was converted into · was expanded"]
-        ]},
-        { "type": "template", "label": "Process overview", "text": "Overall, there are [number] main stages in the process, beginning with [first stage] and ending with [last stage]." },
-        { "type": "template", "label": "Map overview", "text": "Overall, the area became considerably more [developed / residential], with [the main changes] and the removal of [what disappeared]." },
-        { "type": "template", "label": "Pie chart overview", "text": "Overall, [X] accounted for the largest share in both years, while the proportion of [Y] [rose / fell] significantly." },
-        { "type": "quiz", "q": "In a process diagram, which sentence is best?", "options": ["The workers collect the cans.", "The cans are collected.", "Collecting the cans happens."], "a": "The cans are collected.", "why": "Processes focus on what happens to the object, so use the passive voice." },
-        { "type": "vi", "text": "Cấu trúc 4 đoạn giữ nguyên. Biểu đồ tròn: tỷ lệ (accounted for, made up). Bảng: chỉ chọn số liệu nổi bật. Quy trình: dùng câu bị động + từ nối thứ tự (First, Next, Finally). Bản đồ: dùng bị động để mô tả thay đổi (was built, was replaced by)." }
+        {
+          "type": "p",
+          "text": "The 4-paragraph structure stays the same. Only the **overview focus** and **language** change."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Type",
+            "Overview focus",
+            "Key language"
+          ],
+          "rows": [
+            [
+              "Pie chart",
+              "The largest and smallest shares; how the shares changed",
+              "accounted for · made up · constituted · the largest share · a quarter · a third · just under half"
+            ],
+            [
+              "Table",
+              "Highest / lowest; the overall pattern",
+              "Pick 6–8 key numbers only. Group rows or columns."
+            ],
+            [
+              "Process diagram",
+              "How many stages; where it begins and ends",
+              "Passive voice (is collected, is heated) · First, … Next, … After that, … Finally, …"
+            ],
+            [
+              "Map",
+              "The main changes: more developed, more residential, trees removed",
+              "was built · was demolished · was replaced by · was converted into · was expanded"
+            ]
+          ]
+        },
+        {
+          "type": "template",
+          "label": "Process overview",
+          "text": "Overall, there are [number] main stages in the process, beginning with [first stage] and ending with [last stage]."
+        },
+        {
+          "type": "template",
+          "label": "Map overview",
+          "text": "Overall, the area became considerably more [developed / residential], with [the main changes] and the removal of [what disappeared]."
+        },
+        {
+          "type": "template",
+          "label": "Pie chart overview",
+          "text": "Overall, [X] accounted for the largest share in both years, while the proportion of [Y] [rose / fell] significantly."
+        },
+        {
+          "type": "quiz",
+          "q": "In a process diagram, which sentence is best?",
+          "options": [
+            "The workers collect the cans.",
+            "The cans are collected.",
+            "Collecting the cans happens."
+          ],
+          "a": "The cans are collected.",
+          "why": "Processes focus on what happens to the object, so use the passive voice."
+        },
+        {
+          "type": "vi",
+          "text": "Cấu trúc 4 đoạn giữ nguyên. Biểu đồ tròn: tỷ lệ (accounted for, made up). Bảng: chỉ chọn số liệu nổi bật. Quy trình: dùng câu bị động + từ nối thứ tự (First, Next, Finally). Bản đồ: dùng bị động để mô tả thay đổi (was built, was replaced by)."
+        }
       ]
     },
     {
       "id": "mistakes",
-      "title": "9. The most common mistakes",
+      "title": "10. The most common mistakes",
       "vi_title": "Những lỗi phổ biến nhất",
       "blocks": [
-        { "type": "good-bad", "label": "Giving reasons or opinions", "bad": "Coal fell because the government wanted cleaner energy, which is good.", "good": "Coal generation fell considerably, from 125 TWh to 55 TWh.", "why": "Only describe. You cannot know the reasons from the chart." },
-        { "type": "good-bad", "label": "Subject–verb agreement", "bad": "The number of students are increasing.", "good": "The number of students is increasing.", "why": "'The number of …' is singular. (But 'A number of students are…' is plural.)" },
-        { "type": "good-bad", "label": "Singular subject + verb", "bad": "The graph show the amount of electricity…", "good": "The graph shows the amount of electricity…", "why": "Add -s after a singular subject in the present simple." },
-        { "type": "good-bad", "label": "Increase of / by / to", "bad": "Sales increased of 10%.", "good": "Sales increased by 10%. / There was an increase of 10%.", "why": "Verb + by; noun + of." },
-        { "type": "good-bad", "label": "Missing plural -s", "bad": "three source · in the last five year", "good": "three sources · in the last five years", "why": "Numbers above one need a plural noun." },
-        { "type": "good-bad", "label": "Articles", "bad": "Proportion of students who cycled rose.", "good": "The proportion of students who cycled rose.", "why": "'the proportion / number / percentage / amount of …' needs 'the'." },
-        { "type": "good-bad", "label": "Contractions and informal words", "bad": "It didn't change a lot.", "good": "It remained relatively stable.", "why": "No contractions; choose academic trend language." },
-        { "type": "vi", "text": "Lỗi hay gặp: giải thích nguyên nhân/nêu ý kiến; 'The number of … are' (đúng: is); quên -s (The graph shows, three sources); nhầm giới từ by/to/of; thiếu 'the' trước 'proportion/number of'; viết tắt (didn't)." }
+        {
+          "type": "good-bad",
+          "label": "Giving reasons or opinions",
+          "bad": "Coal fell because the government wanted cleaner energy, which is good.",
+          "good": "Coal generation fell considerably, from 125 TWh to 55 TWh.",
+          "why": "Only describe. You cannot know the reasons from the chart."
+        },
+        {
+          "type": "good-bad",
+          "label": "Subject–verb agreement",
+          "bad": "The number of students are increasing.",
+          "good": "The number of students is increasing.",
+          "why": "'The number of …' is singular. (But 'A number of students are…' is plural.)"
+        },
+        {
+          "type": "good-bad",
+          "label": "Singular subject + verb",
+          "bad": "The graph show the amount of electricity…",
+          "good": "The graph shows the amount of electricity…",
+          "why": "Add -s after a singular subject in the present simple."
+        },
+        {
+          "type": "good-bad",
+          "label": "Increase of / by / to",
+          "bad": "Sales increased of 10%.",
+          "good": "Sales increased by 10%. / There was an increase of 10%.",
+          "why": "Verb + by; noun + of."
+        },
+        {
+          "type": "good-bad",
+          "label": "Missing plural -s",
+          "bad": "three source · in the last five year",
+          "good": "three sources · in the last five years",
+          "why": "Numbers above one need a plural noun."
+        },
+        {
+          "type": "good-bad",
+          "label": "Articles",
+          "bad": "Proportion of students who cycled rose.",
+          "good": "The proportion of students who cycled rose.",
+          "why": "'the proportion / number / percentage / amount of …' needs 'the'."
+        },
+        {
+          "type": "good-bad",
+          "label": "Contractions and informal words",
+          "bad": "It didn't change a lot.",
+          "good": "It remained relatively stable.",
+          "why": "No contractions; choose academic trend language."
+        },
+        {
+          "type": "vi",
+          "text": "Lỗi hay gặp: giải thích nguyên nhân/nêu ý kiến; 'The number of … are' (đúng: is); quên -s (The graph shows, three sources); nhầm giới từ by/to/of; thiếu 'the' trước 'proportion/number of'; viết tắt (didn't)."
+        }
       ]
     },
     {
       "id": "checklist",
-      "title": "10. Your 20-minute plan and checklist",
+      "title": "11. Your 20-minute plan and checklist",
       "vi_title": "Kế hoạch 20 phút và danh sách kiểm tra",
       "blocks": [
-        { "type": "steps", "items": [
-          { "title": "Minutes 0–3: Analyse", "text": "What is measured? Units? Time period? Circle the biggest changes and the highest/lowest items. Decide your 2 overview features and how to group the body." },
-          { "title": "Minutes 3–6: Introduction + overview", "text": "Paraphrase the title. Write the overview with 'Overall'." },
-          { "title": "Minutes 6–16: Body 1 and Body 2", "text": "Key numbers, trend words, comparisons, linking." },
-          { "title": "Minutes 16–20: Check", "text": "Use the checklist below." }
-        ]},
-        { "type": "checklist", "items": [
-          "My introduction paraphrases the title (no copied phrases)",
-          "I have an overview starting with 'Overall' — with no numbers",
-          "Each body paragraph groups similar data",
-          "I included key numbers with the correct units (%, TWh, million)",
-          "I used comparisons (twice as many as, overtook, whereas)",
-          "Prepositions: rose to / by, from … to, peaked at",
-          "Subject–verb agreement and plural -s",
-          "No reasons, opinions or contractions",
-          "Around 160–190 words"
-        ]},
-        { "type": "link", "text": "Try a full Task 1 drill now →", "to": "/writing1" },
-        { "type": "vi", "text": "3 phút phân tích → 3 phút viết mở bài + tổng quan → 10 phút thân bài → 4 phút kiểm tra lỗi. Luôn kiểm tra: có tổng quan, không chép đề, đúng giới từ, đúng số ít/số nhiều, không nêu ý kiến." }
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Minutes 0–3: Analyse",
+              "text": "What is measured? Units? Time period? Circle the biggest changes and the highest/lowest items. Decide your 2 overview features and how to group the body."
+            },
+            {
+              "title": "Minutes 3–6: Introduction + overview",
+              "text": "Paraphrase the title. Write the overview with 'Overall'."
+            },
+            {
+              "title": "Minutes 6–16: Body 1 and Body 2",
+              "text": "Key numbers, trend words, comparisons, linking."
+            },
+            {
+              "title": "Minutes 16–20: Check",
+              "text": "Use the checklist below."
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "My introduction paraphrases the title (no copied phrases)",
+            "I have an overview starting with 'Overall' — with no numbers",
+            "Each body paragraph groups similar data",
+            "I included key numbers with the correct units (%, TWh, million)",
+            "I used comparisons (twice as many as, overtook, whereas)",
+            "Prepositions: rose to / by, from … to, peaked at",
+            "Subject–verb agreement and plural -s",
+            "No reasons, opinions or contractions",
+            "Around 160–190 words"
+          ]
+        },
+        {
+          "type": "link",
+          "text": "Try a full Task 1 drill now →",
+          "to": "/writing1"
+        },
+        {
+          "type": "vi",
+          "text": "3 phút phân tích → 3 phút viết mở bài + tổng quan → 10 phút thân bài → 4 phút kiểm tra lỗi. Luôn kiểm tra: có tổng quan, không chép đề, đúng giới từ, đúng số ít/số nhiều, không nêu ý kiến."
+        }
       ]
     }
   ]
