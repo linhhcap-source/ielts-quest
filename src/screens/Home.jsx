@@ -3,6 +3,7 @@ import { useStore, getWords, levelInfo, liveStreak, questDone } from '../lib/sto
 import { reviewQueue, dueWords, newWordsToday, stats, DRILLS, todaysDrill, MINIS, todaysMini } from '../lib/quest';
 import { weekStart } from '../lib/srs';
 import { weekWords, BOSS_XP } from './Quiz';
+import { nextUnit, unitsDone, UNITS } from '../lib/coach';
 import { today } from '../lib/srs';
 import { go } from '../lib/router';
 import { WordDetail } from '../components/ui';
@@ -24,6 +25,8 @@ export default function Home() {
   const queueLen = reviewQueue(words, s).length;
   const playedToday = s.streak.last === today();
   const drill = todaysDrill();
+  const coachNext = nextUnit(s);
+  const coachDone = unitsDone(s);
   const mini = todaysMini();
   const bossWon = s.boss?.[weekStart()]?.won;
   const weekCount = weekWords(s).length;
@@ -35,7 +38,9 @@ export default function Home() {
       to: '/play/flash?mode=quest', done: done.review || queueLen === 0,
     },
     { id: 'match', ...MINIS[mini], title: `Mini game: ${MINIS[mini].title}`, done: done.match },
-    { id: 'drill', ...DRILLS[drill], title: `Format drill: ${DRILLS[drill].title}`, done: done.drill },
+    coachNext
+      ? { id: 'drill', icon: '🎓', title: `Writing lesson: ${coachNext.title}`, sub: `${coachNext.minutes} min · lesson ${UNITS.indexOf(coachNext) + 1} of ${UNITS.length} · learn step by step`, to: `/coach?u=${coachNext.id}`, done: done.drill }
+      : { id: 'drill', ...DRILLS[drill], title: `Format drill: ${DRILLS[drill].title}`, done: done.drill },
   ];
   const doneCount = tasks.filter((t) => t.done).length;
   const next = tasks.find((t) => !t.done);
@@ -91,6 +96,16 @@ export default function Home() {
         </ol>
         {next && <button className="btn primary block" onClick={() => go(next.to)}>Start: {next.title}</button>}
       </section>
+
+      <button className="card coach-home" onClick={() => go(coachNext ? `/coach?u=${coachNext.id}` : '/coach')}>
+        <span className="guide-icon" aria-hidden>🎓</span>
+        <span className="grow">
+          <b>Writing Coach</b>
+          <span className="muted small block">{coachNext ? `Next: ${coachNext.title}` : 'Course complete. Review any lesson'}</span>
+          <span className="bar"><span style={{ width: `${(coachDone / UNITS.length) * 100}%` }} /></span>
+        </span>
+        <span className="small muted">{coachDone}/{UNITS.length}</span>
+      </button>
 
       {weekCount >= 8 && (
         <button className={`card boss-card ${bossWon ? 'won' : ''}`} onClick={() => go('/play/quiz?type=boss')}>

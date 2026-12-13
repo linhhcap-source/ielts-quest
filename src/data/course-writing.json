@@ -1,0 +1,1811 @@
+{
+ "charts": {
+  "tourists": {
+   "id": "tourists",
+   "kind": "line",
+   "title": "Tourists in three cities",
+   "caption": "Number of tourists visiting three Australian cities, 2010–2020 (millions)",
+   "unit": "million",
+   "x": [
+    "2010",
+    "2012",
+    "2014",
+    "2016",
+    "2018",
+    "2020"
+   ],
+   "series": [
+    {
+     "name": "Sydney",
+     "values": [
+      2.5,
+      2.8,
+      3.2,
+      3.6,
+      4.0,
+      4.4
+     ]
+    },
+    {
+     "name": "Melbourne",
+     "values": [
+      1.8,
+      2.1,
+      2.6,
+      3.2,
+      3.9,
+      4.6
+     ]
+    },
+    {
+     "name": "Brisbane",
+     "values": [
+      1.5,
+      1.5,
+      1.6,
+      1.5,
+      1.6,
+      1.5
+     ]
+    }
+   ]
+  }
+ },
+ "units": [
+  {
+   "id": "t1-read",
+   "task": 1,
+   "title": "Read the chart before you write",
+   "vi_title": "Đọc biểu đồ trước khi viết",
+   "minutes": 5,
+   "goal": "Learn the 4 questions good writers ask before writing a single word.",
+   "steps": [
+    {
+     "type": "teach",
+     "title": "Don't start writing yet",
+     "text": "Most weak Task 1 answers start writing immediately and then just list numbers. Strong writers spend **2–3 minutes reading the chart first**.\n\nThey ask 4 questions:\n**1.** What is measured, and in what unit?\n**2.** What time period?\n**3.** What are the categories or lines?\n**4.** What is the biggest change or difference?",
+     "vi": "Đừng viết ngay! Dành 2–3 phút đọc biểu đồ và tự hỏi 4 câu: Đo cái gì (đơn vị)? Thời gian nào? Có những hạng mục/đường nào? Thay đổi hoặc khác biệt lớn nhất là gì?"
+    },
+    {
+     "type": "choose",
+     "chart": "energy-mix",
+     "q": "Question 1: What is measured, and in what unit?",
+     "hint": "Look at the title and the unit in brackets at the end.",
+     "options": [
+      {
+       "t": "Electricity generated, in TWh",
+       "ok": true,
+       "why": "Yes. The unit (TWh) is in brackets in the title. You'll need it for every number you write."
+      },
+      {
+       "t": "Money spent on energy",
+       "ok": false,
+       "why": "Nothing in the title mentions money."
+      },
+      {
+       "t": "The number of power stations",
+       "ok": false,
+       "why": "Read the title again: it's about electricity generated."
+      }
+     ]
+    },
+    {
+     "type": "choose",
+     "chart": "energy-mix",
+     "q": "Question 2: What time period does it cover?",
+     "hint": "Look at the labels along the bottom (the x-axis).",
+     "options": [
+      {
+       "t": "2000 to 2020, every 5 years",
+       "ok": true,
+       "why": "Right. Past years → you will write in the past simple (rose, fell)."
+      },
+      {
+       "t": "2005 only",
+       "ok": false,
+       "why": "That's just one point. Look at the first and last labels."
+      },
+      {
+       "t": "2020 to 2030",
+       "ok": false,
+       "why": "No future years are shown, so no predictions."
+      }
+     ]
+    },
+    {
+     "type": "choose",
+     "chart": "energy-mix",
+     "q": "Question 4: Which line changed the MOST overall?",
+     "hint": "Compare the start and end of each line, not the middle. How far did each one move?",
+     "options": [
+      {
+       "t": "Solar",
+       "ok": true,
+       "why": "Yes: from about 2 to 85, a rise of 83. Coal fell by 65 (from 120 to 55). Gas barely moved."
+      },
+      {
+       "t": "Coal",
+       "ok": false,
+       "why": "Coal fell a lot (120 → 55, −65), but solar changed even more (2 → 85, +83)."
+      },
+      {
+       "t": "Gas",
+       "ok": false,
+       "why": "Gas stayed around 40–52. It's the most stable line."
+      }
+     ]
+    },
+    {
+     "type": "choose",
+     "chart": "energy-mix",
+     "q": "Did the order (which source is biggest) change?",
+     "hint": "Which line is highest on the left? Which is highest on the right?",
+     "options": [
+      {
+       "t": "Yes: solar went from the smallest to the largest",
+       "ok": true,
+       "why": "Exactly. When the order changes, that is almost always a main feature for your overview."
+      },
+      {
+       "t": "No, coal was always the largest",
+       "ok": false,
+       "why": "Look at 2020: solar (85) is above coal (55)."
+      },
+      {
+       "t": "No, the order never changed",
+       "ok": false,
+       "why": "Check the right-hand side of the graph."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "title": "Why these questions matter",
+     "text": "Your answers become your report:\n\n**Questions 1–3** → your **introduction** (what, unit, when).\n**Question 4 + the order change** → your **overview** (the big picture).\nThe details → your **body paragraphs**.\n\nSo after reading the chart, you already know what to write.",
+     "vi": "Câu 1–3 → mở bài. Câu 4 + sự thay đổi thứ hạng → đoạn tổng quan. Chi tiết số liệu → thân bài."
+    },
+    {
+     "type": "recap",
+     "points": [
+      "Read for 2–3 minutes before writing.",
+      "Ask: what is measured (unit)? when? which categories? biggest change?",
+      "If the order changes (one overtakes another), that's a main feature."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1-intro",
+   "task": 1,
+   "title": "Write the introduction",
+   "vi_title": "Viết mở bài",
+   "minutes": 7,
+   "goal": "Paraphrase the title in one sentence, with a 5-piece formula.",
+   "steps": [
+    {
+     "type": "teach",
+     "title": "One sentence, five pieces",
+     "text": "The introduction says **what the chart shows**, in your own words. Just one sentence.\n\nBuild it from 5 pieces:\n**[chart type] + [verb] + [what is measured] + [where] + [when]**\n\nExample:\n**The line graph** · **compares** · **the amount of electricity generated from coal, gas and solar power** · **in Country X** · **between 2000 and 2020**.",
+     "vi": "Mở bài = 1 câu = 5 mảnh: loại biểu đồ + động từ + nội dung + địa điểm + thời gian. Viết bằng từ ngữ của bạn, không chép đề."
+    },
+    {
+     "type": "reveal",
+     "title": "Watch: turning a title into an introduction",
+     "source": "The graph below shows the amount of electricity generated from three sources in Country X from 2000 to 2020.",
+     "items": [
+      {
+       "label": "Chart type",
+       "from": "The graph below",
+       "to": "The line graph",
+       "why": "Name the exact type. Never write 'below': you're not looking at the question paper any more."
+      },
+      {
+       "label": "Verb",
+       "from": "shows",
+       "to": "compares",
+       "why": "There are three sources, so 'compares' fits. 'illustrates' or 'gives information about' are also fine."
+      },
+      {
+       "label": "What",
+       "from": "the amount of electricity generated from three sources",
+       "to": "the amount of electricity generated from coal, gas and solar power",
+       "why": "Name the categories instead of 'three sources'. That's new words and more precise."
+      },
+      {
+       "label": "Where",
+       "from": "in Country X",
+       "to": "in Country X",
+       "why": "Names of places can't be changed. That's fine."
+      },
+      {
+       "label": "When",
+       "from": "from 2000 to 2020",
+       "to": "between 2000 and 2020",
+       "why": "A simple time paraphrase. 'over a 20-year period' also works."
+      }
+     ],
+     "result": "The line graph compares the amount of electricity generated from coal, gas and solar power in Country X between 2000 and 2020."
+    },
+    {
+     "type": "teach",
+     "title": "What you can change, and what you can't",
+     "text": "**Change:** 'shows' (→ illustrates, compares) · 'the number of' (→ how many) · 'the percentage of' (→ the proportion of) · 'from… to…' (→ between… and…) · 'three cities' (→ name them).\n\n**Keep:** names of places and things, numbers, units.\n\n**Don't add:** trends or numbers. They belong in the overview and body.",
+     "vi": "ĐỔI: động từ, 'the number of', 'from…to'. GIỮ NGUYÊN: tên riêng, con số, đơn vị. KHÔNG THÊM: xu hướng hay số liệu vào mở bài."
+    },
+    {
+     "type": "build",
+     "chart": "student-transport",
+     "q": "Build the introduction for this title:",
+     "source": "The chart below shows the percentage of students using different types of transport to travel to university in 2010 and 2020.",
+     "slots": [
+      {
+       "label": "Chart type",
+       "options": [
+        {
+         "t": "The chart below",
+         "ok": false,
+         "why": "'below' copies the question. Name the chart type."
+        },
+        {
+         "t": "The bar chart",
+         "ok": true,
+         "why": "Yes, it's a bar chart."
+        },
+        {
+         "t": "The line graph",
+         "ok": false,
+         "why": "Look again: these are bars, not lines."
+        }
+       ]
+      },
+      {
+       "label": "Verb",
+       "options": [
+        {
+         "t": "compares",
+         "ok": true,
+         "why": "Good: we're comparing modes of transport and two years."
+        },
+        {
+         "t": "proves",
+         "ok": false,
+         "why": "Charts don't 'prove' anything. Use a describing verb."
+        },
+        {
+         "t": "illustrates",
+         "ok": true,
+         "why": "Good: a neutral describing verb."
+        }
+       ]
+      },
+      {
+       "label": "What",
+       "options": [
+        {
+         "t": "the percentage of students using different types of transport to travel to university",
+         "ok": false,
+         "why": "This is copied word for word from the title."
+        },
+        {
+         "t": "the proportion of students who travelled to university by car, bus, train, bicycle and on foot",
+         "ok": true,
+         "why": "New words (proportion, travelled) and the categories are named."
+        },
+        {
+         "t": "how students feel about public transport",
+         "ok": false,
+         "why": "This changes the meaning: the chart shows how they travel, not how they feel."
+        }
+       ]
+      },
+      {
+       "label": "When",
+       "options": [
+        {
+         "t": "in 2010 and 2020.",
+         "ok": true,
+         "why": "Correct: only two years are shown."
+        },
+        {
+         "t": "between 2010 and 2020.",
+         "ok": false,
+         "why": "This suggests every year in between is shown. With only two years, 'in 2010 and 2020' is more accurate."
+        },
+        {
+         "t": "in 2020.",
+         "ok": false,
+         "why": "Both years are shown."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "fix",
+     "q": "This introduction has 2 mistakes. Rewrite it correctly.",
+     "wrong": "The chart below shows the percentage of students who uses public transport.",
+     "checks": [
+      {
+       "re": "\\bbelow\\b",
+       "want": false,
+       "ok": "No 'below'",
+       "no": "Remove 'below' and name the chart type (The bar chart…)"
+      },
+      {
+       "re": "\\bwho use\\b",
+       "want": true,
+       "ok": "'who use' (students = plural)",
+       "no": "'students who uses' → students who **use** (plural subject)"
+      },
+      {
+       "re": "\\b(bar chart|line graph|pie chart|table)\\b",
+       "want": true,
+       "ok": "Chart type named",
+       "no": "Name the chart type: The bar chart…"
+      }
+     ],
+     "model": "The bar chart compares the proportion of students who use public transport."
+    },
+    {
+     "type": "write",
+     "chart": "screen-time",
+     "part": "intro",
+     "title": "The graph below shows how many hours teenagers spent on screens each day on weekdays and at weekends from 2012 to 2022.",
+     "q": "Your turn. Write the introduction for this title.",
+     "frames": [
+      "The line graph compares [what is measured] [on weekdays and at weekends] between [year] and [year]."
+     ],
+     "model": "The line graph compares the average number of hours per day that teenagers in one country spent on screens on weekdays and at weekends between 2012 and 2022."
+    },
+    {
+     "type": "recap",
+     "points": [
+      "Introduction = 1 sentence: chart type + verb + what + where + when.",
+      "Change the verb (illustrates / compares), 'the number of', and 'from… to'.",
+      "Keep names, numbers and units. Never write 'below'.",
+      "No trends or numbers in the introduction."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1-find-overview",
+   "task": 1,
+   "title": "Find the overview features",
+   "vi_title": "Tìm đặc điểm cho đoạn tổng quan",
+   "minutes": 6,
+   "goal": "Learn how to spot the 2 main features: the big picture.",
+   "steps": [
+    {
+     "type": "teach",
+     "title": "The most important paragraph",
+     "text": "The **overview** gives the big picture in 1–2 sentences, **with no numbers**.\n\nIf you leave it out, examiners usually can't give more than **band 5** for Task Achievement, even if everything else is perfect. Your target is 7.5, so the overview is not optional.",
+     "vi": "Đoạn tổng quan: 1–2 câu, bức tranh tổng thể, KHÔNG có số. Thiếu nó thì tiêu chí Task Achievement thường không quá band 5."
+    },
+    {
+     "type": "teach",
+     "title": "Three questions to find the features",
+     "text": "Look at the whole chart and ask:\n\n**1. Direction:** Compare the start and end. What went up? What went down? What stayed flat?\n**2. Size:** What was the biggest or smallest for most of the time?\n**3. Order:** Did anything overtake something else?\n\nThen choose the **2 strongest answers**. Ignore small ups and downs in the middle.",
+     "vi": "Hỏi 3 câu: Xu hướng chung (tăng/giảm/đi ngang)? Cái nào lớn nhất/nhỏ nhất? Có sự vượt qua (thay đổi thứ hạng) không? Chọn 2 ý mạnh nhất."
+    },
+    {
+     "type": "reveal",
+     "title": "Watch: finding the features in the electricity graph",
+     "chart": "energy-mix",
+     "items": [
+      {
+       "label": "Direction",
+       "to": "Coal went down. Solar went up. Gas stayed roughly flat.",
+       "why": "Compare only the first and last points: coal 120 → 55, solar 2 → 85, gas 40 → 51."
+      },
+      {
+       "label": "Size",
+       "to": "Coal was the biggest at the start; solar was the biggest at the end.",
+       "why": "Look at the highest line on the left and on the right."
+      },
+      {
+       "label": "Order",
+       "to": "Solar overtook gas, then coal.",
+       "why": "The lines cross: a change of order is almost always a main feature."
+      },
+      {
+       "label": "Choose 2",
+       "to": "① Coal fell while solar rose dramatically. ② Solar became the largest source.",
+       "why": "These two sentences give the whole story without a single number."
+      }
+     ],
+     "result": "Overall, coal generation fell considerably while solar power rose dramatically, and by 2020 solar had become the largest source."
+    },
+    {
+     "type": "choose",
+     "chart": "student-transport",
+     "multi": 2,
+     "q": "Your turn: pick the 2 best overview features for this chart.",
+     "hint": "Use the three questions: direction, size, order. Avoid numbers and details.",
+     "options": [
+      {
+       "t": "Car use fell substantially, while train and bicycle use grew.",
+       "ok": true,
+       "why": "Direction ✓: the biggest falls and rises."
+      },
+      {
+       "t": "By 2020, the train had replaced the car as the most popular option.",
+       "ok": true,
+       "why": "Order ✓: the leader changed."
+      },
+      {
+       "t": "Exactly 22% of students took the bus in 2020.",
+       "ok": false,
+       "why": "This is a detail with a number. It goes in a body paragraph."
+      },
+      {
+       "t": "Walking became the most popular way to travel.",
+       "ok": false,
+       "why": "False: walking fell slightly (15% → 13%)."
+      }
+     ]
+    },
+    {
+     "type": "choose",
+     "q": "Which of these is NOT allowed in an overview?",
+     "hint": "Think about what makes it a 'big picture'.",
+     "options": [
+      {
+       "t": "Specific numbers like 45% or 2.5 million",
+       "ok": true,
+       "why": "Right. Numbers are details, so they go in the body paragraphs."
+      },
+      {
+       "t": "Words like 'considerably' or 'dramatically'",
+       "ok": false,
+       "why": "These are good! They describe size without numbers."
+      },
+      {
+       "t": "Comparisons like 'the most popular'",
+       "ok": false,
+       "why": "Comparisons are great in an overview."
+      }
+     ]
+    },
+    {
+     "type": "recap",
+     "points": [
+      "Overview = 2 main features, no numbers.",
+      "Ask: direction (start vs end), size (biggest / smallest), order (did anything overtake?).",
+      "Ignore small changes in the middle."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1-write-overview",
+   "task": 1,
+   "title": "Write the overview",
+   "vi_title": "Viết đoạn tổng quan",
+   "minutes": 7,
+   "goal": "Turn your 2 features into 1–2 clear sentences starting with 'Overall'.",
+   "steps": [
+    {
+     "type": "teach",
+     "title": "The overview formula",
+     "text": "**Overall, [feature 1], while [feature 2].**\nor\n**Overall, [feature 1]. In addition, [feature 2].**\n\nUseful no-number words:\nrose / fell **considerably** · rose **steadily** · remained **stable** · was **the largest / the most popular** · **overtook** · attracted **the fewest**",
+     "vi": "Công thức: Overall, [đặc điểm 1], while [đặc điểm 2]. Dùng từ thay cho số: rose considerably, remained stable, the largest, overtook."
+    },
+    {
+     "type": "chart-intro",
+     "chart": "tourists",
+     "text": "From now on we'll use this new chart: tourists in three Australian cities. In the next lessons you'll write a complete report about it, one paragraph at a time.",
+     "vi": "Từ bài này, chúng ta dùng biểu đồ mới về khách du lịch ở 3 thành phố. Bạn sẽ viết dần từng đoạn để hoàn thành cả bài."
+    },
+    {
+     "type": "build",
+     "chart": "screen-time",
+     "q": "First, practise with the screen-time chart. Build an overview sentence:",
+     "slots": [
+      {
+       "label": "Start",
+       "options": [
+        {
+         "t": "In conclusion,",
+         "ok": false,
+         "why": "There's no conclusion in Task 1. The overview starts with 'Overall'."
+        },
+        {
+         "t": "Overall,",
+         "ok": true,
+         "why": "Yes: this signals the overview to the examiner."
+        },
+        {
+         "t": "In 2020,",
+         "ok": false,
+         "why": "A specific year is a detail, not the big picture."
+        }
+       ]
+      },
+      {
+       "label": "Feature 1",
+       "options": [
+        {
+         "t": "teenagers consistently spent more time on screens at weekends than on weekdays",
+         "ok": true,
+         "why": "Size ✓: weekends are always higher."
+        },
+        {
+         "t": "weekend screen time was 6.8 hours in 2020",
+         "ok": false,
+         "why": "A number. Save it for the body."
+        },
+        {
+         "t": "screen time is bad for teenagers",
+         "ok": false,
+         "why": "An opinion. Task 1 only describes."
+        }
+       ]
+      },
+      {
+       "label": "Link",
+       "options": [
+        {
+         "t": ". In addition,",
+         "ok": true,
+         "why": "Good: starts a second sentence for feature 2."
+        },
+        {
+         "t": ", and",
+         "ok": true,
+         "why": "Fine: joins the two features in one sentence."
+        },
+        {
+         "t": "because",
+         "ok": false,
+         "why": "There's no reason to give. Only describe."
+        }
+       ]
+      },
+      {
+       "label": "Feature 2",
+       "options": [
+        {
+         "t": "both figures rose over the period, peaking in 2020.",
+         "ok": true,
+         "why": "Direction ✓: both went up, with a clear peak."
+        },
+        {
+         "t": "this was caused by the pandemic.",
+         "ok": false,
+         "why": "That's a reason. The chart doesn't tell us why."
+        },
+        {
+         "t": "weekday screen time rose from 3 to 4.2 hours.",
+         "ok": false,
+         "why": "Numbers again. Keep the overview general."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "fix",
+     "q": "This overview breaks the main rule. Rewrite it with no numbers.",
+     "wrong": "Overall, coal fell from 125 to 55 TWh while solar rose to 85 TWh.",
+     "checks": [
+      {
+       "re": "^\\s*overall\\b",
+       "want": true,
+       "ok": "Starts with 'Overall'",
+       "no": "Start with 'Overall,'"
+      },
+      {
+       "re": "\\d",
+       "want": false,
+       "ok": "No numbers",
+       "no": "Remove all the numbers. Describe the size with words (considerably, dramatically)"
+      },
+      {
+       "re": "\\b(fell|declined|dropped|decreased|plummeted)\\b",
+       "want": true,
+       "ok": "Describes the fall",
+       "no": "Say what happened to coal (fell considerably)"
+      },
+      {
+       "re": "\\b(rose|increased|grew|surged|climbed)\\b",
+       "want": true,
+       "ok": "Describes the rise",
+       "no": "Say what happened to solar (rose dramatically)"
+      }
+     ],
+     "model": "Overall, coal generation fell considerably, while solar power rose dramatically to become the largest source."
+    },
+    {
+     "type": "write",
+     "chart": "tourists",
+     "part": "overview",
+     "save": "tour-overview",
+     "q": "Now the tourist chart: write the overview (1–2 sentences, no numbers).",
+     "frames": [
+      "Overall, it is clear that [main feature 1], while [main feature 2].",
+      "Overall, [X] and [Y] rose steadily, with [X] overtaking [Y]. [Z], by contrast, remained stable."
+     ],
+     "tips": [
+      "Direction: which cities rose? Which stayed flat?",
+      "Order: look at the right side. Did any line cross another?"
+     ],
+     "model": "Overall, visitor numbers in Sydney and Melbourne rose steadily, with Melbourne overtaking Sydney towards the end of the period. Brisbane, by contrast, attracted the fewest visitors, and its figure remained stable."
+    },
+    {
+     "type": "recap",
+     "points": [
+      "Overall, [feature 1], while / and [feature 2].",
+      "No numbers. Use considerably, steadily, remained stable, the most popular, overtook.",
+      "No reasons and no opinions."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1-one-change",
+   "task": 1,
+   "title": "Describe one change in one sentence",
+   "vi_title": "Mô tả một sự thay đổi trong một câu",
+   "minutes": 7,
+   "goal": "Master the core body sentence: subject + verb + adverb + from/to.",
+   "steps": [
+    {
+     "type": "teach",
+     "title": "The core sentence pattern",
+     "text": "Almost every body sentence uses this pattern:\n\n**[What] + [trend verb] + [how much] + [from X to Y] + [when]**\n\n**Coal generation** · **fell** · **sharply** · **from 125 TWh to 55 TWh** · **between 2005 and 2020**.",
+     "vi": "Mẫu câu chính của thân bài: [Cái gì] + [động từ xu hướng] + [mức độ] + [from X to Y] + [thời gian]."
+    },
+    {
+     "type": "teach",
+     "title": "Choose the verb, then the size",
+     "text": "**Direction → verb** (past tense for past years):\n↗ rose · increased · grew · climbed  |  ↘ fell · declined · dropped  |  → remained stable · levelled off\n\n**Size → adverb:**\nslightly / marginally → moderately → considerably / significantly → sharply / dramatically\n\n**Prepositions:**\n**from** 1.8 **to** 4.6 (start → end) · rose **by** 2.8 (the size of the change) · stood **at** 1.5 (one point)",
+     "vi": "Hướng → chọn động từ (thì quá khứ). Mức độ → chọn trạng từ. Giới từ: from…to (đầu → cuối), by (mức thay đổi), at (một điểm)."
+    },
+    {
+     "type": "build",
+     "chart": "tourists",
+     "q": "Describe Brisbane:",
+     "slots": [
+      {
+       "label": "What",
+       "options": [
+        {
+         "t": "Visitor numbers in Brisbane",
+         "ok": true,
+         "why": "Clear subject."
+        },
+        {
+         "t": "Brisbane visitors number",
+         "ok": false,
+         "why": "Word order: 'the number of visitors to Brisbane' or 'visitor numbers in Brisbane'."
+        }
+       ]
+      },
+      {
+       "label": "Verb",
+       "options": [
+        {
+         "t": "rose dramatically",
+         "ok": false,
+         "why": "Look at Brisbane's line: it's almost flat."
+        },
+        {
+         "t": "remained stable",
+         "ok": true,
+         "why": "Yes: 1.5 → 1.6 → 1.5 is basically no change."
+        },
+        {
+         "t": "plummeted",
+         "ok": false,
+         "why": "Plummeted = fell a lot. Brisbane barely moved."
+        }
+       ]
+      },
+      {
+       "label": "Detail",
+       "options": [
+        {
+         "t": "at around 1.5 million",
+         "ok": true,
+         "why": "'at' for a level that stays the same. 'around' because it moves a tiny bit."
+        },
+        {
+         "t": "to 1.5 million",
+         "ok": false,
+         "why": "'to' means it changed to a new number. It didn't really change."
+        },
+        {
+         "t": "by 1.5 million",
+         "ok": false,
+         "why": "'by' is the size of a change. The change was ~0."
+        }
+       ]
+      },
+      {
+       "label": "When",
+       "options": [
+        {
+         "t": "throughout the period.",
+         "ok": true,
+         "why": "Good: covers 2010–2020."
+        },
+        {
+         "t": "in 2015.",
+         "ok": false,
+         "why": "The chart has no 2015, and the trend covers the whole period."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "build",
+     "chart": "tourists",
+     "q": "Now describe Melbourne:",
+     "slots": [
+      {
+       "label": "What",
+       "options": [
+        {
+         "t": "The number of tourists visiting Melbourne",
+         "ok": true,
+         "why": "Clear subject. 'The number of…' takes a singular verb."
+        }
+       ]
+      },
+      {
+       "label": "Verb",
+       "options": [
+        {
+         "t": "fluctuated",
+         "ok": false,
+         "why": "Fluctuated = up and down. Melbourne rose every time."
+        },
+        {
+         "t": "rose steadily",
+         "ok": true,
+         "why": "Yes: a smooth, continuous rise."
+        },
+        {
+         "t": "rised steadily",
+         "ok": false,
+         "why": "rise → **rose** → risen. 'rised' doesn't exist."
+        }
+       ]
+      },
+      {
+       "label": "Numbers",
+       "options": [
+        {
+         "t": "from 1.8 million in 2010 to 4.6 million in 2020.",
+         "ok": true,
+         "why": "from (start) … to (end). Perfect."
+        },
+        {
+         "t": "by 4.6 million.",
+         "ok": false,
+         "why": "'by' = the size of the change. Melbourne rose by 2.8 million, not 4.6."
+        },
+        {
+         "t": "at 4.6 million.",
+         "ok": false,
+         "why": "'at' is for one point. This is a change, so use from… to."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "fix",
+     "q": "Fix the 2 mistakes in this sentence about Sydney.",
+     "wrong": "Sydney visitors rised slightly from 2.5 million to 4.4 million.",
+     "checks": [
+      {
+       "re": "\\brised\\b",
+       "want": false,
+       "ok": "No 'rised'",
+       "no": "rise → rose (irregular verb)"
+      },
+      {
+       "re": "\\b(rose|increased|grew|climbed)\\b",
+       "want": true,
+       "ok": "Correct past-tense verb",
+       "no": "Use a past-tense rise verb: rose / increased / grew"
+      },
+      {
+       "re": "\\b(slightly|marginally)\\b",
+       "want": false,
+       "ok": "Size word fits",
+       "no": "2.5 → 4.4 almost doubled: that's not 'slightly'. Use steadily / considerably"
+      }
+     ],
+     "model": "The number of visitors to Sydney rose steadily from 2.5 million to 4.4 million."
+    },
+    {
+     "type": "write",
+     "chart": "tourists",
+     "q": "Write ONE sentence describing Sydney from 2010 to 2020.",
+     "checks": [
+      {
+       "re": "\\b(rose|increased|grew|climbed)\\b",
+       "want": true,
+       "ok": "Past-tense rise verb",
+       "no": "Use a past-tense verb: rose / increased / grew / climbed"
+      },
+      {
+       "re": "\\b(steadily|gradually|considerably|significantly|substantially|consistently)\\b",
+       "want": true,
+       "ok": "Size or speed word",
+       "no": "Add an adverb: steadily, considerably…"
+      },
+      {
+       "re": "2\\.5",
+       "want": true,
+       "ok": "Start figure (2.5 million)",
+       "no": "Include the start figure: 2.5 million"
+      },
+      {
+       "re": "4\\.4",
+       "want": true,
+       "ok": "End figure (4.4 million)",
+       "no": "Include the end figure: 4.4 million"
+      },
+      {
+       "re": "\\bfrom\\b.*\\bto\\b",
+       "want": true,
+       "ok": "from … to …",
+       "no": "Use from [start] to [end]"
+      },
+      {
+       "re": "\\brised\\b",
+       "want": false,
+       "ok": "No 'rised'",
+       "no": "rise → rose"
+      }
+     ],
+     "model": "The number of tourists visiting Sydney rose steadily from 2.5 million in 2010 to 4.4 million in 2020."
+    },
+    {
+     "type": "recap",
+     "points": [
+      "[What] + [verb] + [adverb] + [from X to Y] + [when].",
+      "Verb by direction, adverb by size.",
+      "from … to = start → end · by = size of change · at = one level.",
+      "rise → rose, fall → fell, grow → grew."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1-compare",
+   "task": 1,
+   "title": "Compare two things",
+   "vi_title": "So sánh hai đối tượng",
+   "minutes": 6,
+   "goal": "Add comparisons, which examiners reward as 'key features'.",
+   "steps": [
+    {
+     "type": "teach",
+     "title": "Why compare?",
+     "text": "Listing numbers one by one gets band 5–6. Comparing them shows you understand the data, and that's what band 7+ asks for.\n\nFour easy tools:\n**1.** compared with: *Sydney had 2.5 million, compared with 1.8 million for Melbourne.*\n**2.** while / whereas: *Melbourne rose, whereas Brisbane remained stable.*\n**3.** times / fractions: *about three times as many visitors as…*\n**4.** overtook / the highest: *Melbourne overtook Sydney.*",
+     "vi": "So sánh giúp đạt band 7+. Bốn công cụ: compared with · while/whereas · gấp mấy lần (three times as many … as) · overtook / the highest."
+    },
+    {
+     "type": "reveal",
+     "title": "Watch: making a 'times' comparison",
+     "chart": "tourists",
+     "items": [
+      {
+       "label": "Find two numbers",
+       "to": "2020: Melbourne 4.6 million, Brisbane 1.5 million",
+       "why": "Pick two items at the same time point."
+      },
+      {
+       "label": "Divide",
+       "to": "4.6 ÷ 1.5 ≈ 3",
+       "why": "A quick estimate is fine. Use 'about' or 'roughly'."
+      },
+      {
+       "label": "Countable or not?",
+       "to": "tourists = countable → 'as many … as'",
+       "why": "Countable (people, cars) → many. Uncountable (electricity, money) → much."
+      }
+     ],
+     "result": "In 2020, Melbourne received about three times as many tourists as Brisbane."
+    },
+    {
+     "type": "choose",
+     "chart": "tourists",
+     "q": "In 2020, Melbourne had ___ Brisbane.",
+     "hint": "tourists are countable. The pattern is: [number] times as [many/much] … as.",
+     "options": [
+      {
+       "t": "about three times as many visitors as",
+       "ok": true,
+       "why": "Perfect pattern."
+      },
+      {
+       "t": "three times as much visitors as",
+       "ok": false,
+       "why": "visitors are countable → many, not much."
+      },
+      {
+       "t": "three times more visitors that",
+       "ok": false,
+       "why": "Use 'as many … as'. And 'than', not 'that'."
+      }
+     ]
+    },
+    {
+     "type": "choose",
+     "chart": "tourists",
+     "q": "Melbourne ___ Sydney in around 2019.",
+     "hint": "Melbourne's line goes ABOVE Sydney's line.",
+     "options": [
+      {
+       "t": "overtook",
+       "ok": true,
+       "why": "overtake → overtook → overtaken."
+      },
+      {
+       "t": "overtaked",
+       "ok": false,
+       "why": "Irregular verb: overtake → overtook."
+      },
+      {
+       "t": "was overtaken by",
+       "ok": false,
+       "why": "That's the opposite: Melbourne went above Sydney."
+      }
+     ]
+    },
+    {
+     "type": "fix",
+     "q": "Fix the comparison at the end.",
+     "wrong": "In 2010 Sydney had more visitors than Melbourne, but in 2020 Melbourne had the most higher number.",
+     "checks": [
+      {
+       "re": "\\bmost higher\\b",
+       "want": false,
+       "ok": "No 'most higher'",
+       "no": "'most higher' is a double comparative → the highest"
+      },
+      {
+       "re": "\\b(highest|largest|greatest|higher|more)\\b",
+       "want": true,
+       "ok": "Correct comparative / superlative",
+       "no": "Use 'the highest number' or 'more visitors'"
+      }
+     ],
+     "model": "In 2010, Sydney had more visitors than Melbourne, but by 2020 Melbourne had the highest number."
+    },
+    {
+     "type": "write",
+     "chart": "tourists",
+     "q": "Write ONE sentence comparing Sydney and Brisbane in 2010.",
+     "checks": [
+      {
+       "re": "\\b(compared with|compared to|whereas|while|than|as many|times|almost twice|nearly twice)\\b",
+       "want": true,
+       "ok": "Comparison language",
+       "no": "Use a comparison tool: compared with / whereas / more than / … times as many … as"
+      },
+      {
+       "re": "2\\.5",
+       "want": true,
+       "ok": "Sydney's figure (2.5 million)",
+       "no": "Include Sydney's figure: 2.5 million"
+      },
+      {
+       "re": "1\\.5",
+       "want": true,
+       "ok": "Brisbane's figure (1.5 million)",
+       "no": "Include Brisbane's figure: 1.5 million"
+      },
+      {
+       "re": "\\b(much|most) (higher|more)\\b",
+       "want": false,
+       "ok": "No double comparatives",
+       "no": "Avoid 'more higher' / 'most higher'"
+      }
+     ],
+     "model": "In 2010, Sydney received 2.5 million visitors, compared with only 1.5 million for Brisbane."
+    },
+    {
+     "type": "recap",
+     "points": [
+      "compared with · while / whereas · overtook · the highest.",
+      "[number] times as many (countable) / as much (uncountable) … as.",
+      "No double comparatives (more higher, most biggest)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1-body",
+   "task": 1,
+   "title": "Build a body paragraph",
+   "vi_title": "Viết một đoạn thân bài",
+   "minutes": 8,
+   "goal": "Group the data and write a 3–4 sentence paragraph in a logical order.",
+   "steps": [
+    {
+     "type": "teach",
+     "title": "Group, then order",
+     "text": "**Step 1: group.** Put items with **similar trends** in the same paragraph.\nTourist chart: Sydney + Melbourne (both rose) → Body 1. Brisbane (flat) → Body 2.\n\n**Step 2: order.** Inside each paragraph:\n**① Start:** the first figures\n**② Change:** what happened (verb + adverb + numbers)\n**③ Compare / overtake**\n**④ End:** the final figures, often with a comparison",
+     "vi": "Bước 1: nhóm các đối tượng có xu hướng giống nhau vào một đoạn. Bước 2: sắp xếp: điểm bắt đầu → thay đổi → so sánh/vượt → điểm kết thúc."
+    },
+    {
+     "type": "choose",
+     "chart": "tourists",
+     "q": "What's the best way to group the tourist chart?",
+     "hint": "Which lines behave in the same way?",
+     "options": [
+      {
+       "t": "Body 1: Sydney and Melbourne (both rose) · Body 2: Brisbane (stable)",
+       "ok": true,
+       "why": "Yes: grouped by trend. Easy for the examiner to follow."
+      },
+      {
+       "t": "Body 1: 2010 · Body 2: 2020",
+       "ok": false,
+       "why": "Possible, but you'd lose the trends in between."
+      },
+      {
+       "t": "Body 1: Sydney · Body 2: Melbourne",
+       "ok": false,
+       "why": "Brisbane is missing, and Sydney and Melbourne belong together."
+      }
+     ]
+    },
+    {
+     "type": "annotated",
+     "title": "See how the model Body 1 is built",
+     "tags": {
+      "start": {
+       "label": "① Start",
+       "explain": "The first figures, with a comparison."
+      },
+      "change": {
+       "label": "② Change",
+       "explain": "What happened next: trend verb + adverb."
+      },
+      "cmp": {
+       "label": "③ Compare / overtake",
+       "explain": "How the two cities relate. This is a key feature."
+      },
+      "end": {
+       "label": "④ End",
+       "explain": "The final figures, compared."
+      }
+     },
+     "parts": [
+      {
+       "label": "Body 1",
+       "segs": [
+        [
+         "In 2010, Sydney was the most popular destination, with 2.5 million visitors, compared with 1.8 million for Melbourne.",
+         "start"
+        ],
+        [
+         " ",
+         ""
+        ],
+        [
+         "Both cities then saw steady growth.",
+         "change"
+        ],
+        [
+         " ",
+         ""
+        ],
+        [
+         "However, Melbourne's figure rose more quickly, and it overtook Sydney in around 2019.",
+         "cmp"
+        ],
+        [
+         " ",
+         ""
+        ],
+        [
+         "By 2020, Melbourne attracted 4.6 million tourists, slightly more than Sydney's 4.4 million.",
+         "end"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "chart": "tourists",
+     "q": "Put the Body 2 sentences in the right order. Tap them one by one.",
+     "sentences": [
+      "Brisbane, by contrast, received far fewer visitors.",
+      "Its figure stood at 1.5 million in 2010.",
+      "It then remained stable at around this level throughout the period.",
+      "As a result, by 2020 Melbourne received about three times as many tourists as Brisbane."
+     ],
+     "labels": [
+      "Topic sentence",
+      "① Start",
+      "② Change",
+      "④ End + comparison"
+     ],
+     "hints": [
+      "Start with a topic sentence that links to Body 1 ('by contrast').",
+      "Then the starting figure ('in 2010').",
+      "Then the change ('then remained stable').",
+      "Finish with the end comparison ('by 2020')."
+     ]
+    },
+    {
+     "type": "write",
+     "chart": "tourists",
+     "part": "body1",
+     "save": "tour-body1",
+     "q": "Now write Body 1 yourself: Sydney and Melbourne. Use the ①②③④ order.",
+     "frames": [
+      "In 2010, [X] was the most popular destination, with [number], compared with [number] for [Y].",
+      "Both cities then saw [steady growth].",
+      "However, [Y]'s figure rose more quickly, and it overtook [X] in around [year].",
+      "By 2020, [Y] attracted [number], slightly more than [X]'s [number]."
+     ],
+     "model": "In 2010, Sydney was the most popular destination, with 2.5 million visitors, compared with 1.8 million for Melbourne. Both cities then saw steady growth. However, Melbourne's figure rose more quickly, and it overtook Sydney in around 2019. By 2020, Melbourne attracted 4.6 million tourists, slightly more than Sydney's 4.4 million."
+    },
+    {
+     "type": "recap",
+     "points": [
+      "Group items with similar trends.",
+      "Order: ① start → ② change → ③ compare / overtake → ④ end.",
+      "Link paragraphs: 'by contrast', 'however', 'meanwhile'."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1-full",
+   "task": 1,
+   "title": "Put it together: your first full report",
+   "vi_title": "Ghép lại: bài viết hoàn chỉnh đầu tiên",
+   "minutes": 10,
+   "goal": "Write the whole tourist report. Your earlier paragraphs are already filled in.",
+   "steps": [
+    {
+     "type": "teach",
+     "title": "You already know every part",
+     "text": "**Introduction:** 1 sentence, 5 pieces.\n**Overview:** Overall, 2 main features, no numbers.\n**Body 1:** first group: start → change → compare → end.\n**Body 2:** second group, same order.\n\nYour overview and Body 1 from the last lessons are filled in below. Improve them if you like, then add the introduction and Body 2.",
+     "vi": "Bạn đã học đủ 4 phần. Đoạn tổng quan và thân bài 1 bạn viết ở các bài trước đã được điền sẵn. Hãy viết thêm mở bài và thân bài 2."
+    },
+    {
+     "type": "write",
+     "chart": "tourists",
+     "part": "intro",
+     "title": "The graph below shows the number of tourists who visited three Australian cities from 2010 to 2020.",
+     "save": "tour-intro",
+     "q": "Introduction: paraphrase the title.",
+     "frames": [
+      "The line graph compares [what] [where] between [year] and [year]."
+     ],
+     "model": "The line graph compares how many tourists visited Sydney, Melbourne and Brisbane each year between 2010 and 2020."
+    },
+    {
+     "type": "write",
+     "chart": "tourists",
+     "part": "overview",
+     "save": "tour-overview",
+     "prefill": "tour-overview",
+     "q": "Overview: check it, then improve it if you can.",
+     "model": "Overall, visitor numbers in Sydney and Melbourne rose steadily, with Melbourne overtaking Sydney towards the end of the period. Brisbane, by contrast, attracted the fewest visitors, and its figure remained stable."
+    },
+    {
+     "type": "write",
+     "chart": "tourists",
+     "part": "body1",
+     "save": "tour-body1",
+     "prefill": "tour-body1",
+     "q": "Body 1: Sydney and Melbourne.",
+     "model": "In 2010, Sydney was the most popular destination, with 2.5 million visitors, compared with 1.8 million for Melbourne. Both cities then saw steady growth. However, Melbourne's figure rose more quickly, and it overtook Sydney in around 2019. By 2020, Melbourne attracted 4.6 million tourists, slightly more than Sydney's 4.4 million."
+    },
+    {
+     "type": "write",
+     "chart": "tourists",
+     "part": "body2",
+     "save": "tour-body2",
+     "q": "Body 2: Brisbane (you ordered these sentences earlier; now write it in your own words).",
+     "frames": [
+      "[Z], by contrast, received far fewer visitors.",
+      "Its figure stood at [number] in [year] and remained stable at around this level.",
+      "As a result, by [year] [X] received about [three times] as many tourists as [Z]."
+     ],
+     "model": "Brisbane, by contrast, received far fewer visitors. Its figure stood at 1.5 million in 2010 and remained stable at around this level throughout the period. As a result, by 2020 Melbourne received about three times as many tourists as Brisbane, and Brisbane's share of visitors to the three cities had fallen considerably."
+    },
+    {
+     "type": "review",
+     "chart": "tourists",
+     "keys": [
+      "tour-intro",
+      "tour-overview",
+      "tour-body1",
+      "tour-body2"
+     ],
+     "model": [
+      "The line graph compares how many tourists visited Sydney, Melbourne and Brisbane each year between 2010 and 2020.",
+      "Overall, visitor numbers in Sydney and Melbourne rose steadily, with Melbourne overtaking Sydney towards the end of the period. Brisbane, by contrast, attracted the fewest visitors, and its figure remained stable.",
+      "In 2010, Sydney was the most popular destination, with 2.5 million visitors, compared with 1.8 million for Melbourne. Both cities then saw steady growth. However, Melbourne's figure rose more quickly, and it overtook Sydney in around 2019. By 2020, Melbourne attracted 4.6 million tourists, slightly more than Sydney's 4.4 million.",
+      "Brisbane, by contrast, received far fewer visitors. Its figure stood at 1.5 million in 2010 and remained stable at around this level throughout the period. As a result, by 2020 Melbourne received about three times as many tourists as Brisbane, and Brisbane's share of visitors to the three cities had fallen considerably."
+     ],
+     "q": "Your full report. Check it with the proofreader, then compare with the model."
+    },
+    {
+     "type": "recap",
+     "points": [
+      "You can now write a complete Task 1 report.",
+      "Next: practise with the Task 1 drills (Practise → Writing Task 1) — 1 a day.",
+      "Always: read the chart → intro → overview → body 1 → body 2 → check."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2-question",
+   "task": 2,
+   "title": "Understand the question",
+   "vi_title": "Hiểu đúng đề bài",
+   "minutes": 6,
+   "goal": "Find the topic and the task, so you answer the right question.",
+   "steps": [
+    {
+     "type": "teach",
+     "title": "Topic + task",
+     "text": "Every Task 2 question has two parts:\n\n**Topic:** what it's about (free university, remote work…)\n**Task:** what you must DO with it (agree? discuss both? solutions?)\n\nMany band 5–6 essays write well about the topic but do the **wrong task**, for example discussing both sides without giving an opinion when the question asks for one.",
+     "vi": "Mỗi đề có CHỦ ĐỀ (nói về cái gì) và YÊU CẦU (phải làm gì). Nhiều bài bị điểm thấp vì làm sai yêu cầu, dù viết hay về chủ đề."
+    },
+    {
+     "type": "reveal",
+     "title": "Watch: reading a question",
+     "source": "Some people believe that university education should be free for all students. To what extent do you agree or disagree?",
+     "items": [
+      {
+       "label": "Topic",
+       "to": "Should university be free for everyone?",
+       "why": "Underline the main idea of the statement."
+      },
+      {
+       "label": "Task",
+       "to": "Give MY opinion: agree, disagree or partly agree.",
+       "why": "'To what extent do you agree or disagree?' = opinion essay."
+      },
+      {
+       "label": "Plan",
+       "to": "Intro with my position → 2 body paragraphs supporting it → conclusion repeating it.",
+       "why": "Your position must be the same from start to finish."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "title": "The 5 task types",
+     "text": "**Agree / disagree?** → your opinion, all the way through\n**Discuss both views and give your opinion** → one paragraph per view + your opinion\n**Advantages / disadvantages** → one paragraph each (opinion only if asked: 'outweigh?')\n**Problems / causes + solutions** → problems paragraph + solutions paragraph\n**Two questions** → one paragraph per question\n\n**Opinion required** when you see: *agree or disagree · give your opinion · outweigh · positive or negative*",
+     "vi": "5 dạng đề. BẮT BUỘC nêu quan điểm khi đề có: agree or disagree · give your opinion · outweigh · positive or negative."
+    },
+    {
+     "type": "choose",
+     "q": "'More and more people are choosing to work from home. Do the advantages of this trend outweigh the disadvantages?' What must you do?",
+     "hint": "Look for the word 'outweigh'.",
+     "options": [
+      {
+       "t": "Discuss both and say clearly which side is stronger",
+       "ok": true,
+       "why": "Yes: 'outweigh' asks for your judgement."
+      },
+      {
+       "t": "Only list advantages",
+       "ok": false,
+       "why": "You need both sides."
+      },
+      {
+       "t": "Discuss both, with no opinion",
+       "ok": false,
+       "why": "'Outweigh?' needs a clear answer: yes or no."
+      }
+     ]
+    },
+    {
+     "type": "choose",
+     "q": "'Some people think X. Others think Y. Discuss both views.' Must you give your opinion?",
+     "hint": "Does the question say 'give your opinion'?",
+     "options": [
+      {
+       "t": "No, but both views must be discussed fairly",
+       "ok": true,
+       "why": "Correct. You may add an opinion, but it's not required."
+      },
+      {
+       "t": "Yes, in every paragraph",
+       "ok": false,
+       "why": "Not here: the question doesn't ask for it."
+      },
+      {
+       "t": "No, and you only need to discuss one view",
+       "ok": false,
+       "why": "Both views are required."
+      }
+     ]
+    },
+    {
+     "type": "choose",
+     "q": "'Why is this happening? Is it a positive or negative development?' How many body paragraphs?",
+     "hint": "Count the question marks.",
+     "options": [
+      {
+       "t": "Two: one answering 'why', one answering 'positive or negative'",
+       "ok": true,
+       "why": "Yes: one paragraph per question, plus your opinion in the second."
+      },
+      {
+       "t": "One long paragraph",
+       "ok": false,
+       "why": "Each question needs its own paragraph."
+      },
+      {
+       "t": "Three: why, positive, negative",
+       "ok": false,
+       "why": "Possible, but two well-developed paragraphs are clearer in 40 minutes."
+      }
+     ]
+    },
+    {
+     "type": "recap",
+     "points": [
+      "Find the topic AND the task.",
+      "Opinion required: agree or disagree · give your opinion · outweigh · positive or negative.",
+      "One body paragraph per view / per question."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2-intro",
+   "task": 2,
+   "title": "Write the introduction",
+   "vi_title": "Viết mở bài Task 2",
+   "minutes": 7,
+   "goal": "Two sentences: a paraphrase of the question and your thesis.",
+   "steps": [
+    {
+     "type": "teach",
+     "title": "Two sentences",
+     "text": "**Sentence 1: Paraphrase** the topic in your own words.\n**Sentence 2: Thesis**: your direct answer to the task, ideally previewing your two reasons.\n\n*It is sometimes argued that tertiary education should be funded entirely by the state.* ← paraphrase\n*While I accept that cost should never exclude talented students, I believe that completely free university is not a viable policy.* ← thesis",
+     "vi": "Câu 1: viết lại chủ đề. Câu 2: luận điểm (thesis): trả lời thẳng vào yêu cầu đề bài."
+    },
+    {
+     "type": "reveal",
+     "title": "Watch: paraphrasing the question",
+     "source": "In many cities, young people are spending less time outdoors and more time on screens. What problems does this cause, and what solutions can you suggest?",
+     "items": [
+      {
+       "label": "In many cities",
+       "to": "In many urban areas",
+       "why": "Simple synonym."
+      },
+      {
+       "label": "young people",
+       "to": "the younger generation",
+       "why": "From the Paraphrase Bank."
+      },
+      {
+       "label": "spending … time on screens",
+       "to": "devotes more time to digital devices",
+       "why": "Change the verb and the noun."
+      },
+      {
+       "label": "Task → thesis",
+       "to": "This essay will outline the main problems this causes and suggest some practical solutions.",
+       "why": "No opinion is needed for problem/solution essays. Just say what you'll do."
+      }
+     ],
+     "result": "In many urban areas, the younger generation now devotes more time to digital devices and less to outdoor activities. This essay will outline the main problems this causes and suggest some practical solutions."
+    },
+    {
+     "type": "choose",
+     "q": "Which is the strongest thesis for 'To what extent do you agree or disagree?'",
+     "hint": "The examiner should know your answer after one sentence.",
+     "options": [
+      {
+       "t": "I completely agree that public transport should be free, because it would reduce congestion and pollution.",
+       "ok": true,
+       "why": "Clear position + preview of 2 reasons."
+      },
+      {
+       "t": "There are many opinions about this topic.",
+       "ok": false,
+       "why": "Says nothing about YOUR answer."
+      },
+      {
+       "t": "This essay will discuss both sides.",
+       "ok": false,
+       "why": "An agree/disagree question needs a position."
+      }
+     ]
+    },
+    {
+     "type": "build",
+     "q": "Build the introduction for: 'Some people think the best way to reduce traffic congestion is to build more roads, while others believe improving public transport is more effective. Discuss both views and give your opinion.'",
+     "slots": [
+      {
+       "label": "Paraphrase",
+       "options": [
+        {
+         "t": "There is disagreement about whether expanding the road network or investing in public transport is the more effective way to ease congestion.",
+         "ok": true,
+         "why": "Both views, new words."
+        },
+        {
+         "t": "Some people think that the best way to reduce traffic congestion is to build more roads.",
+         "ok": false,
+         "why": "Copied, and only one view."
+        }
+       ]
+      },
+      {
+       "label": "Thesis",
+       "options": [
+        {
+         "t": "While new roads may bring short-term relief, I believe that better public transport offers a more sustainable solution.",
+         "ok": true,
+         "why": "Acknowledges view A, then gives your opinion. The task asks for one."
+        },
+        {
+         "t": "Both views have advantages and disadvantages.",
+         "ok": false,
+         "why": "'Give your opinion' → you must choose."
+        },
+        {
+         "t": "I will talk about roads.",
+         "ok": false,
+         "why": "Too vague, and only one view."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "write",
+     "q": "Your turn. Write a 2-sentence introduction.",
+     "source": "More and more people are choosing to work from home. Do the advantages of this trend outweigh the disadvantages?",
+     "checks": [
+      {
+       "nocopy": true,
+       "ok": "Paraphrased (no copied phrases)",
+       "no": "You copied a phrase from the question. Change the words"
+      },
+      {
+       "re": "\\b(I (strongly |firmly |completely )?(believe|think|agree|disagree|would argue)|in my (view|opinion)|this essay will argue|outweigh)\\b",
+       "want": true,
+       "ok": "Clear position",
+       "no": "Give your answer: 'I believe the advantages outweigh…'"
+      },
+      {
+       "minSentences": 2,
+       "ok": "Two sentences",
+       "no": "Write 2 sentences: paraphrase + thesis"
+      },
+      {
+       "minWords": 30,
+       "maxWords": 75,
+       "ok": "Good length",
+       "no": "Aim for about 40–60 words"
+      }
+     ],
+     "model": "A growing number of employees now work remotely. Although this trend can hinder social connection at work, I believe its benefits, particularly the time saved and the flexibility it offers, clearly outweigh its drawbacks."
+    },
+    {
+     "type": "recap",
+     "points": [
+      "Sentence 1 = paraphrase. Sentence 2 = thesis.",
+      "Thesis = a direct answer to the task (+ your 2 reasons).",
+      "Opinion questions need a clear position from the first paragraph."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2-peel",
+   "task": 2,
+   "title": "Write a PEEL body paragraph",
+   "vi_title": "Viết đoạn thân bài theo PEEL",
+   "minutes": 9,
+   "goal": "Develop one idea fully: Point, Explain, Example, Link.",
+   "steps": [
+    {
+     "type": "teach",
+     "title": "One idea, fully developed",
+     "text": "Band 6 essays have many ideas, but each one is short. Band 7+ essays have fewer ideas, **each fully developed**. Use **PEEL**:\n\n**P: Point**: one sentence, the main idea.\n**E: Explain**: why is it true? (This is because… / This means that…)\n**E: Example**: a specific, realistic situation. (For example… / For instance…)\n**L: Link**: so what? Connect back to the question. (Therefore… / As a result…)",
+     "vi": "Band 7+ = ít ý nhưng phát triển đầy đủ. PEEL: P (ý chính) → E (giải thích tại sao) → E (ví dụ cụ thể) → L (liên hệ lại đề bài)."
+    },
+    {
+     "type": "annotated",
+     "title": "See a PEEL paragraph",
+     "tags": {
+      "p": {
+       "label": "P: Point",
+       "explain": "The main idea in one sentence."
+      },
+      "e1": {
+       "label": "E: Explain",
+       "explain": "Why the point is true."
+      },
+      "e2": {
+       "label": "E: Example",
+       "explain": "A specific, realistic example."
+      },
+      "l": {
+       "label": "L: Link",
+       "explain": "Connects back to the question."
+      }
+     },
+     "parts": [
+      {
+       "label": "Body paragraph",
+       "segs": [
+        [
+         "Admittedly, free tuition would widen access to higher education.",
+         "p"
+        ],
+        [
+         " ",
+         ""
+        ],
+        [
+         "In many countries, high fees deter students from low-income families from applying, even when they have the ability to succeed.",
+         "e1"
+        ],
+        [
+         " ",
+         ""
+        ],
+        [
+         "For example, a gifted student from a rural area may choose to start work immediately rather than take on years of debt.",
+         "e2"
+        ],
+        [
+         " ",
+         ""
+        ],
+        [
+         "When this happens, society loses skilled graduates such as engineers and doctors, so removing financial barriers clearly has some merit.",
+         "l"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put this paragraph in PEEL order.",
+     "sentences": [
+      "Investing in public transport is a more effective way to reduce congestion.",
+      "This is because a single train or bus can carry the passengers of dozens of cars, which frees up space on the roads.",
+      "For example, if a frequent rail service replaces even a quarter of car journeys into a city centre, peak-hour traffic falls noticeably.",
+      "Therefore, improving public transport tackles the root of the problem rather than simply moving it elsewhere."
+     ],
+     "labels": [
+      "P · Point",
+      "E · Explain",
+      "E · Example",
+      "L · Link"
+     ],
+     "hints": [
+      "P: the main idea comes first.",
+      "E: 'This is because' explains why.",
+      "E: 'For example' gives a situation.",
+      "L: 'Therefore' links back to the question."
+     ]
+    },
+    {
+     "type": "choose",
+     "q": "Which is the best EXAMPLE sentence for a paragraph about the benefits of working from home?",
+     "hint": "A good example is specific: who, what, how much.",
+     "options": [
+      {
+       "t": "For instance, an employee who used to commute an hour each way gains ten extra hours every week.",
+       "ok": true,
+       "why": "Specific and realistic."
+      },
+      {
+       "t": "For example, working from home is good for many people.",
+       "ok": false,
+       "why": "This just repeats the point. It's not an example."
+      },
+      {
+       "t": "For example, I like working from home.",
+       "ok": false,
+       "why": "Avoid personal stories in academic essays. Use a general, realistic situation."
+      }
+     ]
+    },
+    {
+     "type": "write",
+     "q": "Write a PEEL paragraph for this point: 'Working from home saves employees time and money.'",
+     "source": "More and more people are choosing to work from home. Do the advantages of this trend outweigh the disadvantages?",
+     "frames": [
+      "The main advantage of working from home is that [point].",
+      "This is because [explain].",
+      "For instance, [specific example].",
+      "As a result, [link back to the question]."
+     ],
+     "checks": [
+      {
+       "minSentences": 4,
+       "ok": "4+ sentences",
+       "no": "Write at least 4 sentences: P, E, E, L"
+      },
+      {
+       "re": "\\b(because|this means|as a result of|since|due to)\\b",
+       "want": true,
+       "ok": "Explanation",
+       "no": "Explain why: 'This is because…'"
+      },
+      {
+       "re": "\\b(for example|for instance|such as|a clear example)\\b",
+       "want": true,
+       "ok": "Example",
+       "no": "Add a specific example: 'For instance, …'"
+      },
+      {
+       "re": "\\b(therefore|as a result|consequently|this shows|clearly|thus|so)\\b",
+       "want": true,
+       "ok": "Link back",
+       "no": "Link back: 'As a result, …' / 'Therefore, …'"
+      },
+      {
+       "minWords": 60,
+       "maxWords": 140,
+       "ok": "Good length",
+       "no": "Aim for 80–110 words"
+      },
+      {
+       "re": "\\b(don't|can't|isn't|doesn't|won't|it's)\\b",
+       "want": false,
+       "ok": "No contractions",
+       "no": "Write them in full: do not, cannot…"
+      }
+     ],
+     "model": "The main advantage of working from home is that it saves employees a substantial amount of time and money. This is because they no longer need to commute, which removes both travel costs and hours spent in traffic. For instance, a worker who previously travelled an hour each way gains ten extra hours a week, as well as saving on fuel or public transport fares. As a result, remote workers often enjoy a better work–life balance, which can in turn enhance their productivity."
+    },
+    {
+     "type": "recap",
+     "points": [
+      "P: Point → E: Explain (because) → E: Example (for instance) → L: Link (as a result).",
+      "One idea per paragraph, fully developed.",
+      "Examples should be specific and realistic, not personal stories."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2-conclusion",
+   "task": 2,
+   "title": "Conclusion, then a full essay",
+   "vi_title": "Kết bài và bài luận hoàn chỉnh",
+   "minutes": 6,
+   "goal": "Finish strongly, then write your first full planned essay.",
+   "steps": [
+    {
+     "type": "teach",
+     "title": "The conclusion formula",
+     "text": "**In conclusion, [your position in new words] because [idea 1] and [idea 2].**\n\nRules:\n• Same position as your introduction\n• **No new ideas or examples**\n• 1–2 sentences is enough",
+     "vi": "Kết bài: In conclusion, + nhắc lại quan điểm (từ ngữ khác) + 2 lý do. Không thêm ý mới; quan điểm phải giống mở bài."
+    },
+    {
+     "type": "choose",
+     "q": "Which conclusion fits an essay that PARTLY disagrees that university should be free?",
+     "hint": "Same position as the introduction, no new ideas.",
+     "options": [
+      {
+       "t": "In conclusion, although free tuition would help disadvantaged students, I disagree that university should be free for all, as targeted support is a fairer use of public money.",
+       "ok": true,
+       "why": "Same position, summarises both ideas."
+      },
+      {
+       "t": "In conclusion, university should be free for everyone.",
+       "ok": false,
+       "why": "This changes the position."
+      },
+      {
+       "t": "In conclusion, governments should also make public transport free.",
+       "ok": false,
+       "why": "A completely new idea."
+      }
+     ]
+    },
+    {
+     "type": "build",
+     "q": "Build a conclusion for the work-from-home essay (thesis: the advantages outweigh the disadvantages).",
+     "slots": [
+      {
+       "label": "Start",
+       "options": [
+        {
+         "t": "In conclusion,",
+         "ok": true,
+         "why": "Signals the conclusion."
+        },
+        {
+         "t": "Firstly,",
+         "ok": false,
+         "why": "Firstly starts a list, not a conclusion."
+        }
+       ]
+      },
+      {
+       "label": "Concede",
+       "options": [
+        {
+         "t": "although remote work can reduce social contact,",
+         "ok": true,
+         "why": "Briefly acknowledges the other side."
+        },
+        {
+         "t": "although I have no opinion,",
+         "ok": false,
+         "why": "You gave an opinion in the introduction: keep it."
+        }
+       ]
+      },
+      {
+       "label": "Position",
+       "options": [
+        {
+         "t": "I believe its benefits clearly outweigh its drawbacks",
+         "ok": true,
+         "why": "Same position as the introduction."
+        },
+        {
+         "t": "its drawbacks are more important",
+         "ok": false,
+         "why": "This contradicts your thesis."
+        }
+       ]
+      },
+      {
+       "label": "Reasons",
+       "options": [
+        {
+         "t": "because it saves time and offers greater flexibility.",
+         "ok": true,
+         "why": "Summarises the body paragraphs."
+        },
+        {
+         "t": "and companies should provide free lunches.",
+         "ok": false,
+         "why": "A new idea. Never in a conclusion."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "title": "You now know all 4 parts",
+     "text": "**Introduction:** paraphrase + thesis\n**Body 1 and Body 2:** PEEL\n**Conclusion:** position + 2 reasons\n\nNext, plan and write a full essay in the Task 2 drill. Use **🧩 Insert essay template** if you get stuck.",
+     "vi": "Bạn đã học đủ 4 phần. Bây giờ hãy lập dàn ý và viết một bài hoàn chỉnh trong phần luyện Task 2."
+    },
+    {
+     "type": "go",
+     "text": "Plan and write a full essay →",
+     "to": "/play/task2?id=roads-or-transport"
+    },
+    {
+     "type": "recap",
+     "points": [
+      "In conclusion, + same position + 2 reasons.",
+      "No new ideas.",
+      "Essay = intro (paraphrase + thesis) → PEEL → PEEL → conclusion."
+     ]
+    }
+   ]
+  }
+ ]
+}

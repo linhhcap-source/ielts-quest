@@ -21,6 +21,9 @@ const defaults = () => ({
   proofKinds: {},       // writing-check issue type -> count
   drafts: {},           // 't1:<id>' / 't2:<id>' / 'sp:<id>' -> saved writing
   boss: {},             // week (Monday date) -> { won, best }
+  course: {},           // writing coach: unitId -> { step, done }
+  answers: {},          // writing coach: saved paragraphs by key
+  writingNotes: [],     // key points saved from lessons
   settings: { newPerDay: 8, reviewCap: 20, speechRate: 0.95, gapTyped: false },
 });
 
@@ -115,6 +118,18 @@ export function logProofIssues(counts) {
 }
 export function saveDraft(key, value) {
   set((s) => ({ ...s, drafts: { ...s.drafts, [key]: value } }));
+}
+export function setCourse(unitId, patch) {
+  set((s) => ({ ...s, course: { ...s.course, [unitId]: { ...(s.course?.[unitId] || {}), ...patch } } }));
+}
+export function saveAnswer(key, text) {
+  set((s) => ({ ...s, answers: { ...s.answers, [key]: text } }));
+}
+export function saveWritingNote(text, unit) {
+  set((s) => (s.writingNotes.some((n) => n.text === text) ? s : { ...s, writingNotes: [...s.writingNotes, { text, unit }] }));
+}
+export function removeWritingNote(text) {
+  set((s) => ({ ...s, writingNotes: s.writingNotes.filter((n) => n.text !== text) }));
 }
 export function saveBoss(week, won, score) {
   set((s) => {

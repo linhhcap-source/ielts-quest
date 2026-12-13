@@ -24,7 +24,8 @@ export default function Practise() {
   const formats = [
     { icon: '📖', title: 'Reading', sub: 'Mini passages · T/F/NG, headings', to: '/reading' },
     { icon: '🎧', title: 'Listening', sub: 'Dictation · form & note completion', to: '/listening' },
-    { icon: '📘', title: 'Writing guides', sub: 'Learn the structure · Task 1 & 2', to: '/guide?t=1' },
+    { icon: '🎓', title: 'Writing Coach', sub: 'Learn step by step · start here', to: '/coach' },
+    { icon: '📘', title: 'Writing guides', sub: 'Reference: read everything', to: '/guide?t=1' },
     { icon: '📈', title: 'Writing Task 1', sub: 'Charts, trends, overview', to: '/writing1' },
     { icon: '✍️', title: 'Writing Task 2', sub: 'Plan + timed essay + proofread', to: '/writing2' },
     { icon: '🎤', title: 'Speaking Part 2', sub: 'Cue cards · timer · record', to: '/speaking' },

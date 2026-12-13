@@ -19,17 +19,25 @@ export default function WritingList({ task }) {
           ? 'Each drill: choose trend language → pick the overview → comparisons → write your report section by section → compare with a model.'
           : 'Each drill: identify the question type → paraphrase → plan ideas (Why? / Example? / So what?) → optional timed essay with proofread checklist.'}
       </p>
+      <button className="card guide-card" onClick={() => go('/coach')}>
+        <span className="guide-icon" aria-hidden>🎓</span>
+        <span className="grow">
+          <b>Learn step by step with the Writing Coach</b>
+          <span className="muted small block">Short lessons that teach one skill at a time, then let you practise with help. Start here if you're unsure.</span>
+        </span>
+        <span className="task-go">Learn →</span>
+      </button>
       {(() => {
         const read = Object.keys(s.results).filter((k) => k.startsWith(`guide${task}:`)).length;
         const total = GUIDES[task].lessons.length;
         return (
-          <button className={`card guide-card ${read >= total ? 'done' : ''}`} onClick={() => go(`/guide?t=${task}`)}>
+          <button className="card guide-card done" onClick={() => go(`/guide?t=${task}`)}>
             <span className="guide-icon" aria-hidden>📘</span>
             <span className="grow">
-              <b>{read ? `Task ${task} guide · ${read}/${total} lessons` : `New to Task ${task}? Start with the guide`}</b>
+              <b>Task {task} reference guide{read ? ` · ${read}/${total} read` : ''}</b>
               <span className="muted small block">{task === 1 ? 'Structure, overview, trend language, model answer explained' : 'Essay structure for each question type, PEEL paragraphs, model essay'}</span>
             </span>
-            <span className="task-go">{read >= total ? 'Review' : read ? 'Continue →' : 'Learn →'}</span>
+            <span className="task-go">Read</span>
           </button>
         );
       })()}

@@ -33,7 +33,7 @@ function Quiz({ b }) {
   );
 }
 
-function Annotated({ b }) {
+export function Annotated({ b }) {
   const [tag, setTag] = useState(null);
   const used = [...new Set(b.parts.flatMap((p) => p.segs.map((s) => s[1]).filter(Boolean)))];
   return (

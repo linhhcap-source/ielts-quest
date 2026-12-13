@@ -6,12 +6,21 @@ const LINK = /\b(while|whereas|by contrast|in contrast|meanwhile|however|similar
 const COMPARE = /\b(twice|three times|half as|as (much|many|high|large) as|than|the (highest|lowest|largest|smallest|most|least)|overtook|surpassed|respectively|compared with|compared to)\b/i;
 const words = (s) => s.toLowerCase().replace(/[^a-z0-9%\s]/g, ' ').split(/\s+/).filter(Boolean);
 
-/** Find 4-word sequences copied from the question/caption. */
-function copied(text, caption) {
+const STOP = new Set('a an the of in on at to and or for from by with between each per who which that is are was were be how many much what their its this these those as than over during into'.split(' '));
+/**
+ * Find 4-word sequences copied from the question/caption.
+ * Phrases made only of small words and names that can't be changed (categories, places, years) are ignored.
+ */
+export function copied(text, caption, keep = []) {
+  const fixed = new Set(keep.join(' ').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean));
   const cw = words(caption), tw = words(text), hits = new Set();
   const grams = new Set();
   for (let i = 0; i + 4 <= cw.length; i++) grams.add(cw.slice(i, i + 4).join(' '));
-  for (let i = 0; i + 4 <= tw.length; i++) { const g = tw.slice(i, i + 4).join(' '); if (grams.has(g)) hits.add(g); }
+  for (let i = 0; i + 4 <= tw.length; i++) {
+    const gw = tw.slice(i, i + 4), g = gw.join(' ');
+    const content = gw.filter((w) => !STOP.has(w) && !fixed.has(w) && !/^\d+$/.test(w));
+    if (grams.has(g) && content.length >= 2) hits.add(g);
+  }
   return [...hits];
 }
 const numbersIn = (s) => (s.match(/\d+(?:\.\d+)?/g) || []).map(Number);
@@ -31,7 +40,7 @@ export function checkPart(part, text, chart) {
     add(/\b(line graph|bar chart|graph|chart|pie chart|table|diagram|map)\b/i.test(t), 'Name the chart type (line graph / bar chart…)');
     add(/\b(illustrates?|compares?|gives? information|depicts?|shows?|presents?)\b/i.test(t), 'Use a describing verb (illustrates, compares…)');
     if (years.length) add(t.includes(years[0]) && t.includes(years.at(-1)), `Mention the time period (${years[0]}–${years.at(-1)})`);
-    const c = copied(t, chart.caption);
+    const c = copied(t, chart.caption, [...chart.series.map((x) => x.name), ...chart.x, chart.unit || '']);
     add(c.length === 0, c.length ? `Copied from the title: “${c[0]}…” — paraphrase it` : 'Paraphrased — no copied phrases');
     add(wc <= 40, wc > 40 ? 'Keep the introduction to one sentence (~25 words)' : 'One clear sentence');
     if (/\b(overall|increas|decreas|rose|fell)\b/i.test(t)) add(false, 'Trends belong in the overview, not the introduction');

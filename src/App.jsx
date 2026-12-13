@@ -24,6 +24,7 @@ import Task2 from './screens/Task2';
 import SpeakingList from './screens/SpeakingList';
 import Speaking from './screens/Speaking';
 import Guide from './screens/Guide';
+import Coach from './screens/Coach';
 import Linking, { LinkingQuiz } from './screens/Linking';
 
 const ic = (d) => <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">{d}</svg>;
@@ -36,7 +37,7 @@ const TABS = [
 
 export default function App() {
   const { path, query } = useRoute();
-  const inGame = path.startsWith('/play');
+  const inGame = path.startsWith('/play') || (path === '/coach' && !!query.u);
 
   let screen;
   switch (path) {
@@ -49,6 +50,7 @@ export default function App() {
     case '/writing2': screen = <WritingList key="2" task={2} />; break;
     case '/speaking': screen = <SpeakingList />; break;
     case '/linking': screen = <Linking />; break;
+    case '/coach': screen = <Coach key={`${query.u}-${query.r}`} unitId={query.u} />; break;
     case '/play/linking': screen = <LinkingQuiz key={JSON.stringify(query)} />; break;
     case '/guide': screen = <Guide key={`${query.t}-${query.l}`} task={query.t || '1'} lesson={query.l} />; break;
     case '/play/quiz': screen = <Quiz key={JSON.stringify(query)} type={query.type} />; break;
@@ -76,7 +78,7 @@ export default function App() {
       {!inGame && (
         <nav className="tabbar" aria-label="Main">
           {TABS.map((t) => {
-            const active = t.path === '/' ? path === '/' : t.path === '/words' ? path.startsWith('/words') || path === '/notebook' : t.path === '/practise' ? ['/practise', '/reading', '/listening', '/paraphrase', '/writing1', '/writing2', '/speaking', '/guide', '/linking'].includes(path) : path.startsWith(t.path);
+            const active = t.path === '/' ? path === '/' : t.path === '/words' ? path.startsWith('/words') || path === '/notebook' : t.path === '/practise' ? ['/practise', '/reading', '/listening', '/paraphrase', '/writing1', '/writing2', '/speaking', '/guide', '/linking', '/coach'].includes(path) : path.startsWith(t.path);
             return (
               <button key={t.path} className={`tab ${active ? 'active' : ''}`} onClick={() => go(t.path)} aria-current={active ? 'page' : undefined}>
                 <span className="tab-icon" aria-hidden>{t.icon}</span>
